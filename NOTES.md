@@ -25,3 +25,4 @@
 - 2026-12-31 Jon: leave his Recent Form score out for now and build one together that equals or beats it.
 - 2026-12-31 Jon: every test and every live week uses only what was known that week, rolling from last year into this year as the season goes on.
 - 2026-12-31 Jon: turn over every stone on 2020 to 2024 before the 2025 and 2026 check. Remaining angles are listed in the plan.
+- 2026-12-31 Jon: the model may treat tiers or groups of golfers differently if the data says so. Tested on 2020 to 2024: separate weights by tier did worse, but leaning on the score outside Data Golf's top 30 looked right. Reopen at the 2025 and 2026 check.

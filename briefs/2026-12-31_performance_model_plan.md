@@ -43,3 +43,12 @@ After round 5, stack the keepers, freeze it, then open 2025 and 2026 once. It su
 - Freeze version 1 by 2027-01-15, before The American Express (2027-01-21), with whatever rounds are finished. Then move to DK, One and Done and Underdog.
 - If the stack does not beat Data Golf, use Data Golf as the base, keep the watch list, and say so plainly.
 - After that, grade weekly. No more tuning on 2025 and 2026.
+
+## Pass, promising or fail (PROPOSED 2026-12-31, not agreed)
+Freeze the recipe in `data/research/score_v1`, then open 2025 and 2026 once (about 65 events, without the five 2026 events already looked at). Two measures:
+1. **Close calls outside Data Golf's top 30:** how often our lean is right.
+2. **Liked and tagged golfers:** top 20s beyond Data Golf's odds.
+- **Pass:** both above Data Golf over the two seasons, and at least one by more than luck. Use it as built.
+- **Promising:** both above, neither clear of luck. Use it as a light tiebreaker and grade weekly.
+- **Fail:** either one at or below Data Golf. Drop that part and say so.
+With this few events, luck alone moves close calls about 1.5 points and the tagged group about 2.5, so "promising" is the likeliest honest result even if the edge is real.

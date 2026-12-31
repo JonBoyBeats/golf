@@ -1,0 +1,32 @@
+EQUAL WEIGHTS, 100+ golfer fields: strokes delivered per stroke promised; near-even pairs won
+  ranked 1-15            +0.13 [-0.85, +1.14] [0.1, 0.6, 1.7, 1.4, -2.8] | 51.0% [48.4, 53.5] [52.8, 52.1, 51.6, 51.5, 47.4]
+  ranked 16-30           +0.88 [-0.24, +1.98] [0.5, 0.3, 2.9, -0.0, 0.6] | 52.4% [50.1, 54.7] [50.3, 53.0, 55.5, 48.5, 53.7]
+  ranked 31-50           +1.86 [+0.76, +2.98] [2.0, 1.6, 0.3, 4.1, 1.7] | 53.1% [50.9, 55.3] [52.8, 54.1, 49.6, 54.6, 54.3]
+  ranked 51-80           +0.68 [-0.17, +1.45] [1.0, 0.0, 1.0, 2.7, -0.8] | 52.7% [51.2, 54.4] [51.9, 52.0, 54.5, 58.4, 47.4]
+  ranked 81+             +1.82 [+1.16, +2.54] [1.9, 1.0, 2.0, 1.0, 3.4] | 53.5% [52.0, 55.2] [53.4, 53.2, 51.3, 52.1, 57.0]
+  top 30 together        +0.36 [-0.35, +1.01] [0.1, 0.0, 2.3, 0.8, -1.0] | 51.5% [49.9, 53.2] [50.7, 52.2, 53.6, 49.5, 51.0]
+  31 and below together  +1.43 [+0.97, +1.87] [1.5, 0.7, 1.8, 2.0, 1.5] | 52.8% [51.9, 53.9] [52.7, 52.9, 51.6, 54.7, 52.5]
+  gap between the two groups +1.06 [+0.30, +1.84]
+
+THE FUNNEL, extra beyond Data Golf
+  liked by score                    29 a week | top 20 said 21.4% got 23.4% extra +1.8 [+1.0, +2.5] by year +0.6 +2.3 +1.9 +1.6 +2.2 | made cut +2.2 [+1.2, +3.2]
+  liked, no tag                     21 a week | top 20 said 20.5% got 21.8% extra +1.1 [+0.3, +1.9] by year -0.4 +1.6 +0.3 +1.9 +1.5 | made cut +2.3 [+1.1, +3.4]
+  tag, not liked                    32 a week | top 20 said 13.6% got 13.8% extra +0.0 [-0.5, +0.5] by year +2.8 +0.3 -0.8 -0.9 -0.8 | made cut -0.9 [-1.8, +0.1]
+  liked and tagged                   9 a week | top 20 said 23.6% got 27.1% extra +3.4 [+1.9, +4.9] by year +2.5 +3.9 +5.7 +1.0 +3.9 | made cut +2.0 [-0.1, +4.1]
+  liked and tagged, top quarter      4 a week | top 20 said 37.6% got 41.6% extra +3.8 [+1.4, +6.2] by year +1.8 +4.1 +12.5 +0.9 -0.5 | made cut +1.1 [-1.5, +3.8]
+  liked and tagged, middle half      4 a week | top 20 said 13.7% got 16.4% extra +2.5 [+0.6, +4.5] by year +2.9 +3.3 +0.2 -0.8 +7.2 | made cut +2.0 [-1.1, +5.1]
+  least liked, no tag               17 a week | top 20 said 12.5% got 12.1% extra -0.6 [-1.3, +0.2] by year +0.3 -1.3 +0.3 -1.4 -0.7 | made cut -1.7 [-3.0, -0.4]
+
+2024, middle of the field, the 12 the score liked most that also had a tag (all shown, hits and misses)
+  Clark, Wyndham            THE PLAYERS Championship             Data Golf rank  42  top 20 chance 19%  finished T2  tags: bomber
+  Cole, Eric                The Open Championship                Data Golf rank  62  top 20 chance 11%  finished T31  tags: volatile
+  McCarthy, Denny           Masters Tournament                   Data Golf rank  27  top 20 chance 30%  finished T45  tags: volatile
+  Kuchar, Matt              WM Phoenix Open                      Data Golf rank  38  top 20 chance 20%  finished CUT  tags: course history
+  Clark, Wyndham            The Genesis Invitational             Data Golf rank  26  top 20 chance 33%  finished CUT  tags: bomber
+  Yuan, Carl                Cognizant Classic in The Palm Beac   Data Golf rank  95  top 20 chance 9%  finished CUT  tags: bomber
+  Cole, Eric                Genesis Scottish Open                Data Golf rank  54  top 20 chance 15%  finished T46  tags: volatile
+  Montgomery, Taylor        WM Phoenix Open                      Data Golf rank  55  top 20 chance 14%  finished T39  tags: volatile
+  Coody, Pierceson          John Deere Classic                   Data Golf rank  90  top 20 chance 10%  finished T30  tags: volatile
+  Pendrith, Taylor          PGA Championship                     Data Golf rank  61  top 20 chance 14%  finished CUT  tags: bomber
+  Higgo, Garrick            The RSM Classic                      Data Golf rank  73  top 20 chance 11%  finished T53  tags: bomber
+  Higgo, Garrick            Butterfield Bermuda Championship     Data Golf rank  54  top 20 chance 17%  finished T17  tags: bomber
