@@ -28,8 +28,12 @@ Checked against Data Golf on about 89 PGA Tour regulars with 50 tracked rounds. 
 **We can rebuild from Data Golf's rounds, so can be backtested now:** strokes gained by category over any window, birdie rate, big-round rates (`SG TOT 3+`). These matched closely. Morning/afternoon scoring should work from tee times; not checked.
 
 **Only Betsperts has it:** approach by yardage from fairway and rough, scoring chances by yardage, putting by distance, short game by lie, par 3/4/5 by hole length, club speed, ball speed, spin, height, miss direction, distance from fairway edge. Data Golf has approach by yardage too, but current numbers only.
-- Backtesting these needs past dates to work. **Still not tested.** Custom dates appear in Noonan's models.
+- **Past dates work (tested 2026-12-31).** Jon's calendar 2024 file against Data Golf's 2024 rounds: strokes gained total correlates 0.994 over 204 golfers, typical gap 0.004 a round; the categories 0.986 to 0.995. Round counts match for 73% of golfers; most of the rest are short by a few rounds, cause not checked. Only the strokes gained view was tested.
+- The limit is now hand downloads: one file per view per date range.
 
 **Watch for:** many golfers with 2 to 4 rounds at the top of every list; ball-flight numbers missing for 47% of golfers; two repeated golfer names per file; bogey rate is defined differently from Data Golf's.
 
-**Filters:** time frame, last N rounds (up to 200, per Jon), year, tour, course list, region, type, length, architect, green size, grass, club off the tee, field strength, scoring difficulty, difficulty by skill, minimum rounds. Past expert models are not kept, as far as we know.
+**Filters:** 42 advanced ones plus the main menu, with cutoffs, in `data/betsperts/filters.md`. Past expert models are not kept, as far as we know.
+- **Can be rebuilt for past seasons** from Data Golf's course table (by course and year, mostly 2015 on): length, par, fairway and green difficulty, par 3/4/5 scoring, and how hard driving, approach, short game and putting played.
+- **Only Betsperts has:** grass types, green size and speed, rough height, water, bunkers, wind, temperature, architect.
+- **Two cautions.** That many filters makes lucky patterns easy to find, so pick a few with a reason first. And how hard a course played, or the wind, is only known afterwards: this week's course must be labelled from past years or a forecast.
