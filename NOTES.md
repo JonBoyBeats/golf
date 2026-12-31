@@ -15,3 +15,6 @@
 - 2026-12-31 Jon: mini models are welcome (short vs long term strokes gained, regression candidates, edge cases). They can apply to only some golfers and act as tie or tier breakers among similar ones. Reopen if they don't hold up on later events.
 - 2026-12-31 Jon: run it like a professional shop: weigh upside, risk and the portfolio, and keep asking "is this sharp and does it add accuracy, or are we chasing our tails?"
 - 2026-12-31 Jon: likes the 2020 to 2026 backtest plan (`data/research/2026-12-31_dg_vs_experts.md`), but first we agree what data we have (`data/research/data_inventory.md`). Not started.
+- 2026-12-31 Jon: volatility matters both ways: capture upside (birdie streaks, eagles) and avoid blowup spots (3-putts, out of bounds). Reopen if neither adds to Data Golf's own volatility numbers.
+- 2026-12-31 Jon: Data Golf is the starting point, Betsperts is for digging deeper. Reopen if Betsperts detail doesn't add accuracy.
+- 2026-12-31 Jon: no mass testing on our own. Agree the concepts first, work through them together, and define success and an end point before moving to DK, One and Done and Underdog. Draft plan: `briefs/2026-12-31_performance_model_plan.md`, not agreed yet.
