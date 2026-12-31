@@ -25,6 +25,8 @@ Data limits: neither source shows out of bounds or 4-putts by golfer. Data Golf 
 3. Bring back everything tested, near misses included.
 4. Decide together: **keep** (use for everyone), **tiebreaker** (only certain golfers or close calls), **watch** (unclear, track weekly), or **drop**. Unclear is not the same as failed.
 
+**Betsperts comes in before the final check (Jon, 2026-12-31).** Its own stats are tested in rounds 3 to 5 on 2020 to 2024, using one file per view per calendar year, where each year's file is only used for the next year's events. 2025 and 2026 stay closed until both sources are in the stack.
+
 ## Success
 After round 5, stack the keepers, freeze it, then open 2025 and 2026 once. It succeeds if:
 - where our stack and Data Golf disagree on two closely rated golfers, ours is right more than half the time in both years, by more than luck would explain across events; or

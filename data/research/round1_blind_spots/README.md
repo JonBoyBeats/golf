@@ -1,7 +1,7 @@
 # Round 1: where does Data Golf miss? (2026-12-31)
 
 2020 to 2024 only: 195 events, 25,846 golfer-events. 2025 and 2026 were downloaded but not opened. Ranges are 90%, counting events rather than golfers.
-**Labels below are proposals. Jon decides.**
+**Jon's response (2026-12-31): the calls make sense. He is tracking three tiebreakers: golfers trying to qualify, bombers, grinders.**
 
 **Short answer:** no big hole. Three small leads, each in the same direction in four or five of the five years.
 
@@ -26,3 +26,11 @@ Data Golf sorts the middle half at 0.135. If its ratings were exactly right and 
 - For the final check, leave out the five 2026 events already looked at (RBC, Cadillac, Truist, PGA Championship, Byron Nelson).
 
 Files: `analyze.py`, `leads.py`, and their outputs. History: `data/datagolf/pull_history.py`.
+
+## Follow-ups on Jon's reads (`followups.py`, still 2020 to 2024)
+Strokes a round against Data Golf, golfers with 51+ rounds. "Time off" here is 2 to 7 weeks.
+- **Played last week vs time off:** +0.12 (0.07 to 0.17), positive all five years.
+- **Signature event idea:** in 2023 and 2024 the edge is gone for the top quarter of fields (0.00) and still there for the rest (+0.09, 0.00 to 0.19). That fits Jon's read. But it was there for both groups in 2020 to 2022, before signature events, so they are not the whole cause. Who was actually pre-qualified was not checked.
+- **A heavy schedule by itself is not an edge:** 6+ events in 10 weeks vs 3 or fewer, +0.02 (-0.03 to 0.08).
+- **Grinders idea:** golfers with 51 to 100 rounds who played at least half on Korn Ferry or DP World: +0.17 (0.04 to 0.30), 4 of 5 years. Mostly PGA Tour or LIV: +0.09 (-0.01 to 0.18). Leans Jon's way; the two ranges overlap.
+- **Older or part-time golfers were not worse:** established golfers with 51 to 100 rounds +0.14, newer ones +0.07. Age is not in the history, so this uses earlier PGA Tour rounds.
