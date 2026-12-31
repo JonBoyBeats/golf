@@ -1,4 +1,4 @@
-# Player performance model: test plan (DRAFT, not agreed yet)
+# Player performance model: test plan (agreed with Jon, 2026-12-31)
 
 **Goal:** a stack of small edges that ranks golfers better than Data Golf alone, plus a read on each golfer's upside and blowup risk. Not one magic stat.
 **Structure:** Data Golf is the starting point. Betsperts is where we dig deeper.
