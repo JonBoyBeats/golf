@@ -22,10 +22,14 @@
 
 No shot-by-shot data. Data Golf changed its model for 2026 (shot-level adjustments, new volatility method), so its misses before and after may differ.
 
-## Betsperts: known only from Jon's files for five events
-- 48 different stats seen in the expert models: strokes gained, approach by yardage, scoring chances, driving, scrambling, putting, par 3/4/5, big-round rates (`SG TOT 3+`).
-- Filters seen: time frame, last N rounds, course list, length, region, type, architect, green size, grass, club off the tee, field strength, scoring difficulty, difficulty by skill, minimum rounds.
-- **Custom start and end dates exist** (Noonan's RBC and Cadillac models). If they work on past dates and exports hold values as well as ranks, Betsperts stats can be backtested. Not confirmed.
-- Past expert models are not kept, as far as we know.
+## Betsperts: 17 views, 149 different stats (all saved in `data/betsperts/views/2026-12-31_L50`)
+Checked against Data Golf on about 89 PGA Tour regulars with 50 tracked rounds. Strokes gained correlates 0.97 to 0.99 and the typical gap is about 0.01 a round, so it looks like the same underlying data. Some golfers differ more, likely because different rounds are counted.
 
-**Unknown:** the full stat and filter menus, how far back it goes, whether golfers outside the current field can be exported, export limits.
+**We can rebuild from Data Golf's rounds, so can be backtested now:** strokes gained by category over any window, birdie rate, big-round rates (`SG TOT 3+`). These matched closely. Morning/afternoon scoring should work from tee times; not checked.
+
+**Only Betsperts has it:** approach by yardage from fairway and rough, scoring chances by yardage, putting by distance, short game by lie, par 3/4/5 by hole length, club speed, ball speed, spin, height, miss direction, distance from fairway edge. Data Golf has approach by yardage too, but current numbers only.
+- Backtesting these needs past dates to work. **Still not tested.** Custom dates appear in Noonan's models.
+
+**Watch for:** many golfers with 2 to 4 rounds at the top of every list; ball-flight numbers missing for 47% of golfers; two repeated golfer names per file; bogey rate is defined differently from Data Golf's.
+
+**Filters:** time frame, last N rounds (up to 200, per Jon), year, tour, course list, region, type, length, architect, green size, grass, club off the tee, field strength, scoring difficulty, difficulty by skill, minimum rounds. Past expert models are not kept, as far as we know.
