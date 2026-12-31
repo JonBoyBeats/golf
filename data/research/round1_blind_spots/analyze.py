@@ -48,9 +48,9 @@ def build():
                 n=sum(h[1] for h in past); dn=sum(h[3] for h in past); fin=s['fin_text'].lstrip('T')
                 rows.append((ND.inv_cdf(min(max(x['top_20'] if nocut else x['make_cut'],.002),.998)),(a+b)/2,x['top_20'],x['top_10'],x['make_cut'],
                     share(int(fin),20) if fin.isdigit() else 0,share(int(fin),10) if fin.isdigit() else 0,bool(s.get(cr)),n,
-                    sum(h[2] for h in past)/dn if dn>=12 else np.nan,(end-3-past[-1][0])/7 if past else np.nan))
+                    sum(h[2] for h in past)/dn if dn>=12 else np.nan,(end-3-past[-1][0])/7 if past else np.nan,x['dg_id'],end))
             if len(rows)<40: skipped.append((k,P.get('event_name'),len(rows))); continue
-            A=np.array(rows,float); o=dict(zip('x sg p20 p10 pc t20 t10 cut n dist off'.split(),A.T)); o['ev']=np.full(len(A),len(out)); o['yr']=np.full(len(A),y)
+            A=np.array(rows,float); o=dict(zip('x sg p20 p10 pc t20 t10 cut n dist off id end'.split(),A.T)); o['ev']=np.full(len(A),len(out)); o['yr']=np.full(len(A),y)
             o['x']=o['x']-o['x'].mean(); o['sg']=o['sg']-o['sg'].mean(); o['pct']=np.argsort(np.argsort(o['x']))/(len(A)-1)
             o['hascut']=np.full(len(A),not nocut)
             r=np.argsort(np.argsort(np.where(np.isnan(o['dist']),-999,o['dist']))); ok=~np.isnan(o['dist']); g=np.full(len(A),np.nan)
