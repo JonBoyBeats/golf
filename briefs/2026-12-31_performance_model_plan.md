@@ -19,6 +19,13 @@ A stat can earn its place on either one. Data Golf already allows for some volat
 
 Data limits: neither source shows out of bounds or 4-putts by golfer. Data Golf has penalties by course. Closest by golfer: double bogeys, poor shots, miss direction, 3-putts.
 
+## Stones still to turn (proposed 2026-12-31, Jon to add his own)
+Jon wants every reasonable angle covered before 2025 and 2026 are opened.
+- **Round 4, blowups:** double bogeys, poor shots, 3-putts, good drive %; then the same stats at penalty-heavy courses.
+- **Round 5, course match:** approach by yardage against what the course asks for, bombers at long courses, putting by grass, results at similar courses, wind.
+- **Round 6, sharpen and combine (new):** form adjusted for field strength, short game by lie, putting by distance, tee time waves, and whether signals stack (hot and played last week, for example).
+- **Can't be backtested:** Betsperts expert models. Save weekly and grade live.
+
 ## How each round goes
 1. Before: Jon and Claude agree on up to five stats, why each should work, and which direction.
 2. Test on 2020 to 2024 only. Look overall, by tier, by golfer type, and among golfers Data Golf rates about the same.

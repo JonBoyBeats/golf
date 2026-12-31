@@ -23,3 +23,5 @@
 - 2026-12-31 Jon: this chat gives him full summaries of the research, including what failed; repo write-ups are for the record. He should not have to go looking.
 - 2026-12-31 Jon: where this is heading, three layers: (1) a base ranking dropped in weekly, Data Golf and maybe Betsperts; (2) our own score on top; (3) tags as tiebreakers (bomber, grinder, qualifier). They feed his player pool. Early idea; reopen as rounds finish.
 - 2026-12-31 Jon: leave his Recent Form score out for now and build one together that equals or beats it.
+- 2026-12-31 Jon: every test and every live week uses only what was known that week, rolling from last year into this year as the season goes on.
+- 2026-12-31 Jon: turn over every stone on 2020 to 2024 before the 2025 and 2026 check. Remaining angles are listed in the plan.
