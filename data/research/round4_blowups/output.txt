@@ -1,0 +1,75 @@
+coverage {'Fewer double bogeys': 21636, 'Fewer poor shots': 19836, 'Fewer 3-putts (BP)': 16919, 'Good drive % (BP)': 16919, 'All four, equal parts': 15925} of 25846 | share with a blowup round 16.6%
+events with a penalty label 121 heavy 41 cutoff 0.51
+
+1. ONE STEP (1 SD) SAFER, beyond Data Golf; range; each year 2020..2024
+made cut points
+  Fewer double bogeys      -0.9 [-1.5, -0.2]  -2.3 +0.3 -0.0 -1.8 -0.9
+  Fewer poor shots         +0.2 [-0.6, +0.8]  -0.3 +0.2 +1.0 -0.4 +0.0
+  Fewer 3-putts (BP)       +0.6 [+0.0, +1.2]  +0.1 +0.1 +1.2 -0.4 +2.6
+  Good drive % (BP)        -0.5 [-1.2, +0.1]  +0.1 -1.2 -0.4 +0.1 -1.2
+  All four, equal parts    -0.6 [-1.7, +0.5]  -1.2 -0.6 +0.4 -0.8 -0.6
+blowup round, points (minus = fewer)
+  Fewer double bogeys      -0.4 [-0.8, +0.1]  +0.1 -1.4 -0.9 +0.4 -0.1
+  Fewer poor shots         -0.8 [-1.2, -0.3]  +0.5 -1.1 -1.2 -0.6 -1.1
+  Fewer 3-putts (BP)       -0.3 [-0.8, +0.1]  +0.7 -0.4 -0.4 -0.2 -1.1
+  Good drive % (BP)        -0.4 [-0.9, -0.0]  -0.3 -0.0 -1.1 -0.3 -0.4
+  All four, equal parts    -1.0 [-1.8, -0.3]  +1.1 -1.5 -2.1 -0.4 -2.4
+strokes a round
+  Fewer double bogeys      -0.02 [-0.04, +0.01]  -0.09 +0.03 +0.02 -0.03 -0.03
+  Fewer poor shots         +0.03 [+0.00, +0.06]  -0.04 +0.04 +0.06 +0.05 +0.03
+  Fewer 3-putts (BP)       +0.02 [-0.00, +0.05]  +0.01 +0.02 +0.05 -0.01 +0.07
+  Good drive % (BP)        -0.00 [-0.03, +0.02]  -0.03 -0.04 +0.01 +0.04 -0.01
+  All four, equal parts    +0.00 [-0.05, +0.05]  -0.09 -0.01 +0.05 +0.03 +0.03
+top 20 points
+  Fewer double bogeys      -1.1 [-1.5, -0.6]  -2.3 -0.3 -0.8 -0.9 -1.4
+  Fewer poor shots         -0.1 [-0.6, +0.3]  -0.8 +0.2 -0.3 +0.1 -0.3
+  Fewer 3-putts (BP)       +0.4 [-0.1, +0.8]  +0.3 -0.1 +1.0 +0.3 +0.4
+  Good drive % (BP)        -0.5 [-0.9, -0.1]  -0.7 -0.6 -0.6 -0.1 -0.5
+  All four, equal parts    -0.9 [-1.7, -0.1]  -1.9 -0.2 -0.6 -0.6 -1.3
+
+2. BY COURSE: penalty-heavy vs the rest
+made cut points
+  Fewer double bogeys      heavy +0.3 [-1.0, +1.6]  -2.3 +1.0 +0.4 +1.0 +1.2 (events 36) | rest -1.2 [-2.3, -0.2]
+  Fewer poor shots         heavy -0.3 [-2.0, +1.2]  -2.9 +0.5 +0.6 +0.1 -1.5 (events 36) | rest +0.7 [-0.3, +1.7]
+  Fewer 3-putts (BP)       heavy +0.4 [-0.7, +1.6]  -0.5 +0.4 -0.0 +0.2 +2.6 (events 36) | rest +0.3 [-0.6, +1.3]
+  Good drive % (BP)        heavy -1.1 [-2.5, +0.3]  -6.7 -1.7 +0.5 +0.1 -0.2 (events 36) | rest -0.4 [-1.4, +0.4]
+  All four, equal parts    heavy -1.0 [-3.3, +1.3]  -8.9 -0.3 +0.6 +1.3 +0.4 (events 36) | rest -0.8 [-2.6, +0.8]
+blowup round, points (minus = fewer)
+  Fewer double bogeys      heavy -1.8 [-2.6, -0.7]  -0.7 -3.3 -1.2 -2.1 -1.3 (events 41) | rest +0.4 [-0.3, +1.1]
+  Fewer poor shots         heavy -1.4 [-2.2, -0.6]  -1.0 -2.2 +0.0 -3.1 +0.1 (events 41) | rest -0.4 [-1.2, +0.5]
+  Fewer 3-putts (BP)       heavy -0.2 [-1.2, +0.9]  +3.3 +1.1 +0.0 -2.5 -1.8 (events 41) | rest -0.2 [-0.8, +0.5]
+  Good drive % (BP)        heavy -0.4 [-1.4, +0.4]  +0.9 -1.3 -0.6 -0.1 -0.8 (events 41) | rest -0.2 [-0.9, +0.4]
+  All four, equal parts    heavy -1.9 [-3.4, -0.4]  +2.6 -3.1 -1.8 -4.2 -1.8 (events 41) | rest -0.1 [-1.3, +1.1]
+strokes a round
+  Fewer double bogeys      heavy +0.04 [-0.01, +0.10]  -0.08 +0.10 +0.01 +0.11 +0.05 (events 41) | rest -0.05 [-0.09, -0.00]
+  Fewer poor shots         heavy +0.04 [-0.02, +0.09]  -0.11 +0.14 +0.01 +0.07 +0.02 (events 41) | rest +0.04 [-0.01, +0.08]
+  Fewer 3-putts (BP)       heavy +0.03 [-0.02, +0.07]  -0.06 +0.08 +0.01 +0.04 +0.07 (events 41) | rest -0.00 [-0.04, +0.04]
+  Good drive % (BP)        heavy -0.04 [-0.11, +0.02]  -0.30 -0.07 -0.00 +0.07 -0.00 (events 41) | rest +0.02 [-0.02, +0.05]
+  All four, equal parts    heavy -0.00 [-0.10, +0.10]  -0.39 +0.07 +0.01 +0.15 +0.04 (events 41) | rest -0.02 [-0.09, +0.05]
+top 20 points
+  Fewer double bogeys      heavy -1.1 [-1.8, -0.5]  -1.1 -0.7 -2.1 -0.6 -1.2 (events 41) | rest -1.0 [-1.7, -0.4]
+  Fewer poor shots         heavy -0.0 [-1.0, +0.9]  -2.0 +1.7 -0.4 -0.6 +0.9 (events 41) | rest -0.0 [-0.8, +0.7]
+  Fewer 3-putts (BP)       heavy +0.4 [-0.5, +1.3]  +0.2 +0.6 +1.0 -0.0 -0.1 (events 41) | rest +0.4 [-0.3, +1.0]
+  Good drive % (BP)        heavy -1.9 [-2.8, -0.8]  -3.1 -2.6 -1.2 -1.7 -1.2 (events 41) | rest +0.1 [-0.6, +0.7]
+  All four, equal parts    heavy -2.3 [-3.6, -0.7]  -3.1 -1.3 -1.9 -2.7 -2.3 (events 41) | rest -0.1 [-1.3, +1.0]
+
+3. BY TIER, made cut points
+  Fewer double bogeys     top quarter     -0.4 [-1.8, +1.0]  -0.4 -1.4 +1.0 -1.0 -0.6
+  Fewer double bogeys     middle half     -1.1 [-2.0, -0.1]  -2.7 +2.1 -0.4 -2.9 -1.4
+  Fewer double bogeys     bottom quarter  -0.8 [-1.9, +0.3]  -2.4 -1.9 +0.2 +0.3 +0.3
+  Fewer poor shots        top quarter     +0.2 [-1.1, +1.4]  +1.3 +0.6 -0.4 +0.3 -0.6
+  Fewer poor shots        middle half     -0.3 [-1.5, +0.7]  -1.3 -0.0 +1.4 -1.9 -0.0
+  Fewer poor shots        bottom quarter  +1.5 [+0.1, +3.0]  +1.6 -0.1 +0.6 +4.2 +1.0
+  Fewer 3-putts (BP)      top quarter     -0.3 [-1.4, +0.7]  +1.5 -2.4 +1.3 -1.9 +0.7
+  Fewer 3-putts (BP)      middle half     +1.0 [+0.1, +1.9]  -0.6 +1.1 +0.3 +0.3 +3.7
+  Fewer 3-putts (BP)      bottom quarter  +1.0 [-0.6, +2.5]  +1.8 +0.5 +4.9 -0.8 +0.2
+  Good drive % (BP)       top quarter     -0.9 [-1.9, +0.2]  +2.2 +0.1 -2.1 -2.9 -0.7
+  Good drive % (BP)       middle half     -0.5 [-1.4, +0.5]  -0.3 -2.1 +0.6 +0.9 -1.9
+  Good drive % (BP)       bottom quarter  -0.4 [-2.0, +1.2]  -1.4 -1.8 -1.2 +2.0 +0.2
+
+4. OVERLAP
+ [[ 1.    0.66  0.16  0.35]
+ [ 0.66  1.    0.27  0.38]
+ [ 0.16  0.27  1.   -0.01]
+ [ 0.35  0.38 -0.01  1.  ]] 
+ with Data Golf rating [np.float64(0.5), np.float64(0.56), np.float64(0.19), np.float64(0.22)]

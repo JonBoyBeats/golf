@@ -1,0 +1,29 @@
+overlap with driving distance: {'Fewer double bogeys': -0.15, 'Fewer poor shots': nan, 'Fewer 3-putts (BP)': -0.16, 'Good drive % (BP)': -0.31}
+top 20 points
+  Fewer double bogeys all courses    alone -1.3 | beside distance -1.2 [-1.8, -0.7] -2.0 +0.6 -1.3 -1.6 -1.7 | distance +0.3 [-0.1, +0.8]
+  Fewer double bogeys penalty-heavy  alone -1.7 | beside distance -1.4 [-2.3, -0.5] -0.6 -0.3 -2.1 -1.1 -2.1 | distance +0.8 [-0.2, +1.8]
+  Fewer double bogeys other courses  alone -1.2 | beside distance -1.3 [-2.1, -0.5] -1.0 -0.5 -0.3 -2.6 -2.2 | distance -0.2 [-0.8, +0.5]
+  Good drive % (BP)   all courses    alone -0.5 | beside distance -0.3 [-0.8, +0.2] +0.1 -0.2 -0.6 -0.3 -0.4 | distance +0.6 [+0.1, +1.0]
+  Good drive % (BP)   penalty-heavy  alone -1.9 | beside distance -1.7 [-2.7, -0.6] -2.5 -2.1 -0.7 -1.6 -1.5 | distance +0.6 [-0.4, +1.6]
+  Fewer poor shots    penalty-heavy  alone -0.4 | beside distance +0.5 [-0.9, +1.8] -1.1 +4.0 +0.4 -1.5 +0.8 | distance +1.6 [+0.6, +2.7]
+top 10 points
+  Fewer double bogeys all courses    alone -0.7 | beside distance -0.6 [-1.0, -0.2] -0.9 -0.0 -0.6 -1.2 -0.6 | distance +0.2 [-0.1, +0.6]
+  Fewer double bogeys penalty-heavy  alone -0.8 | beside distance -0.7 [-1.5, +0.2] -0.6 +0.8 -1.7 -1.1 -0.6 | distance +0.4 [-0.3, +1.0]
+  Fewer double bogeys other courses  alone -0.9 | beside distance -1.0 [-1.6, -0.4] -0.2 -1.8 -0.8 -1.4 -1.0 | distance -0.2 [-0.7, +0.2]
+  Good drive % (BP)   all courses    alone -0.4 | beside distance -0.2 [-0.6, +0.1] +0.5 -0.8 -0.3 +0.1 -0.5 | distance +0.3 [-0.0, +0.7]
+  Good drive % (BP)   penalty-heavy  alone -1.0 | beside distance -1.0 [-1.8, -0.2] -1.2 -1.0 -0.6 -0.7 -1.3 | distance +0.2 [-0.4, +0.8]
+  Fewer poor shots    penalty-heavy  alone -0.2 | beside distance +0.2 [-0.8, +1.1] -0.9 +1.5 -0.4 -0.6 +1.3 | distance +0.6 [-0.1, +1.2]
+made cut points
+  Fewer double bogeys all courses    alone -1.0 | beside distance -1.1 [-2.0, -0.3] -2.1 +0.5 -1.2 -1.9 -1.2 | distance -0.2 [-1.0, +0.5]
+  Fewer double bogeys penalty-heavy  alone -0.0 | beside distance +0.1 [-1.5, +1.7] -3.4 +1.3 -0.5 +1.9 +0.5 | distance +0.3 [-1.3, +2.0]
+  Fewer double bogeys other courses  alone -1.3 | beside distance -1.6 [-2.6, -0.3] -0.5 -1.3 -1.0 -4.3 -0.9 | distance -0.5 [-1.8, +0.5]
+  Good drive % (BP)   all courses    alone -0.5 | beside distance -0.6 [-1.2, +0.2] +1.1 -1.0 -1.0 -0.4 -1.3 | distance -0.1 [-0.8, +0.6]
+  Good drive % (BP)   penalty-heavy  alone -1.1 | beside distance -1.2 [-2.6, +0.4] -5.3 -1.7 +0.7 +0.2 -0.9 | distance -0.2 [-1.7, +1.2]
+  Fewer poor shots    penalty-heavy  alone -0.4 | beside distance +0.0 [-1.9, +2.1] -1.9 +0.8 +1.7 +0.4 -2.5 | distance +0.8 [-0.6, +2.5]
+blowup round, points (minus = fewer)
+  Fewer double bogeys all courses    alone -0.2 | beside distance +0.0 [-0.5, +0.6] +0.4 -1.2 +0.1 +0.5 +0.1 | distance +0.7 [+0.2, +1.1]
+  Fewer double bogeys penalty-heavy  alone -1.5 | beside distance -1.4 [-2.5, -0.3] -0.2 -4.4 -1.4 -1.2 -0.1 | distance +0.3 [-0.7, +1.4]
+  Fewer double bogeys other courses  alone +0.6 | beside distance +0.9 [-0.1, +1.8] +2.1 +1.1 +0.8 +1.1 -0.5 | distance +0.7 [+0.0, +1.4]
+  Good drive % (BP)   all courses    alone -0.4 | beside distance -0.2 [-0.7, +0.3] -0.4 +0.3 -0.7 -0.1 -0.3 | distance +0.5 [+0.1, +1.0]
+  Good drive % (BP)   penalty-heavy  alone -0.4 | beside distance -0.2 [-1.1, +0.8] -0.1 -1.4 -0.3 +0.8 -0.1 | distance +0.7 [-0.4, +1.7]
+  Fewer poor shots    penalty-heavy  alone -1.5 | beside distance -1.4 [-2.4, -0.4] -2.4 -3.0 -0.6 -3.1 +3.1 | distance +0.1 [-1.1, +1.2]
