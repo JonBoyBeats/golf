@@ -1,0 +1,41 @@
+
+long vs short courses (47 vs 47 events)
+  first group e.g. Farmers Insurance Open, 3M Open, The Genesis Invitational, Arnold Palmer Invitational presented by Mastercard, Rocket Mortgage Classic
+  second group e.g. RBC Heritage, Wyndham Championship, The American Express, Travelers Championship, AT&T Pebble Beach Pro-Am
+  strokes a round per step | top 20 points per step | made cut points per step; * = gap clears zero
+  Tee to green form           +0.04 vs +0.08 gap -0.04 +/-0.06  | +0.02 vs +0.64 gap -0.62 +/-0.91  | +1.31 vs +1.40 gap -0.08 +/-1.34 
+  3+ rounds, last 12          +0.02 vs +0.10 gap -0.08 +/-0.06* | +0.88 vs +0.94 gap -0.06 +/-1.27  | -0.00 vs +1.84 gap -1.84 +/-1.69*
+  Short putting               +0.01 vs +0.05 gap -0.04 +/-0.06  | +0.21 vs +0.72 gap -0.52 +/-1.17  | +0.49 vs +1.55 gap -1.06 +/-1.48 
+  Time off (played last week) +0.12 vs +0.14 gap -0.03 +/-0.10  | +0.98 vs +2.08 gap -1.10 +/-1.56  | +2.86 vs +2.24 gap +0.62 +/-2.13 
+  Our score                   +0.06 vs +0.13 gap -0.07 +/-0.06* | +0.67 vs +1.46 gap -0.78 +/-1.07  | +1.62 vs +2.48 gap -0.86 +/-1.33 
+  Driving distance            -0.02 vs -0.04 gap +0.03 +/-0.08  | +0.93 vs +0.14 gap +0.79 +/-1.17  | +0.30 vs -0.50 gap +0.80 +/-1.90 
+  More double bogeys          -0.02 vs +0.01 gap -0.03 +/-0.07  | +0.96 vs +1.08 gap -0.12 +/-1.21  | -0.34 vs +0.78 gap -1.12 +/-1.67 
+  Course history              +0.01 vs -0.03 gap +0.04 +/-0.07  | +2.13 vs -0.07 gap +2.20 +/-1.44* | +1.46 vs -0.43 gap +1.90 +/-1.88*
+
+technical vs open courses (47 vs 47 events)
+  first group e.g. RBC Heritage, Charles Schwab Challenge, The Genesis Invitational, The Honda Classic, Valero Texas Open
+  second group e.g. Wyndham Championship, Rocket Mortgage Classic, 3M Open, The RSM Classic, John Deere Classic
+  strokes a round per step | top 20 points per step | made cut points per step; * = gap clears zero
+  Tee to green form           +0.02 vs +0.08 gap -0.06 +/-0.07  | +0.61 vs +0.64 gap -0.03 +/-0.97  | +0.89 vs +1.70 gap -0.82 +/-1.42 
+  3+ rounds, last 12          +0.05 vs +0.08 gap -0.02 +/-0.07  | +1.01 vs +0.93 gap +0.08 +/-1.37  | +0.73 vs +1.60 gap -0.87 +/-1.57 
+  Short putting               +0.00 vs +0.03 gap -0.03 +/-0.06  | +0.65 vs +0.50 gap +0.15 +/-1.17  | -0.21 vs +0.63 gap -0.85 +/-1.48 
+  Time off (played last week) +0.07 vs +0.09 gap -0.02 +/-0.10  | +0.21 vs +0.78 gap -0.57 +/-1.62  | +0.96 vs +0.87 gap +0.09 +/-2.09 
+  Our score                   +0.04 vs +0.11 gap -0.07 +/-0.06* | +0.99 vs +1.11 gap -0.12 +/-0.96  | +0.83 vs +2.06 gap -1.23 +/-1.37 
+  Driving distance            +0.02 vs -0.03 gap +0.05 +/-0.09  | -0.10 vs +0.57 gap -0.67 +/-1.16  | +0.10 vs +0.26 gap -0.15 +/-1.92 
+  More double bogeys          +0.05 vs +0.01 gap +0.04 +/-0.08  | +1.22 vs +0.56 gap +0.66 +/-1.27  | +0.69 vs +0.74 gap -0.05 +/-1.84 
+  Course history              +0.01 vs -0.05 gap +0.06 +/-0.08  | +0.27 vs +0.87 gap -0.59 +/-1.40  | -0.19 vs -0.40 gap +0.21 +/-1.82 
+
+penalty-heavy vs clean courses (47 vs 47 events)
+  first group e.g. The American Express, 3M Open, Arnold Palmer Invitational presented by Mastercard, The Honda Classic, THE PLAYERS Championship
+  second group e.g. Farmers Insurance Open, Rocket Mortgage Classic, Sony Open in Hawaii, The Genesis Invitational, Sanderson Farms Championship
+  strokes a round per step | top 20 points per step | made cut points per step; * = gap clears zero
+  Tee to green form           +0.05 vs +0.01 gap +0.04 +/-0.06  | +0.53 vs +0.09 gap +0.44 +/-0.95  | +1.29 vs +0.67 gap +0.62 +/-1.55 
+  3+ rounds, last 12          +0.04 vs +0.04 gap -0.00 +/-0.07  | +1.10 vs +0.16 gap +0.94 +/-1.31  | -0.26 vs +1.62 gap -1.88 +/-1.72*
+  Short putting               +0.04 vs +0.02 gap +0.02 +/-0.06  | +0.60 vs +0.99 gap -0.40 +/-1.15  | +1.51 vs -0.20 gap +1.71 +/-1.43*
+  Time off (played last week) +0.09 vs +0.06 gap +0.03 +/-0.10  | +0.96 vs -0.39 gap +1.35 +/-1.52  | +2.61 vs +0.89 gap +1.72 +/-2.26 
+  Our score                   +0.08 vs +0.04 gap +0.04 +/-0.06  | +1.11 vs +0.40 gap +0.71 +/-1.10  | +1.84 vs +1.12 gap +0.72 +/-1.41 
+  Driving distance            -0.02 vs +0.05 gap -0.07 +/-0.08  | +0.91 vs +0.27 gap +0.64 +/-1.16  | +0.24 vs +0.70 gap -0.46 +/-1.78 
+  More double bogeys          -0.03 vs +0.06 gap -0.09 +/-0.07* | +1.05 vs +1.15 gap -0.10 +/-1.09  | +0.24 vs +1.88 gap -1.63 +/-1.75 
+  Course history              -0.03 vs +0.04 gap -0.08 +/-0.07* | +0.61 vs +0.73 gap -0.12 +/-1.41  | +0.04 vs +0.54 gap -0.50 +/-1.79 
+
+10 of 72 gaps clear zero; luck alone would give about 7

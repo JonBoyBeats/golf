@@ -1,0 +1,62 @@
+majors in the window: [('Masters Tournament', 2), ('PGA Championship', 5), ('The Masters', 2), ('The Masters #2', 1), ('The Open Championship', 4), ('U.S. Open', 4), ('U.S. Open #2', 1)]
+
+majors vs the rest (19 vs 176 events): strokes a round per step | top 20 points per step; * = gap clears zero
+  Tee to green form           +0.01 vs +0.04 gap -0.03 +/-0.11  | -0.79 vs +0.62 gap -1.41 +/-1.62 
+  3+ rounds, last 12          -0.02 vs +0.04 gap -0.06 +/-0.07  | -0.47 vs +0.63 gap -1.10 +/-1.58 
+  Short putting               -0.03 vs +0.03 gap -0.06 +/-0.09  | -0.92 vs +0.72 gap -1.64 +/-1.76 
+  Time off (played last week) +0.07 vs +0.10 gap -0.03 +/-0.09  | +0.30 vs +0.51 gap -0.21 +/-1.29 
+  Our score                   +0.01 vs +0.07 gap -0.07 +/-0.09  | -0.79 vs +0.96 gap -1.76 +/-1.06*
+  Driving distance            -0.03 vs +0.00 gap -0.03 +/-0.12  | +0.04 vs +0.69 gap -0.65 +/-1.59 
+  More double bogeys          +0.03 vs +0.02 gap +0.01 +/-0.11  | +0.09 vs +1.16 gap -1.07 +/-1.53 
+  Course history              +0.03 vs +0.00 gap +0.03 +/-0.13  | +1.20 vs +0.77 gap +0.43 +/-3.37 
+
+hard vs easy courses (47 vs 47 events): strokes a round per step | top 20 points per step; * = gap clears zero
+  Tee to green form           +0.04 vs +0.05 gap -0.01 +/-0.07  | +0.81 vs +0.43 gap +0.38 +/-0.96 
+  3+ rounds, last 12          +0.01 vs +0.09 gap -0.08 +/-0.07* | +1.06 vs +0.87 gap +0.18 +/-1.20 
+  Short putting               +0.00 vs +0.02 gap -0.02 +/-0.07  | +0.36 vs +0.89 gap -0.53 +/-1.20 
+  Time off (played last week) +0.04 vs +0.09 gap -0.05 +/-0.10  | -0.18 vs +0.56 gap -0.74 +/-1.53 
+  Our score                   +0.03 vs +0.10 gap -0.07 +/-0.06* | +0.86 vs +1.12 gap -0.26 +/-1.02 
+  Driving distance            +0.01 vs -0.02 gap +0.03 +/-0.08  | +0.46 vs -0.01 gap +0.47 +/-1.23 
+  More double bogeys          +0.02 vs +0.02 gap -0.01 +/-0.08  | +1.32 vs +0.76 gap +0.56 +/-1.18 
+  Course history              +0.00 vs -0.00 gap +0.01 +/-0.08  | +1.45 vs +0.41 gap +1.04 +/-1.33 
+
+strong vs weak fields (65 vs 65 events): strokes a round per step | top 20 points per step; * = gap clears zero
+  Tee to green form           +0.04 vs +0.03 gap +0.01 +/-0.06  | +0.41 vs +0.06 gap +0.36 +/-0.97 
+  3+ rounds, last 12          +0.03 vs +0.04 gap -0.01 +/-0.06  | +1.44 vs +0.18 gap +1.26 +/-1.33 
+  Short putting               -0.00 vs +0.06 gap -0.07 +/-0.06* | +0.23 vs +1.19 gap -0.96 +/-1.08 
+  Time off (played last week) +0.10 vs +0.12 gap -0.02 +/-0.08  | +1.26 vs +0.53 gap +0.73 +/-1.21 
+  Our score                   +0.05 vs +0.09 gap -0.04 +/-0.05  | +1.09 vs +0.71 gap +0.38 +/-1.00 
+  Driving distance            -0.02 vs -0.02 gap +0.00 +/-0.07  | +0.85 vs +0.05 gap +0.80 +/-1.17 
+  More double bogeys          +0.02 vs +0.00 gap +0.02 +/-0.06  | +0.80 vs +1.07 gap -0.27 +/-0.97 
+  Course history              -0.07 vs -0.00 gap -0.07 +/-0.07  | +0.96 vs +0.35 gap +0.62 +/-1.53 
+
+4 of 48 gaps clear zero; luck alone would give about 5
+
+DOES COURSE HISTORY REPEAT? For each past visit (4+ earlier rounds there), how much of a golfer's earlier edge at the course showed up again. 2017-2024, before Data Golf
+  Puerto Rico Open                            +0.40 +/-0.23  visits 151
+  Sony Open in Hawaii                         +0.27 +/-0.13  visits 315
+  The Honda Classic                           +0.19 +/-0.15  visits 284
+  Masters Tournament                          +0.17 +/-0.17  visits 232
+  World Wide Technology Championship at Maya  +0.17 +/-0.15  visits 223
+  Arnold Palmer Invitational presented by Ma  +0.16 +/-0.14  visits 290
+  Wyndham Championship                        +0.10 +/-0.13  visits 468
+  The RSM Classic                             +0.09 +/-0.22  visits 121
+  Valero Texas Open                           +0.07 +/-0.16  visits 270
+  Corales Puntacana Championship              +0.07 +/-0.20  visits 203
+  RBC Heritage                                +0.06 +/-0.14  visits 404
+  Safeway Open                                +0.05 +/-0.18  visits 256
+  John Deere Classic                          +0.04 +/-0.14  visits 336
+  Waste Management Phoenix Open               +0.03 +/-0.13  visits 388
+  Valspar Championship                        +0.03 +/-0.17  visits 247
+  Shriners Hospitals for Children Open        +0.00 +/-0.13  visits 391
+  3M Open                                     -0.01 +/-0.17  visits 268
+  FedEx St. Jude Championship                 -0.02 +/-0.19  visits 206
+  The Genesis Invitational                    -0.02 +/-0.13  visits 337
+  Rocket Mortgage Classic                     -0.03 +/-0.14  visits 279
+  the Memorial Tournament presented by Natio  -0.03 +/-0.17  visits 363
+  THE PLAYERS Championship                    -0.04 +/-0.14  visits 417
+  Travelers Championship                      -0.04 +/-0.12  visits 466
+  Sanderson Farms Championship                -0.04 +/-0.14  visits 344
+  Butterfield Bermuda Championship            -0.05 +/-0.19  visits 169
+  Charles Schwab Challenge                    -0.14 +/-0.13  visits 394
+  average +0.05 +/-0.03; spread between courses vs luck: 36 against 25 expected, beaten by luck 9% of the time (roughly)
