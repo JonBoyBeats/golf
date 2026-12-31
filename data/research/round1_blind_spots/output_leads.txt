@@ -1,0 +1,11 @@
+played last week minus 4-7 weeks off, SG a round (51+ rounds): +0.17 [+0.07, +0.27]  by year +0.13 +0.33 +0.29 +0.21 -0.11
+  same, made cut points: +3.72 [+1.44, +5.88]  by year +0.49 +10.83 +4.88 +2.12 -0.63
+  same, top 20 points: +1.51 [+0.31, +2.84]  by year +3.69 +4.34 -0.15 -0.01 +0.56
+played last week minus 2-3 weeks off, SG a round (51+ rounds): +0.10 [+0.04, +0.16]  by year +0.10 +0.12 +0.14 +0.05 +0.10
+longer 60% minus shortest 40%, top 20 points: +1.51 [+0.79, +2.24]  by year +2.47 +1.11 +1.18 +0.19 +2.85
+  same, top 10 points: +1.18 [+0.65, +1.69]  by year +0.75 +1.42 +0.59 +0.27 +2.84
+  same, SG a round: -0.00 [-0.05, +0.04]  by year +0.05 -0.03 +0.02 -0.06 +0.02
+  same, top half of field, top 20 points: +2.01 [+0.75, +3.30]  by year +1.55 +2.43 +0.67 +0.87 +4.38
+51-100 rounds minus 101+, SG a round: +0.11 [+0.03, +0.19]  by year +0.14 +0.06 +0.10 +0.21 +0.06
+  same, made cut points: +2.40 [+0.29, +4.53]  by year +4.11 +0.55 +4.40 +3.11 +0.67
+Data Golf gap, strokes a round: 75th to 25th percentile golfer 1.06; 95th to 50th 1.22
