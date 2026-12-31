@@ -1,0 +1,31 @@
+short putting (3-10 ft) vs SG putting overlap 0.81
+strokes a round
+  short putting 3-10 ft       +0.03 [+0.01, +0.05]  +0.01 +0.02 +0.05 +0.04 +0.02
+  SG putting last year        +0.02 [-0.00, +0.05]  -0.01 -0.01 +0.08 +0.03 +0.03
+  short beside SG putting     +0.03 [-0.01, +0.07]  +0.04 +0.09 -0.02 +0.06 -0.01
+  short beside both form pieces +0.03 [+0.00, +0.05]  +0.01 +0.02 +0.05 +0.05 +0.02
+  3-5 ft beside SG putting    +0.02 [-0.01, +0.04]  +0.05 +0.04 +0.01 +0.00 -0.02
+top 20 points
+  short putting 3-10 ft       +0.6 [+0.2, +1.0]  -0.5 +0.8 +1.3 +1.1 +0.2
+  SG putting last year        +0.4 [+0.0, +0.8]  -0.2 -0.0 +1.2 +1.1 +0.2
+  short beside SG putting     +0.6 [-0.2, +1.4]  -0.7 +2.2 +1.0 +0.5 +0.1
+  short beside both form pieces +0.6 [+0.2, +1.1]  -0.3 +0.7 +1.3 +1.2 +0.2
+  3-5 ft beside SG putting    +0.5 [-0.1, +1.0]  +0.1 +1.0 +1.5 +0.6 -0.6
+    top quarter +0.6 [-0.3, +1.5]  -0.3 -0.5 +1.8 +2.4 -0.2
+    middle half +0.8 [+0.3, +1.3]  -0.1 +1.2 +1.4 +0.8 +0.4
+    bottom quarter -0.8 [-1.7, +0.1]  -4.1 +0.4 -1.3 -0.7 +1.2
+made cut points
+  short putting 3-10 ft       +0.9 [+0.4, +1.5]  +0.6 +1.2 +0.7 +1.5 +0.8
+  SG putting last year        +0.9 [+0.2, +1.5]  +0.4 +0.1 +1.3 +1.0 +1.6
+  short beside SG putting     +0.6 [-0.3, +1.5]  +0.7 +3.4 -1.1 +1.8 -1.4
+  short beside both form pieces +1.0 [+0.4, +1.6]  +0.8 +1.2 +0.7 +1.5 +0.6
+  3-5 ft beside SG putting    +0.3 [-0.3, +1.1]  +0.8 +0.8 +0.2 +0.6 -0.3
+    top quarter -0.1 [-1.1, +0.9]  +1.4 -0.6 +0.1 +1.1 -1.8
+    middle half +1.3 [+0.4, +2.3]  +0.2 +2.3 +0.1 +1.6 +2.4
+    bottom quarter +1.4 [-0.3, +3.0]  +1.3 +2.4 +3.4 +0.8 -0.5
+top 10 points
+  short putting 3-10 ft       +0.4 [+0.1, +0.7]  +0.0 +0.5 +0.6 +0.7 -0.1
+  SG putting last year        +0.3 [-0.0, +0.6]  -0.2 -0.1 +0.6 +1.0 +0.2
+  short beside SG putting     +0.4 [-0.2, +0.9]  +0.4 +1.8 +0.3 -0.0 -0.6
+  short beside both form pieces +0.4 [+0.1, +0.7]  +0.1 +0.5 +0.6 +0.9 -0.1
+  3-5 ft beside SG putting    +0.6 [+0.2, +1.0]  +1.1 +1.1 +1.1 +0.2 -0.2
