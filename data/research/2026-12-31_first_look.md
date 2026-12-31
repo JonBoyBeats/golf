@@ -38,4 +38,4 @@ Public preview of the predictions archive: top seven golfers per event, 2020 to 
 - In the biggest fifth of adjustments (3.5 points or more) the direction was right: raised golfers finished top 20 6.6 points more often than baseline said (raised 5.4 on average); lowered ones 6.0 less often (lowered 5.4).
 - Favorites only, so it says nothing about the middle or bottom of a field.
 
-Data Golf's terms allow personal use only, no redistribution, so its raw data stays out of this public repo.
+Data Golf's terms say personal use only, no redistribution. Jon decided on 2026-12-31 that its files can go in this repo (see NOTES.md).

@@ -9,7 +9,7 @@ Jon wants research and testing first, not a build. Don't originate a model from 
 
 ## Where it stands
 - Jon bought Data Golf Scratch PLUS yearly. The key is in the environment as `DATAGOLF_API_KEY`; `datagolf.com` and `feeds.datagolf.com` are allowed. **No API call has been made yet.** Limit: 45 requests a minute. The key goes in the URL, so never print or save full request URLs.
-- Data Golf's terms: personal use, no redistribution. Raw data never goes in this public repo. Where to keep it is not settled; a private repo was suggested to Jon.
+- Jon's call, 2026-12-31: Data Golf files can go in this public repo. He was told their terms say personal use, no redistribution. Save what we pull under `data/datagolf/`. The API key never goes in the repo.
 - Five Betsperts events are in `data/betsperts/2026`. File problems are listed in the first-look note (Cadillac adjusted is a copy of Truist's).
 - Betsperts does not appear to keep past expert models, so save each week's from here on.
 
