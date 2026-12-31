@@ -27,3 +27,5 @@
 - 2026-12-31 Jon: turn over every stone on 2020 to 2024 before the 2025 and 2026 check. Remaining angles are listed in the plan.
 - 2026-12-31 Jon: the model may treat tiers or groups of golfers differently if the data says so. Tested on 2020 to 2024: separate weights by tier did worse, but leaning on the score outside Data Golf's top 30 looked right. Reopen at the 2025 and 2026 check.
 - 2026-12-31 Jon: groups of tournaments may also be treated differently (course history at the Masters, long or technical courses), and look for stats that beat Data Golf at every level: made cut, top 20, top 10, top 5. Tested on 2020 to 2024 in `data/research/round7_levels_and_events`. Reopen at the 2025 and 2026 check.
+- 2026-12-31 Jon: keep the weekly sheet simple: Data Golf, then the JBB Score (his name for our score), then floor/ceiling, then tags. No clutter; it must be easy to read and decide from. Reopen if a new column would change decisions.
+- 2026-12-31 Jon: Betsperts expert models can be tracked on the side this season and folded in only if they prove themselves. They overlap Data Golf 0.81 to 0.90 on the five 2026 events. Reopen after a mid-season review.
