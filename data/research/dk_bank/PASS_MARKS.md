@@ -9,3 +9,6 @@ Types: plain, popular golfer misses, two or more studs miss, one tournament at a
 3. **Our edge.** The best of our types should beat the public-style bank. If not, say so.
 4. **Mixing.** A mixed bank is kept only if it beats its best single type on mark 1 or ties it and wins mark 2.
 5. **Size.** Report what 20,000 and 50,000 add. Whether bigger is better is settled in the cut step, not here.
+
+## Settings locked before the confirming half
+plain, popular, studs, shapes, tourney:.25:4:5, public, lean:10, leanweeks:10:60:10, leanpopular:10, leanstuds:10. "Lean" types were added during tuning: start from projected ownership, then lean to golfers we like more than their salary. They are compared with both plain and public. Tuning runs before the seed fix (plain shared random draws with the field) were thrown out.
