@@ -33,3 +33,4 @@
 - 2026-12-31 Result: JBB Score version 1 passed the one-time 2025 and 2026 check: 52.1% of close calls outside the top 30, and +2.0 top 20 points for liked and tagged golfers. Small edge, so it is a tiebreaker. The Bomber tag did not hold up. Reopen from live weekly grading.
 - 2027-01-01 Jon: the use is peer groups, not head to head: in each group of 4 to 8 similar golfers, who are the best two and the two to fade. DK groups by salary, Underdog by ADP. Those group golfers only; they stay out of the model.
 - 2027-01-01 Jon: JBB Score, floor and ceiling show as numbers, not symbols or words. Tags stay as words. This replaces the arrows in the locked layout; the recipe is unchanged.
+- 2027-01-01 Jon: he uses the numbers fluidly, not in fixed groups: is there a clear tier break or order in the Data Golf number, and does JBB support it or not? He told us not to build the sheet yet. Reopen when he says build.
