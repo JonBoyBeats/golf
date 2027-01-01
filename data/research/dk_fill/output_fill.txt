@@ -1,0 +1,63 @@
+
+THE TEN, try (78 slates)   lineups top 10%, top 1% | weeks with a top 10%, a top 1% | all ten in bottom half | golfers, most used
+  ten best                    15.9%  1.28% |  54%  12% |   4% |   16   96%
+  ten best, 2+ different      14.5%  1.79% |  56%  14% |   4% |   17   95%
+  ten best, 3+ different      13.2%  1.15% |  60%  12% |   3% |   19   87%
+  ten best, 70% max           15.4%  1.28% |  56%  10% |   1% |   17   70%
+  ten best, 50% max           15.8%  1.30% |  64%  10% |   1% |   19   51%  short 9.9
+  ten best, 30% max           14.7%  1.32% |  62%  10% |   0% |   21   39%  short 7.9
+  3+ different, 50% max       15.4%  1.54% |  67%  13% |   0% |   19   50%
+  random from top 50          13.9%  1.25% |  59%  10% |   2% |   19   92%
+  random from top 200         13.7%  1.46% |  63%  12% |   1% |   21   86%
+  random from top 500         13.4%  1.57% |  65%  13% |   1% |   23   80%
+  random from top 2,000       12.3%  1.24% |  67%  11% |   0% |   26   72%
+WHOLE WEEK, try   money in top 20%, top 10%, top 1% | weeks with a top 1% | golfers | return (noisy) | weeks up, weeks losing 75%+
+  Jon: 10 / 30 from top 200 / 110 from top 500   25.0%  14.4%  1.46% |  56% |  45 |  +70% |  38%  23%
+  same, ten best straight                        26.9%  14.7%  1.31% |  55% |  45 |   +9% |  33%  23%
+  same, ten random from top 50                   25.9%  13.4%  1.30% |  55% |  45 |  +36% |  32%  19%
+  30 from top 50, 110 from top 200               25.0%  14.5%  1.49% |  54% |  41 |  +79% |  38%  26%
+  30 from top 500, 110 from top 2,000            24.8%  14.4%  1.46% |  66% |  53 |  +75% |  38%  18%
+  only 10 more in the 20-maxes                   25.1%  14.5%  1.48% |  56% |  46 |  +75% |  38%  26%
+  20 more in the 20-maxes                        25.0%  14.4%  1.47% |  56% |  46 |  +71% |  38%  22%
+
+THE TEN, confirm (77 slates)   lineups top 10%, top 1% | weeks with a top 10%, a top 1% | all ten in bottom half | golfers, most used
+  ten best                    17.7%  1.95% |  58%  12% |   5% |   16   96%
+  ten best, 2+ different      17.3%  2.08% |  57%  13% |   4% |   17   94%
+  ten best, 3+ different      14.2%  1.95% |  60%  17% |   0% |   19   86%
+  ten best, 70% max           16.2%  1.82% |  58%  13% |   4% |   17   70%
+  ten best, 50% max           13.8%  1.56% |  61%  14% |   4% |   19   51%  short 9.8
+  ten best, 30% max           13.7%  1.98% |  62%  14% |   0% |   20   40%  short 7.8
+  3+ different, 50% max       14.5%  1.69% |  66%  16% |   1% |   19   50%
+  random from top 50          14.9%  1.59% |  59%  12% |   1% |   19   92%
+  random from top 200         14.4%  1.30% |  63%  11% |   1% |   21   85%
+  random from top 500         13.5%  1.31% |  64%  11% |   1% |   23   80%
+  random from top 2,000       12.7%  1.33% |  68%  12% |   1% |   26   71%
+WHOLE WEEK, confirm   money in top 20%, top 10%, top 1% | weeks with a top 1% | golfers | return (noisy) | weeks up, weeks losing 75%+
+  Jon: 10 / 30 from top 200 / 110 from top 500   26.1%  14.2%  1.51% |  55% |  45 |   -1% |  30%  21%
+  same, ten best straight                        29.3%  16.0%  1.67% |  54% |  45 |  +17% |  35%  26%
+  same, ten random from top 50                   26.8%  14.5%  1.47% |  55% |  45 |  +20% |  31%  26%
+  30 from top 50, 110 from top 200               26.4%  14.4%  1.55% |  48% |  40 |   +1% |  35%  23%
+  30 from top 500, 110 from top 2,000            25.8%  13.9%  1.51% |  58% |  53 |   +5% |  32%  21%
+  only 10 more in the 20-maxes                   26.0%  14.1%  1.52% |  55% |  45 |   -0% |  30%  21%
+  20 more in the 20-maxes                        26.0%  14.1%  1.50% |  55% |  45 |   -1% |  30%  21%
+
+both halves, minus "ten best": top 10% rate | weeks with a top 10% | weeks with a top 1%
+  ten best, 2+ different    -0.9 [-2.1, +0.3]       | +0.6 [-2.6, +3.9]       | +1.9 [+0.0, +3.9]
+  ten best, 3+ different    -3.1 [-5.0, -1.3]       | +3.9 [-2.6, +10.3]      | +2.6 [-0.6, +5.8]
+  ten best, 70% max         -1.0 [-2.1, +0.1]       | +1.3 [-3.2, +5.8]       | +0.0 [-1.3, +1.3]
+  ten best, 50% max         -1.9 [-3.5, -0.4]       | +6.5 [+1.3, +12.3]      | +0.6 [-1.9, +3.2]
+  ten best, 30% max         -2.6 [-4.6, -0.5]       | +5.8 [-1.3, +12.3]      | +0.6 [-3.2, +4.5]
+  3+ different, 50% max     -1.8 [-3.9, +0.1]       | +10.3 [+4.5, +16.8]     | +2.6 [-1.3, +6.5]
+  random from top 50        -2.4 [-3.7, -1.0]       | +2.8 [-1.7, +7.4]       | -0.3 [-3.2, +2.4]
+  random from top 200       -2.7 [-4.4, -1.0]       | +7.3 [+2.2, +12.5]      | +0.1 [-3.3, +3.3]
+  random from top 500       -3.4 [-5.3, -1.6]       | +8.3 [+3.3, +13.5]      | +0.2 [-3.2, +3.7]
+  random from top 2,000     -4.3 [-6.6, -2.1]       | +11.2 [+5.8, +16.9]     | -0.3 [-4.1, +3.4]
+
+both halves, minus Jon plan: money in top 10% | top 1% | spread of weekly return
+  same, ten best straight                       +1.1 [-0.1, +2.3]       | +0.0 [-0.3, +0.3]     | money in top 10% swings 16 vs 12
+  same, ten random from top 50                  -0.4 [-1.3, +0.5]       | -0.1 [-0.4, +0.2]     | money in top 10% swings 13 vs 12
+  30 from top 50, 110 from top 200              +0.1 [-0.1, +0.3]       | +0.0 [-0.0, +0.1]     | money in top 10% swings 13 vs 12
+  30 from top 500, 110 from top 2,000           -0.1 [-0.2, +0.0]       | +0.0 [-0.0, +0.0]     | money in top 10% swings 12 vs 12
+  only 10 more in the 20-maxes                  +0.0 [-0.1, +0.1]       | +0.0 [-0.0, +0.0]     | money in top 10% swings 12 vs 12
+  20 more in the 20-maxes                       +0.0 [-0.0, +0.0]       | +0.0 [-0.0, +0.0]     | money in top 10% swings 12 vs 12
+weekly cost 405.0 | return all weeks, Jon plan +34.6 [-8.6, +103.3]
