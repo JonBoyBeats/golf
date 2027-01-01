@@ -10,3 +10,6 @@
 6. **Bank size.** 50,000 is worth it only if the 2,000 kept from it beat the 2,000 kept from 30,000.
 
 Also reported: top 10% and top 0.1% rates, and the earlier group pick rerun from the kept lineups.
+
+## Locked before the confirming half
+3,000 simulated tournaments. Keep by the average of two rankings: projection, and the sim chance of a top 10% finish. Everything else is reported beside it.

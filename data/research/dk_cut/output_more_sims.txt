@@ -1,0 +1,13 @@
+20 slates. bank top 1% 0.89%, top 10% 9.3%. Two separate 1,000-tournament runs agree on a lineup's top 10% chance: 0.73
+ranked by                    keep 2,000: top 1%, top 10% | keep 100: top 1%, top 10% | total ownership  projection vs bank  salary
+projection                         1.05%   11.8%           1.20%   12.6%            93           +12.3         49658
+1,000 sims: top 10%                1.21%   11.7%           1.35%   13.5%            80            +8.8         49631
+1,000 sims: top 1%                 1.14%   10.2%           0.70%   10.8%            72            +5.5         49532
+1,000 sims: payout                 1.10%   10.4%           0.65%    9.8%            71            +4.6         49502
+3,000 sims: top 10%                1.34%   12.1%           1.50%   13.8%            80            +9.7         49673
+3,000 sims: top 1%                 1.25%   10.8%           1.70%   12.7%            70            +6.5         49600
+3,000 sims: payout                 1.28%   11.1%           1.45%   12.3%            70            +6.1         49591
+9,000 sims: top 10%                1.24%   11.6%           1.05%   12.2%            80           +10.0         49690
+9,000 sims: top 1%                 1.16%   10.5%           1.30%   11.0%            69            +7.2         49643
+9,000 sims: payout                 1.19%   10.5%           1.50%   11.5%            69            +7.2         49646
+sim average points                 1.19%   12.5%           1.35%   14.7%            95           +11.4         49679
