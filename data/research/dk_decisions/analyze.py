@@ -1,6 +1,7 @@
 """Does our stuff (Data Golf, JBB, Floor, Ceiling, Tags) lead to good DraftKings decisions, with no projections? Locked version 1, nothing tuned.
 Peers: everyone priced within $300, widened by $100 until there are at least 5, and never more than the 10 nearest. Salary only decides who is compared.
 Graded on DraftKings points against those peers, and on big scores (top tenth of the slate). 'Gap' is Data Golf strokes a round above the peer average.
+Gap, points and big scores are all judged against what each golfer's own price normally brings, so the priciest golfer in a tier gets no head start.
 Ownership here is the real number from a big contest, known only after lock; live we would only have a guess."""
 import sys,json,gzip,numpy as np
 from pathlib import Path
@@ -17,12 +18,16 @@ def build():
         if k.sum()<40: continue
         g=lambda c:np.array([D[i].get(c) if i in D and D[i].get(c) is not None else np.nan for i in ids],float)
         o=dict(year=r['year'],event=r['event'],major=r['major'],sal=g('salary')[k],pts=g('total_pts')[k],own=100*g('ownership')[k],x=r['x'][k],rank=r['rank'][k],jbb=pct(r['raw'])[k],floor=pct(r['floorv'])[k],ceil=pct(r['ceilv'])[k],vol=r['tags']['Volatile'][k],names=[n for n,z in zip(r['names'],k) if z])
-        n=k.sum(); o['big']=(o['pts']>=np.quantile(o['pts'],.9)).astype(float); G=np.full((n,8),np.nan); o['peers']=np.zeros(n)
+        o['big']=(o['pts']>=np.quantile(o['pts'],.9)).astype(float); O.append(o)
+    f=lambda o:np.c_[np.ones(len(o['sal'])),(s:=(o['sal']-7500)/1000),s**2,s**3]; X=np.concatenate([f(o) for o in O])   # what each price normally brings, all events together
+    C={c:np.linalg.lstsq(X,np.concatenate([o[c]-o[c].mean() for o in O]),rcond=None)[0] for c in ('pts','big','x')}
+    for o in O:
+        n=len(o['sal']); R={c:o[c]-f(o)@C[c] for c in C}; G=np.full((n,8),np.nan); o['peers']=np.zeros(n)
         for j in range(n):
             a=abs(o['sal']-o['sal'][j]); a[j]=1e9; w=300
             while (a<=w).sum()<5: w+=100
-            p=np.argsort(a,kind='stable')[:min(10,int((a<=w).sum()))]; o['peers'][j]=len(p); G[j]=[o['x'][j]-o['x'][p].mean(),o['pts'][j]-o['pts'][p].mean(),100*(o['big'][j]-o['big'][p].mean()),(o['x'][p]<o['x'][j]).mean(),o['x'][p].std(),o['own'][j]-np.nanmean(o['own'][p]) if (~np.isnan(o['own'][p])).any() else np.nan,o['jbb'][j]-o['jbb'][p].mean(),o['sal'][p].std()]
-        o['gap'],o['dp'],o['db'],o['above'],o['sd'],o['down'],o['dj'],_=G.T; O.append(o)
+            p=np.argsort(a,kind='stable')[:min(10,int((a<=w).sum()))]; o['peers'][j]=len(p); G[j]=[R['x'][j]-R['x'][p].mean(),R['pts'][j]-R['pts'][p].mean(),100*(R['big'][j]-R['big'][p].mean()),(o['x'][p]<o['x'][j]).mean(),o['x'][p].std(),o['own'][j]-np.nanmean(o['own'][p]) if (~np.isnan(o['own'][p])).any() else np.nan,o['jbb'][j]-o['jbb'][p].mean(),o['sal'][p].std()]
+        o['gap'],o['dp'],o['db'],o['above'],o['sd'],o['down'],o['dj'],_=G.T
     return O
 def line(l,O,who):
     W=[]
