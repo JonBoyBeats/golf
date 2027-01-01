@@ -67,7 +67,7 @@ def recipe(ids,names,pc,p20,event,end,courses,G,LAST,B):   # the whole model for
     Z=np.c_[tuple(z(F[:,c]) for c in range(7))]; short=z(Z[:,2]+Z[:,3]); o=np.nan_to_num; score=o(Z[:,0])+o(Z[:,1])+o(short)+rest; major=any(m in event for m in MAJORS); live=(rank>QUIET_RANK)&(not major)
     mid=(rank>n*.25)&(rank<=n*.75); tags={'Bomber':top(F[:,4],.8),'Volatile':top(F[:,5],.8),'Course history':top(F[:,6],.8)&mid}; q=np.argsort(np.argsort(score,kind='stable'),kind='stable')/(n-1); like=q>=LIKE
     floor=o(Z[:,0])+rest+o(short); ceil=o(Z[:,1])+o(Z[:,4])+o(Z[:,5])+o(short)
-    return dict(x=x,rank=rank,nudge=NUDGE*(score-score.mean()),raw=score,like=like,arrow=np.where(~live,0,np.where(q>=STRONG,2,np.where(like,1,np.where(q<=DISLIKE,-1,0)))),live=live,tags=tags,anytag=tags['Bomber']|tags['Volatile']|tags['Course history'],floor=top(floor,.8),ceiling=top(ceil,.8),floorv=floor,ceilv=ceil,major=major)
+    return dict(x=x,rank=rank,nudge=NUDGE*(score-score.mean()),raw=score,like=like,arrow=np.where(~live,0,np.where(q>=STRONG,2,np.where(like,1,np.where(q<=DISLIKE,-1,0)))),live=live,tags=tags,anytag=tags['Bomber']|tags['Volatile']|tags['Course history'],floor=top(floor,.8),ceiling=top(ceil,.8),floorv=floor,ceilv=ceil,major=major,Z=Z,short=short,rest=rest,form=~np.isnan(F[:,0]))
 def run(years):
     ev,G,LAST=load(max(years)); out=[]; BB={}
     for y in years:
