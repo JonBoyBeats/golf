@@ -1,0 +1,14 @@
+155 slates
+after pulling golfers toward the market
+  top 10%: sim said -> happened [90% range], share of lineups
+     6.06% ->  7.00% [6.39%, 7.61%]  4%
+     8.83% ->  9.18% [8.94%, 9.40%]  37%
+    11.23% -> 10.80% [10.47%, 11.12%]  51%
+    13.82% -> 11.65% [10.76%, 12.57%]  8%
+  top 1%: sim said -> happened [90% range], share of lineups
+     0.15% ->  0.65% [0.40%, 0.92%]  1%
+     0.43% ->  0.86% [0.75%, 0.97%]  9%
+     0.77% ->  0.96% [0.90%, 1.02%]  33%
+     1.17% ->  1.04% [0.97%, 1.10%]  41%
+     1.67% ->  1.15% [1.02%, 1.29%]  14%
+  field line, sim vs real: top ten 462 vs 466, top one 532 vs 530, middle 373 vs 383

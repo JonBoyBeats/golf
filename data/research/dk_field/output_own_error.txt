@@ -1,0 +1,6 @@
+78 slates
+ownership off by | top 10% line moves, top 1% line moves (simulated) | same on real results | does the lineup order hold? top 10%, top 1% (1.00 = identical)
+        0%       | 0.6%  1.1% | 0.5%  0.9% | 0.987  0.898
+       10%       | 0.8%  1.2% | 0.7%  1.0% | 0.979  0.882
+       30%       | 1.6%  1.6% | 1.5%  1.5% | 0.942  0.822
+       50%       | 2.5%  2.3% | 2.6%  2.2% | 0.894  0.738

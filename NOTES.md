@@ -49,3 +49,5 @@
 - 2027-01-01 Jon: start at about $300 to $400 a week on DraftKings golf: 10 flagship entries, a few 20-max contests, maybe one 150-max at $0.50 to $1. Showdown is a separate piece for later. Reopen after the first graded weeks.
 - 2027-01-01 Jon: fill like college. Find 10 lineups entered everywhere, vary the rest of each 20-max, put all of those in the 150-max, then fill it out. The bank should include scenarios where favorites or popular golfers miss the cut.
 - 2027-01-01 Jon: the bank, sim/field and cut steps must prove their edge in a backtest. Agree the plan before any build or backtest.
+- 2027-01-01 Jon: work the DraftKings backtest one step at a time, field first; let each step shape the next rather than planning it all.
+- 2027-01-01 Result: field step done, 4 of 5 pass marks met. Checked against about 350,000 real college and NBA lineups. When Data Golf disagrees with the salary, only about 60% of the gap holds up, so the sim now pulls golfers part way to the market. Its top 1% odds are still too sure of themselves. Details: `data/research/dk_field`. Reopen with real golf standings.

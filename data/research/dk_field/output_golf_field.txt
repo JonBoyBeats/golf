@@ -1,0 +1,7 @@
+204 slates, smallest field 10000.0 | worst golfer miss: average 0.9 points, worst slate 1.8 | slates over 3 points: []
+usable lineups in the draw, lowest/10th pct/median [ 869. 2630. 3337.] | entries sharing a lineup 0.766
+total ownership per lineup: average 75%, median 75%; salary 49754
+2020-24: 6/6 9.1% (middle 80% of weeks 2.7 to 18.1), 5/6 26.6%
+   the Memorial Tournament presented by Nationwide 2020 6/6 9.1%, 5/6 26.9%
+   Rocket Mortgage Classic 2020 6/6 3.9%, 5/6 18.8%
+   Workday Charity Open 2020 6/6 3.6%, 5/6 17.0%
