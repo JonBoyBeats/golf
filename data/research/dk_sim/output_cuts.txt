@@ -1,0 +1,26 @@
+how many of six made the cut      6/6    5/6    4/6    3/6
+  whole field                      9%    26%    33%    22%
+  top 20%                         35%    51%    13%     0%
+  top 10%                         50%    44%     6%     0%
+  top 1%                          84%    15%     1%     0%
+  top 0.1%                        96%     4%     1%     0%
+a field lineup with 6/6, 5/6, 4/6 finishes top 20%: [0.871 0.452 0.085]  top 1%: [0.14  0.008 0.005]
+
+share of field with 6/6: average 8.8%, tenth-lowest week 2.5%, tenth-highest 17.2%
+
+most popular golfers: missed the cut, Data Golf expected
+  rank  1- 1: own 30%, missed 13.7%, expected 19.4%, busted (missed or under 50 pts) 15%
+  rank  1- 3: own 26%, missed 20.8%, expected 22.7%, busted (missed or under 50 pts) 22%
+  rank  1- 5: own 24%, missed 23.2%, expected 24.3%, busted (missed or under 50 pts) 24%
+  rank  6-10: own 17%, missed 30.0%, expected 28.9%, busted (missed or under 50 pts) 32%
+  rank 11-20: own 13%, missed 30.8%, expected 31.8%, busted (missed or under 50 pts) 32%
+  rank 21-40: own 8%, missed 35.2%, expected 37.0%, busted (missed or under 50 pts) 37%
+of the 5 most popular, number missing the cut by week (0..5): [0.32 0.3  0.28 0.09 0.   0.  ]
+of the 10 most popular: average 2.66 expected 2.66 | spread real 1.5 if independent 1.43
+same Data Golf cut odds, more vs less owned half:
+  50%-60%: more owned 57.8%, less owned 53.5% (7404)
+  60%-70%: more owned 66.8%, less owned 64.6% (5246)
+  70%-80%: more owned 75.0%, less owned 73.1% (2360)
+  80%-100%: more owned 88.7%, less owned 80.5% (533)
+
+weeks by how many of the 5 most popular missed: field 6/6 share {0: '12.8% (65 weeks)', 1: '8.2% (62 weeks)', 2: '6.5% (57 weeks)', 3: '3.9% (19 weeks)', 4: '5.6% (1 weeks)'}

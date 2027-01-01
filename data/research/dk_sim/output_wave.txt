@@ -1,0 +1,4 @@
+271 two-wave events 2018-2026
+two golfers, same wave: correlation over two rounds +0.008 [+0.006, +0.010] (opposite waves: the same with a minus sign)
+true two-round gap between waves, typical size (luck removed): 0.79 strokes
+by week, biggest tenth of weeks average 0.057 | share of weeks with a gap of 2+ strokes 0.07 1+ 0.347

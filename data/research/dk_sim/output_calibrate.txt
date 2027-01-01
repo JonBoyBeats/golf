@@ -1,0 +1,13 @@
+204 full-field cut events with ownership
+average points: real 51.6 sim 49.3 | spread of one golfer around his average: real 27.1 sim 26.2
+made cut: points real 76.3 sim 74.8; missed real 26.4 sim 24.5; scoring points made-cut spread real 15.9
+by Data Golf cut odds, tenths: cut real/sim, points real/sim
+  0.18/0.15 30/26 | 0.33/0.32 41/37 | 0.41/0.39 45/42 | 0.46/0.44 48/45 | 0.48/0.49 50/48 | 0.53/0.53 53/51 | 0.59/0.57 56/54 | 0.64/0.61 59/57 | 0.67/0.67 62/62 | 0.76/0.76 71/71
+chance of 90+ points: real 0.110 sim 0.093
+chance of 110+ points: real 0.030 sim 0.026
+chance of 120+ points: real 0.014 sim 0.013
+
+HOW SWINGY: one player, weighted by how often the public plays him
+  Golf                               miss 30.2 on an average of 64.5 = 47%
+  College basketball (4199 player-games) miss 10.8 on an average of 23.1 = 47%
+  NBA (407 player-games)             miss 11.0 on an average of 31.2 = 35%
