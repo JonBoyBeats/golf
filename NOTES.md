@@ -31,3 +31,5 @@
 - 2026-12-31 Jon: Betsperts expert models can be tracked on the side this season and folded in only if they prove themselves. They overlap Data Golf 0.81 to 0.90 on the five 2026 events. Reopen after a mid-season review.
 - 2026-12-31 Jon: JBB Score version 1 is locked, with the sheet layout and the pass, promising or fail rule (`data/research/score_v1/LOCKED.md`). 2025 and 2026 get opened once, after the 2024 and 2025 Betsperts files arrive. Changes after that are version 2.
 - 2026-12-31 Result: JBB Score version 1 passed the one-time 2025 and 2026 check: 52.1% of close calls outside the top 30, and +2.0 top 20 points for liked and tagged golfers. Small edge, so it is a tiebreaker. The Bomber tag did not hold up. Reopen from live weekly grading.
+- 2027-01-01 Jon: the use is peer groups, not head to head: in each group of 4 to 8 similar golfers, who are the best two and the two to fade. DK groups by salary, Underdog by ADP. Those group golfers only; they stay out of the model.
+- 2027-01-01 Jon: JBB Score, floor and ceiling show as numbers, not symbols or words. Tags stay as words. This replaces the arrows in the locked layout; the recipe is unchanged.
