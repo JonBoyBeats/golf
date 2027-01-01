@@ -51,3 +51,5 @@
 - 2027-01-01 Jon: the bank, sim/field and cut steps must prove their edge in a backtest. Agree the plan before any build or backtest.
 - 2027-01-01 Jon: work the DraftKings backtest one step at a time, field first; let each step shape the next rather than planning it all.
 - 2027-01-01 Result: field step done, 4 of 5 pass marks met. Checked against about 350,000 real college and NBA lineups. When Data Golf disagrees with the salary, only about 60% of the gap holds up, so the sim now pulls golfers part way to the market. Its top 1% odds are still too sure of themselves. Details: `data/research/dk_field`. Reopen with real golf standings.
+- 2027-01-01 Jon: one simulated field for every DraftKings golf contest, no separate fields by contest type. This replaces the idea of a field per contest.
+- 2027-01-01 Jon: bank goal is to hold lineups close to the week's best. Measure exact, 5 of 6 and 4 of 6 matches to the top 10, and try 20,000 and 50,000 lineup banks. Idea to test: lineups must score well in all three projection sources.

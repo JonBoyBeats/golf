@@ -1,0 +1,16 @@
+78 slates
+                        stars+scrubs  balanced  $10k+ golfers  under $7k  high-low gap  salary
+field                           10%       16%         0.82         0.88         3717     49764
+real top 10 lineups              8%       19%         0.74         0.83         3619     49660
+bank: tight                     13%        9%         0.90         1.23         4009     49248
+bank: loose                     20%        5%         1.02         1.51         4244     49248
+bank: no opinion                27%        2%         1.15         1.76         4461     49248
+top 10 minus field (90 pct range): stars+scrubs [-4%, 0%], balanced [-1%, 7%]
+
+share of real top 10 lineups the bank holds: exactly | 5+ of 6 | 4+ of 6 | different lineups
+tight, 10,000               0.0%      10%      91%      9994
+tight, 50,000               0.4%      34%     100%     49854
+loose, 10,000               0.0%       4%      92%      9999
+loose, 50,000               0.3%      23%     100%     49979
+no opinion, 10,000          0.0%       3%      81%      9999
+no opinion, 50,000          0.0%      13%      99%     49988
