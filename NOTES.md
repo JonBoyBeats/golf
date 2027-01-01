@@ -34,3 +34,5 @@
 - 2027-01-01 Jon: the use is peer groups, not head to head: in each group of 4 to 8 similar golfers, who are the best two and the two to fade. DK groups by salary, Underdog by ADP. Those group golfers only; they stay out of the model.
 - 2027-01-01 Jon: JBB Score, floor and ceiling show as numbers, not symbols or words. Tags stay as words. This replaces the arrows in the locked layout; the recipe is unchanged.
 - 2027-01-01 Jon: he uses the numbers fluidly, not in fixed groups: is there a clear tier break or order in the Data Golf number, and does JBB support it or not? He told us not to build the sheet yet. Reopen when he says build.
+- 2027-01-01 Jon: the three yardsticks are fine for now (JBB for strokes, Floor for made cuts, Ceiling for top 10s). No sheet build yet.
+- 2027-01-01 Jon: pivot to fantasy points. He will use three outside projections and learn over the first few months which help. No originating our own. Open question: are Data Golf, JBB, Floor/Ceiling and Tags enough to break ties among similar DraftKings salaries, or is a stripped-down projection of our own worth it?
