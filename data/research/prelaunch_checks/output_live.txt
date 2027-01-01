@@ -1,0 +1,31 @@
+1. TIME OF YEAR (ranked 31+, no majors; close calls won %, then extra points beyond Data Golf)
+  January                   23 events | close calls +51.5 [+49.1, +53.7] | JBB liked: top 20 -0.8 [-2.9, +1.3], made cut -1.4 [-5.5, +2.9] | disliked made cut -2.5 [-5.5, +1.0]
+  February                  28 events | close calls +54.2 [+52.3, +56.3] | JBB liked: top 20 +4.3 [+1.6, +7.0], made cut +4.6 [+0.7, +8.3] | disliked made cut -4.1 [-7.0, -1.3]
+  March to August          166 events | close calls +52.3 [+51.2, +53.4] | JBB liked: top 20 +2.0 [+0.8, +3.3], made cut +2.5 [+0.7, +4.3] | disliked made cut -1.6 [-2.7, -0.3]
+  September to December     56 events | close calls +53.0 [+50.7, +55.1] | JBB liked: top 20 +1.8 [-0.4, +4.0], made cut +2.1 [-1.0, +5.2] | disliked made cut -2.3 [-4.8, +0.4]
+  January and February      51 events | close calls +52.9 [+51.3, +54.5] | JBB liked: top 20 +1.8 [-0.0, +3.8], made cut +1.6 [-1.3, +4.7] | disliked made cut -3.3 [-5.5, -1.2]
+  rest of the year         222 events | close calls +52.5 [+51.5, +53.5] | JBB liked: top 20 +1.9 [+0.9, +3.0], made cut +2.3 [+0.8, +3.8] | disliked made cut -1.8 [-2.9, -0.6]
+  Jan-Feb minus the rest, close calls +0.4 [-1.5, +2.3]
+  close calls in Jan-Feb by year {2020: np.float64(51.2), 2021: np.float64(54.2), 2022: np.float64(50.8), 2023: np.float64(52.5), 2024: np.float64(53.8), 2025: np.float64(54.4), 2026: np.float64(54.7)}
+  Data Golf itself, sorting the field: Jan-Feb 0.337, rest 0.377
+
+2. BLIND SPOTS: share of the field
+  January                 no form pieces 23%  no short putting 28%  neither 23%  | of golfers ranked 31-100: no form 16%
+  February                no form pieces 18%  no short putting 23%  neither 17%  | of golfers ranked 31-100: no form 16%
+  March to August         no form pieces 23%  no short putting 33%  neither 22%  | of golfers ranked 31-100: no form 18%
+  September to December   no form pieces 24%  no short putting 41%  neither 22%  | of golfers ranked 31-100: no form 20%
+  The American Express    no form pieces 24%  no short putting 29%  neither 24%  | of golfers ranked 31-100: no form 17%
+     2020 The American Express 155 golfers, blind on form 39 neither 36
+     2021 The American Express 155 golfers, blind on form 23 neither 21
+     2022 The American Express 156 golfers, blind on form 41 neither 41
+     2023 The American Express 155 golfers, blind on form 35 neither 34
+     2024 The American Express 155 golfers, blind on form 48 neither 48
+     2025 The American Express 156 golfers, blind on form 42 neither 42
+     2026 The American Express 156 golfers, blind on form 36 neither 34
+  why no form: under 50 tracked rounds 80%, has 50 but too few lately 20%
+
+3. DOES JBB WORK BETTER WHERE IT CAN SEE? ranked 31+, no majors
+  sees form and putting   close calls +52.7 [+51.8, +53.8] | disliked made cut -1.5 [-2.8, -0.2] | liked top 20 +2.1 [+1.0, +3.1] | everyone made cut +0.3 [-0.3, +1.0]
+  sees form only          close calls +52.9 [+49.6, +56.2] | disliked made cut -3.8 [-6.1, -1.4] | liked top 20 +1.8 [-0.6, +4.5] | everyone made cut -0.3 [-1.6, +0.9]
+  no form pieces          close calls +58.3 [+42.2, +74.2] | disliked made cut -4.1 [-7.1, -1.1] | liked top 20 -0.7 [-2.5, +1.2] | everyone made cut -0.8 [-1.8, +0.2]
+  JBB number golfers it cannot see end up with: middle half 36 to 64, share 80+ 2%, share 20 or less 7%
