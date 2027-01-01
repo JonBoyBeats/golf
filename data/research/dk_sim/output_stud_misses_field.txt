@@ -1,0 +1,5 @@
+most popular golfer misses     happens 19% | top 1% line moves -7.5 pts | lineups without him / with at most one of the five (71% of field): top 1% chance 1.00% -> 1.38%
+2+ of five most popular miss   happens 34% | top 1% line moves -7.4 pts | lineups without him / with at most one of the five (70% of field): top 1% chance 1.00% -> 1.16%
+3+ miss                        happens 9% | top 1% line moves -14.0 pts | lineups without him / with at most one of the five (70% of field): top 1% chance 1.00% -> 1.28%
+without the most popular golfer: with 2+ other studs (Data Golf 2-5) 1.13% -> 1.54% when he misses; with none 0.92% -> 1.29%
+weeks with the most dominant favorite (wins 20%): others in the top five gain -0.3 pts when he misses, win chance x1.14; rank 51+ x1.33

@@ -1,19 +1,19 @@
                         lineups top 1%  top 10%  top 20%  avg finish | weeks with a top 1%, a top 10%, a 6/6 | golfers, most used | sim said weeks with a top 1%
-projection, 50% cap          1.10%       14.1%    26.3%     44.9%   |       16%         76%       64%       |    26       50% |     32%
-projection, 30% cap          1.27%       12.9%    24.5%     46.6%   |       22%         82%       73%       |    35       30% |     33%
-as a group, no cap           1.10%       12.4%    24.5%     45.7%   |       19%         89%       74%       |    39       54% |     47%
-as a group, 50% cap          1.23%       12.5%    24.4%     46.0%   |       22%         87%       74%       |    39       48% |     47%
-as a group, 30% cap          1.27%       12.0%    23.3%     46.9%   |       22%         88%       78%       |    41       30% |     45%
+projection, 50% cap          1.18%       14.1%    26.1%     44.8%   |       18%         76%       64%       |    26       50% |     31%
+projection, 30% cap          1.32%       12.9%    24.2%     46.6%   |       23%         82%       73%       |    35       30% |     32%
+as a group, no cap           1.37%       12.9%    25.0%     45.8%   |       23%         91%       76%       |    39       55% |     47%
+as a group, 50% cap          1.32%       12.6%    24.7%     46.0%   |       22%         89%       76%       |    39       48% |     47%
+as a group, 30% cap          1.13%       11.9%    23.6%     46.9%   |       20%         85%       77%       |    41       30% |     45%
 
 minus projection 50% cap, 90% ranges
-  projection, 30% cap      top 1% +0.2 [-0.1, +0.5] | top 10% -1.2 [-2.3, -0.2] | weeks with a top 1% +5.9 [+1.5, +10.3] | weeks with a top 10% +6.4 [+1.5, +11.3] | weeks with a 6/6 +9.3 [+4.9, +13.7]
-  as a group, no cap       top 1% +0.0 [-0.3, +0.3] | top 10% -1.7 [-3.1, -0.4] | weeks with a top 1% +2.9 [-2.5, +8.3] | weeks with a top 10% +12.7 [+7.4, +17.6] | weeks with a 6/6 +9.8 [+3.9, +15.7]
-  as a group, 50% cap      top 1% +0.1 [-0.2, +0.5] | top 10% -1.7 [-3.0, -0.4] | weeks with a top 1% +6.4 [+0.5, +12.3] | weeks with a top 10% +10.8 [+5.9, +15.7] | weeks with a 6/6 +10.3 [+4.4, +16.2]
-  as a group, 30% cap      top 1% +0.2 [-0.2, +0.5] | top 10% -2.1 [-3.6, -0.8] | weeks with a top 1% +6.4 [+0.5, +11.8] | weeks with a top 10% +11.8 [+6.8, +17.2] | weeks with a 6/6 +14.7 [+9.3, +20.6]
+  projection, 30% cap      top 1% +0.1 [-0.1, +0.4] | top 10% -1.1 [-2.2, -0.1] | weeks with a top 1% +4.9 [+0.5, +9.3] | weeks with a top 10% +5.9 [+1.0, +10.8] | weeks with a 6/6 +9.3 [+4.9, +13.7]
+  as a group, no cap       top 1% +0.2 [-0.2, +0.6] | top 10% -1.2 [-2.5, +0.1] | weeks with a top 1% +4.9 [-1.5, +11.3] | weeks with a top 10% +14.2 [+8.3, +19.6] | weeks with a 6/6 +12.3 [+6.4, +18.1]
+  as a group, 50% cap      top 1% +0.1 [-0.2, +0.5] | top 10% -1.5 [-2.8, -0.2] | weeks with a top 1% +3.4 [-2.9, +9.3] | weeks with a top 10% +12.3 [+6.4, +17.6] | weeks with a 6/6 +12.3 [+6.4, +18.6]
+  as a group, 30% cap      top 1% -0.0 [-0.4, +0.3] | top 10% -2.2 [-3.7, -0.8] | weeks with a top 1% +1.5 [-4.4, +7.4] | weeks with a top 10% +8.3 [+2.5, +14.2] | weeks with a 6/6 +13.2 [+7.4, +19.1]
 
 weeks with a top 1% / a top 10% / a 6/6, when 0-1 of five most popular missed, then 2+
-  projection, 50% cap        15%   79%   73% |   17%   71%   48%
-  projection, 30% cap        21%   81%   82% |   22%   84%   58%
-  as a group, no cap         20%   88%   78% |   16%   90%   66%
-  as a group, 50% cap        23%   87%   80% |   21%   86%   65%
-  as a group, 30% cap        23%   89%   83% |   21%   86%   71%
+  projection, 50% cap        18%   80%   73% |   18%   71%   48%
+  projection, 30% cap        24%   82%   82% |   21%   83%   58%
+  as a group, no cap         24%   91%   81% |   21%   90%   68%
+  as a group, 50% cap        24%   90%   81% |   18%   87%   68%
+  as a group, 30% cap        19%   86%   80% |   21%   83%   73%

@@ -1,104 +1,104 @@
 204 slates, 20 lineups each; $1 made-up top-heavy contest paying out 85%
 
 rank by                     cap  golfers  made  most used lineup pts   own   6/6 avg finish  top 20%  top 10%  top 1%   return [90%]          losing weeks
-projection                 100%     24.1  20.0        92%      400.0    88 12.5%       43.3     26.9     13.9    1.52   +24% [-7%, +61%]   68%
-projection                  80%     23.9  20.0        79%      398.8    87 12.1%       43.7     26.1     13.6    1.37   +42% [+1%, +91%]   72%
-projection                  60%     24.5  20.0        60%      397.0    85 12.0%       44.6     25.6     13.0    1.25   +38% [-2%, +86%]   72%
-projection                  50%     25.9  20.0        50%      394.9    84 11.7%       45.5     24.7     12.7    1.08   +34% [-6%, +83%]   74%
-projection                  40%     28.6  20.0        40%      394.1    81 11.6%       45.9     24.3     12.9    1.23   +34% [-6%, +84%]   75%
-projection                  30%     33.9  20.0        30%      392.4    77 10.7%       46.7     23.6     12.4    1.15   +27% [-10%, +74%]   75%
-projection                  20%     44.2  19.7        20%      387.7    71 10.0%       48.6     22.0     11.4    1.36   +47% [-4%, +109%]   75%
-sim top 1%                 100%     31.3  20.0        81%      392.6    77 10.0%       46.7     22.7     11.3    1.47   -1% [-21%, +20%]   75%
-sim top 1%                  80%     31.4  20.0        75%      392.7    77 10.1%       46.7     22.9     11.5    1.37   -2% [-22%, +19%]   75%
-sim top 1%                  60%     32.3  20.0        60%      393.0    76 10.2%       46.5     22.9     11.9    1.37   -0% [-20%, +21%]   74%
-sim top 1%                  50%     33.1  20.0        50%      392.9    75 10.2%       46.6     22.9     12.0    1.32   +0% [-19%, +20%]   73%
-sim top 1%                  40%     35.1  20.0        40%      393.1    74 10.5%       46.4     23.1     12.0    1.47   +2% [-13%, +19%]   72%
-sim top 1%                  30%     39.2  20.0        30%      390.8    72 10.2%       47.4     22.5     11.6    1.40   +35% [-13%, +88%]   71%
-sim top 1%                  20%     47.3  19.8        20%      385.6    67  9.2%       49.5     20.3     10.0    0.98   +1% [-30%, +44%]   79%
-sim payout                 100%     38.1  20.0        71%      392.3    73 10.4%       46.9     23.3     12.1    1.20   +32% [-12%, +85%]   72%
-sim payout                  80%     38.1  20.0        69%      392.4    73 10.4%       46.9     23.3     12.1    1.13   +31% [-13%, +83%]   74%
-sim payout                  60%     38.6  20.0        58%      392.4    73 10.1%       46.9     23.3     12.0    1.25   +31% [-13%, +83%]   71%
-sim payout                  50%     39.2  20.0        50%      392.1    72 10.1%       47.0     23.1     11.9    1.32   +33% [-11%, +86%]   70%
-sim payout                  40%     40.7  20.0        40%      391.6    71 10.2%       47.2     22.9     12.0    1.52   +39% [-5%, +93%]   69%
-sim payout                  30%     43.9  20.0        30%      390.2    69  9.5%       47.6     22.4     11.5    1.40   +11% [-17%, +52%]   71%
-sim payout                  20%     50.0  19.8        20%      386.1    66  9.7%       49.2     20.7     10.6    1.03   -17% [-28%, -6%]   78%
-half projection half sim   100%     34.9  20.0        76%      393.9    76 10.2%       46.2     23.7     12.0    1.30   +37% [-9%, +90%]   74%
-half projection half sim    80%     35.1  20.0        72%      393.6    76 10.2%       46.3     23.6     12.0    1.27   +38% [-7%, +92%]   75%
-half projection half sim    60%     35.5  20.0        60%      393.9    75 10.4%       46.2     24.0     12.2    1.35   +41% [-3%, +95%]   71%
-half projection half sim    50%     36.0  20.0        50%      392.9    75 10.2%       46.7     23.5     11.9    1.32   +31% [-12%, +82%]   73%
-half projection half sim    40%     37.4  20.0        40%      391.8    74 10.0%       47.1     22.9     11.4    1.27   +30% [-15%, +81%]   73%
-half projection half sim    30%     40.5  20.0        30%      390.4    72 10.0%       47.6     22.1     11.5    1.27   +33% [-12%, +85%]   73%
-half projection half sim    20%     47.6  19.8        20%      386.0    68  9.8%       49.4     21.0     10.7    1.13   +7% [-23%, +46%]   73%
-chance of 6/6 cuts         100%     22.6  20.0        89%      400.3    88 12.2%       43.2     26.9     13.8    1.50   +25% [-4%, +60%]   69%
-chance of 6/6 cuts          80%     22.4  20.0        79%      399.6    88 12.0%       43.5     26.7     13.8    1.52   +44% [+4%, +93%]   70%
-chance of 6/6 cuts          60%     23.1  20.0        60%      396.8    86 11.5%       44.7     25.3     12.5    1.40   +28% [-8%, +73%]   71%
-chance of 6/6 cuts          50%     24.4  20.0        50%      395.6    84 11.5%       45.2     25.4     12.5    1.35   +29% [-6%, +73%]   72%
-chance of 6/6 cuts          40%     27.3  20.0        40%      394.5    82 11.3%       45.6     24.8     12.5    1.50   +37% [+1%, +80%]   71%
-chance of 6/6 cuts          30%     32.9  20.0        30%      393.0    78 11.1%       46.2     24.0     12.4    1.35   +49% [+1%, +109%]   73%
-chance of 6/6 cuts          20%     43.3  19.8        20%      389.2    71 10.2%       47.9     23.1     11.4    1.40   +30% [-3%, +72%]   75%
-half projection half 6/6   100%     23.3  20.0        91%      400.8    88 12.5%       42.9     27.3     14.1    1.45   +24% [-6%, +60%]   69%
-half projection half 6/6    80%     23.1  20.0        79%      399.7    88 12.1%       43.3     26.8     13.8    1.42   +45% [+1%, +98%]   71%
-half projection half 6/6    60%     23.8  20.0        60%      396.8    86 11.6%       44.7     25.3     13.3    1.25   +34% [-7%, +86%]   72%
-half projection half 6/6    50%     25.3  20.0        50%      395.2    84 11.5%       45.3     24.9     12.6    1.25   +34% [-8%, +86%]   72%
-half projection half 6/6    40%     27.8  20.0        40%      394.0    82 11.8%       45.9     24.9     12.9    1.25   +39% [-2%, +90%]   74%
-half projection half 6/6    30%     33.4  20.0        30%      392.2    78 11.1%       46.7     24.2     12.4    1.20   +37% [-3%, +87%]   75%
-half projection half 6/6    20%     43.6  19.8        20%      387.8    71  9.9%       48.5     22.0     11.3    1.22   +41% [-13%, +108%]   76%
-popular-miss scenarios     100%     23.9  20.0        86%      398.8    86 12.0%       43.8     26.2     13.7    1.54   +19% [-9%, +52%]   71%
-popular-miss scenarios      80%     23.9  20.0        78%      397.7    86 12.1%       44.3     25.7     13.4    1.52   +27% [-4%, +63%]   70%
-popular-miss scenarios      60%     24.3  20.0        60%      396.0    85 11.5%       45.0     25.0     12.6    1.27   +8% [-17%, +39%]   74%
-popular-miss scenarios      50%     26.0  20.0        50%      394.4    83 11.3%       45.8     24.4     13.1    1.23   +30% [-11%, +83%]   75%
-popular-miss scenarios      40%     28.7  20.0        40%      394.1    80 11.4%       45.9     24.0     12.8    1.30   +46% [+2%, +100%]   74%
-popular-miss scenarios      30%     34.2  20.0        30%      392.0    76 10.1%       46.7     23.1     12.6    1.37   +49% [+0%, +110%]   76%
-popular-miss scenarios      20%     44.2  19.7        20%      387.7    71 10.1%       48.6     22.4     11.4    1.29   +1% [-19%, +25%]   75%
+projection                 100%     24.1  20.0        92%      400.0    88 12.5%       43.3     26.5     13.9    1.42   +20% [-6%, +48%]   71%
+projection                  80%     23.9  20.0        79%      398.8    87 12.1%       43.7     25.8     13.5    1.32   +22% [-3%, +51%]   72%
+projection                  60%     24.5  20.0        60%      397.0    85 12.0%       44.6     25.2     13.1    1.15   +22% [-2%, +49%]   74%
+projection                  50%     25.9  20.0        50%      394.9    84 11.7%       45.4     24.4     12.8    1.05   +13% [-9%, +39%]   74%
+projection                  40%     28.6  20.0        40%      394.1    81 11.6%       45.9     24.0     13.0    1.23   +17% [-5%, +43%]   74%
+projection                  30%     33.9  20.0        30%      392.4    77 10.7%       46.8     23.2     12.5    1.23   +10% [-9%, +32%]   76%
+projection                  20%     44.2  19.7        20%      387.7    71 10.0%       48.7     21.6     11.2    1.31   +7% [-13%, +30%]   77%
+sim top 1%                 100%     31.6  20.0        80%      395.8    76 11.8%       45.3     25.7     13.4    1.37   +5% [-15%, +26%]   70%
+sim top 1%                  80%     31.7  20.0        75%      395.8    76 11.7%       45.3     25.6     13.1    1.37   +9% [-12%, +32%]   72%
+sim top 1%                  60%     32.3  20.0        60%      395.0    75 11.8%       45.7     25.1     13.0    1.45   +27% [-9%, +72%]   70%
+sim top 1%                  50%     33.0  20.0        50%      394.5    75 11.5%       45.8     24.7     12.6    1.40   +24% [-11%, +71%]   74%
+sim top 1%                  40%     34.8  20.0        40%      393.5    74 11.2%       46.3     24.5     12.3    1.37   +25% [-12%, +74%]   75%
+sim top 1%                  30%     38.9  20.0        30%      391.8    72 10.8%       46.9     23.3     11.9    1.35   +21% [-13%, +67%]   75%
+sim top 1%                  20%     47.4  19.8        20%      386.7    67 10.0%       49.0     20.9     10.5    1.30   +1% [-28%, +46%]   80%
+sim payout                 100%     38.6  20.0        72%      393.6    72 11.3%       46.0     24.1     12.6    1.67   +24% [-8%, +68%]   69%
+sim payout                  80%     38.7  20.0        69%      393.5    72 11.3%       46.0     24.0     12.6    1.67   +24% [-9%, +68%]   70%
+sim payout                  60%     39.0  20.0        59%      392.7    72 11.3%       46.4     23.6     12.4    1.76   +22% [-9%, +65%]   69%
+sim payout                  50%     39.8  20.0        50%      392.2    71 10.9%       46.6     23.4     12.2    1.59   -7% [-19%, +7%]   71%
+sim payout                  40%     41.1  20.0        40%      391.0    71 10.6%       47.1     22.6     11.7    1.45   -6% [-21%, +10%]   75%
+sim payout                  30%     44.1  20.0        30%      388.8    69 10.4%       48.1     21.7     11.2    1.47   -6% [-20%, +10%]   75%
+sim payout                  20%     50.1  19.8        20%      384.6    66 10.0%       49.9     19.9     10.6    1.33   -12% [-26%, +5%]   79%
+half projection half sim   100%     35.3  20.0        76%      395.9    75 10.8%       45.1     25.1     13.1    1.74   +22% [-9%, +65%]   65%
+half projection half sim    80%     35.3  20.0        72%      395.9    75 11.2%       45.0     25.1     13.0    1.79   +24% [-6%, +67%]   64%
+half projection half sim    60%     35.6  20.0        59%      394.7    75 11.1%       45.6     24.3     13.1    1.72   +24% [-8%, +67%]   68%
+half projection half sim    50%     36.3  20.0        50%      393.4    74 10.8%       46.2     23.7     12.7    1.52   +14% [-16%, +57%]   70%
+half projection half sim    40%     37.5  20.0        40%      391.6    73 10.7%       47.0     23.2     12.0    1.54   +16% [-15%, +59%]   74%
+half projection half sim    30%     40.6  20.0        30%      390.5    71 10.8%       47.4     22.3     11.5    1.57   +37% [-13%, +97%]   76%
+half projection half sim    20%     47.6  19.8        20%      387.2    68 10.1%       48.8     20.6     10.8    1.46   +9% [-22%, +50%]   78%
+chance of 6/6 cuts         100%     22.6  20.0        89%      400.3    88 12.2%       43.2     26.5     13.9    1.30   +17% [-6%, +44%]   68%
+chance of 6/6 cuts          80%     22.4  20.0        79%      399.6    88 12.0%       43.5     26.4     13.9    1.32   +19% [-3%, +45%]   70%
+chance of 6/6 cuts          60%     23.1  20.0        60%      396.8    86 11.5%       44.7     25.1     12.6    1.20   +9% [-11%, +32%]   71%
+chance of 6/6 cuts          50%     24.4  20.0        50%      395.6    84 11.5%       45.2     25.0     12.6    1.23   +10% [-9%, +30%]   72%
+chance of 6/6 cuts          40%     27.3  20.0        40%      394.5    82 11.3%       45.7     24.5     12.7    1.40   +36% [+2%, +79%]   72%
+chance of 6/6 cuts          30%     32.9  20.0        30%      393.0    78 11.1%       46.3     23.6     12.5    1.27   +30% [-3%, +73%]   73%
+chance of 6/6 cuts          20%     43.3  19.8        20%      389.2    71 10.2%       47.9     22.7     11.5    1.43   +30% [-3%, +73%]   75%
+half projection half 6/6   100%     23.3  20.0        91%      400.8    88 12.5%       42.9     26.9     14.1    1.35   +19% [-6%, +48%]   69%
+half projection half 6/6    80%     23.1  20.0        79%      399.7    88 12.1%       43.3     26.3     13.8    1.25   +25% [-2%, +56%]   71%
+half projection half 6/6    60%     23.8  20.0        60%      396.8    86 11.6%       44.7     25.2     13.3    1.03   +14% [-10%, +40%]   72%
+half projection half 6/6    50%     25.3  20.0        50%      395.2    84 11.5%       45.3     24.7     12.9    1.08   +14% [-9%, +41%]   73%
+half projection half 6/6    40%     27.8  20.0        40%      394.0    82 11.8%       45.9     24.5     13.1    1.20   +20% [-4%, +46%]   73%
+half projection half 6/6    30%     33.4  20.0        30%      392.2    78 11.1%       46.7     23.8     12.7    1.20   +15% [-6%, +38%]   74%
+half projection half 6/6    20%     43.6  19.8        20%      387.8    71  9.9%       48.6     21.7     11.4    1.19   -2% [-20%, +20%]   77%
+popular-miss scenarios     100%     23.9  20.0        87%      397.6    87 11.8%       44.3     25.4     13.2    1.40   +17% [-8%, +46%]   73%
+popular-miss scenarios      80%     23.8  20.0        78%      398.0    86 11.8%       44.1     25.2     13.5    1.37   +23% [-2%, +52%]   72%
+popular-miss scenarios      60%     24.6  20.0        60%      395.9    85 11.5%       45.0     24.4     12.7    1.05   +11% [-11%, +38%]   75%
+popular-miss scenarios      50%     26.0  20.0        50%      395.3    83 11.9%       45.4     24.5     13.0    1.10   +10% [-12%, +36%]   75%
+popular-miss scenarios      40%     28.9  20.0        40%      394.2    80 11.2%       45.9     23.9     12.7    1.32   +7% [-10%, +26%]   73%
+popular-miss scenarios      30%     34.4  20.0        30%      392.4    77 10.6%       46.7     22.6     12.2    1.37   +1% [-15%, +19%]   75%
+popular-miss scenarios      20%     44.2  19.7        20%      388.3    71 10.2%       48.4     21.8     11.9    1.09   -9% [-23%, +7%]   77%
 
 Same slates, sim minus projection (cap 50%), 90% ranges: 
-  sim top 1%                top 1%                        +0.25 [-0.12, +0.59]  better on 16%, same on 75%
-  sim top 1%                top 10%                       -0.78 [-2.13, +0.56]  better on 38%, same on 20%
-  sim top 1%                6/6 through the cut           -1.54 [-2.89, -0.17]  better on 34%, same on 33%
-  sim top 1%                avg finish (minus = better)   +1.13 [-0.14, +2.36]  better on 45%, same on 2%
-  sim payout                top 1%                        +0.25 [-0.15, +0.61]  better on 16%, same on 73%
-  sim payout                top 10%                       -0.88 [-2.21, +0.44]  better on 40%, same on 18%
-  sim payout                6/6 through the cut           -1.62 [-2.92, -0.29]  better on 32%, same on 28%
-  sim payout                avg finish (minus = better)   +1.50 [+0.23, +2.74]  better on 44%, same on 2%
-  half projection half sim  top 1%                        +0.25 [-0.15, +0.61]  better on 16%, same on 74%
-  half projection half sim  top 10%                       -0.88 [-2.06, +0.27]  better on 36%, same on 24%
-  half projection half sim  6/6 through the cut           -1.57 [-2.82, -0.32]  better on 28%, same on 37%
-  half projection half sim  avg finish (minus = better)   +1.19 [-0.02, +2.36]  better on 43%, same on 2%
-  chance of 6/6 cuts        top 1%                        +0.27 [-0.02, +0.54]  better on 10%, same on 85%
-  chance of 6/6 cuts        top 10%                       -0.25 [-1.18, +0.64]  better on 34%, same on 34%
+  sim top 1%                top 1%                        +0.34 [-0.07, +0.76]  better on 14%, same on 75%
+  sim top 1%                top 10%                       -0.25 [-1.57, +1.10]  better on 38%, same on 24%
+  sim top 1%                6/6 through the cut           -0.20 [-1.54, +1.15]  better on 38%, same on 27%
+  sim top 1%                avg finish (minus = better)   +0.39 [-0.79, +1.54]  better on 50%, same on 0%
+  sim payout                top 1%                        +0.54 [+0.07, +1.00]  better on 19%, same on 72%
+  sim payout                top 10%                       -0.69 [-2.01, +0.56]  better on 36%, same on 24%
+  sim payout                6/6 through the cut           -0.83 [-2.11, +0.42]  better on 34%, same on 30%
+  sim payout                avg finish (minus = better)   +1.12 [-0.13, +2.46]  better on 44%, same on 0%
+  half projection half sim  top 1%                        +0.47 [+0.05, +0.88]  better on 18%, same on 73%
+  half projection half sim  top 10%                       -0.15 [-1.37, +1.05]  better on 38%, same on 22%
+  half projection half sim  6/6 through the cut           -0.93 [-2.11, +0.27]  better on 32%, same on 32%
+  half projection half sim  avg finish (minus = better)   +0.73 [-0.36, +1.86]  better on 49%, same on 0%
+  chance of 6/6 cuts        top 1%                        +0.17 [-0.07, +0.42]  better on 9%, same on 84%
+  chance of 6/6 cuts        top 10%                       -0.25 [-1.18, +0.66]  better on 32%, same on 37%
   chance of 6/6 cuts        6/6 through the cut           -0.25 [-1.20, +0.74]  better on 33%, same on 38%
-  chance of 6/6 cuts        avg finish (minus = better)   -0.31 [-1.11, +0.44]  better on 51%, same on 0%
-  half projection half 6/6  top 1%                        +0.17 [-0.05, +0.37]  better on 7%, same on 90%
-  half projection half 6/6  top 10%                       -0.15 [-0.66, +0.39]  better on 24%, same on 50%
+  chance of 6/6 cuts        avg finish (minus = better)   -0.28 [-1.09, +0.47]  better on 50%, same on 0%
+  half projection half 6/6  top 1%                        +0.02 [-0.17, +0.22]  better on 5%, same on 90%
+  half projection half 6/6  top 10%                       +0.02 [-0.49, +0.54]  better on 25%, same on 50%
   half projection half 6/6  6/6 through the cut           -0.22 [-0.69, +0.29]  better on 21%, same on 57%
-  half projection half 6/6  avg finish (minus = better)   -0.13 [-0.56, +0.27]  better on 53%, same on 1%
-  popular-miss scenarios    top 1%                        +0.15 [-0.02, +0.32]  better on 6%, same on 90%
-  popular-miss scenarios    top 10%                       +0.39 [-0.20, +1.00]  better on 27%, same on 49%
-  popular-miss scenarios    6/6 through the cut           -0.49 [-1.05, +0.07]  better on 19%, same on 61%
-  popular-miss scenarios    avg finish (minus = better)   +0.32 [-0.12, +0.73]  better on 45%, same on 1%
+  half projection half 6/6  avg finish (minus = better)   -0.10 [-0.53, +0.30]  better on 53%, same on 0%
+  popular-miss scenarios    top 1%                        +0.05 [-0.20, +0.27]  better on 5%, same on 91%
+  popular-miss scenarios    top 10%                       +0.12 [-0.44, +0.66]  better on 22%, same on 54%
+  popular-miss scenarios    6/6 through the cut           +0.12 [-0.47, +0.69]  better on 25%, same on 55%
+  popular-miss scenarios    avg finish (minus = better)   -0.05 [-0.51, +0.40]  better on 51%, same on 1%
 
 Caps, averaged over the ways to rank: 80% cap minus 30% cap
-  top 1%      +0.07 [-0.16, +0.29]
-  top 10%     +0.83 [-0.13, +1.81]
-  top 20%     +1.90 [+0.64, +3.21]
-  avg finish  -2.05 [-3.12, -0.99]
-weekly swing in return (spread between weeks), by cap: {'100%': 2.4, '80%': 2.7, '60%': 2.5, '50%': 2.7, '40%': 2.7, '30%': 2.6, '20%': 2.1}
-sim expected its own picks (cap 50%) to return +503%, they returned +33%
+  top 1%      +0.09 [-0.15, +0.33]
+  top 10%     +1.26 [+0.33, +2.17]
+  top 20%     +2.58 [+1.29, +3.86]
+  avg finish  -2.56 [-3.63, -1.47]
+weekly swing in return (spread between weeks), by cap: {'100%': 1.9, '80%': 1.9, '60%': 1.8, '50%': 1.6, '40%': 1.6, '30%': 1.5, '20%': 1.3}
+sim expected its own picks (cap 50%) to return +524%, they returned -7%
 
 weeks when none or one of the five most popular missed, then weeks when two or more did (cap 50%): top 1%, top 10%, 6/6
-  projection                    1.4   14.3   15.4 |    0.5   10.3    5.8
-  sim top 1%                    1.3   13.2   12.3 |    1.3    9.9    6.7
-  sim payout                    1.7   12.2   12.8 |    0.8   11.2    5.8
-  half projection half sim      1.7   12.7   13.3 |    0.7   10.5    5.0
-  chance of 6/6 cuts            1.7   14.2   14.6 |    0.7    9.7    6.4
-  half projection half 6/6      1.7   14.2   15.1 |    0.6    9.9    5.6
-  popular-miss scenarios        1.5   14.8   14.6 |    0.8   10.5    5.6
+  projection                    1.4   14.5   15.4 |    0.5   10.1    5.8
+  sim top 1%                    1.4   13.4   13.3 |    1.4   11.3    8.6
+  sim payout                    1.7   12.8   12.8 |    1.5   11.0    7.7
+  half projection half sim      1.5   13.8   12.9 |    1.5   10.8    7.3
+  chance of 6/6 cuts            1.5   14.4   14.6 |    0.7    9.7    6.4
+  half projection half 6/6      1.4   14.6   15.1 |    0.5    9.9    5.6
+  popular-miss scenarios        1.1   14.6   15.1 |    1.0   10.2    6.5
 share of weeks with at least one top 1% lineup, by cap:
-  projection                    19%    18%    16%    15%    17%    18%    20%
-  sim top 1%                    21%    20%    20%    20%    22%    23%    18%
-  sim payout                    18%    17%    19%    21%    24%    24%    19%
-  half projection half sim      19%    19%    21%    21%    20%    21%    20%
-  chance of 6/6 cuts            20%    21%    20%    20%    23%    21%    23%
-  half projection half 6/6      18%    19%    18%    18%    18%    18%    19%
-  popular-miss scenarios        18%    18%    18%    17%    18%    21%    21%
-spread of weekly top 10% share, by cap: 14.4 13.9 12.4 11.5 10.6 9.1 7.5
+  projection                    17%    17%    16%    15%    18%    20%    20%
+  sim top 1%                    14%    15%    18%    18%    20%    20%    19%
+  sim payout                    22%    22%    24%    24%    21%    23%    22%
+  half projection half sim      23%    25%    24%    22%    22%    24%    21%
+  chance of 6/6 cuts            18%    20%    21%    21%    23%    21%    24%
+  half projection half 6/6      17%    17%    16%    17%    19%    20%    20%
+  popular-miss scenarios        17%    18%    15%    15%    20%    20%    18%
+spread of weekly top 10% share, by cap: 14.5 14.0 12.5 11.5 10.4 9.1 7.7

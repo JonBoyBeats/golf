@@ -40,8 +40,15 @@ def draw(w,sal,M,rng,lo,hi=50000):                        # M random six-golfer 
         g=rng.standard_exponential((min(20000,3*M),len(q)),dtype=np.float32)*iw; l=q[np.argpartition(g,6,1)[:,:6]]; s=sal[l].sum(1); l=l[(s>=lo)&(s<=hi)]; out.append(l); got+=len(l)
         if got>=M: break
     return np.concatenate(out)[:M]
-def field(own,sal,M,rng,lo=48800,it=7):
-    w=np.clip(own,1e-4,None).copy()
+def level(w,sal,total=49400.):                            # tilt chances by salary so random lineups cost about the right amount
+    lo,hi=-4.,4.
+    for _ in range(25):
+        m=(lo+hi)/2; v=w*np.exp(m*(sal-8000)/1000)
+        if (v*sal).sum()/v.sum()*6>total: hi=m
+        else: lo=m
+    return v
+def field(own,sal,M,rng,lo=48800,it=40,pool=24000):       # draw legal lineups, then weight them until every golfer's ownership matches, then resample
+    w=np.clip(own,1e-4,.97); l=draw(level(w/(1-w),sal),sal,pool,rng,lo); g=np.zeros(len(w)); p=np.ones(len(l))/len(l)
     for _ in range(it):
-        l=draw(w,sal,4000,rng,lo); c=np.bincount(l.ravel(),minlength=len(w))/len(l); w*=((own+.002)/(c+.002))**.8
-    return draw(w,sal,M,rng,lo)
+        c=np.bincount(l.ravel(),np.repeat(p,6),len(w)); g+=.7*np.log((own+.0005)/(c+.0005)); q=g[l].sum(1); p=np.exp(q-q.max()); p/=p.sum()
+    return l[rng.choice(len(l),M,p=p)]
