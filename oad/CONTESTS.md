@@ -37,3 +37,9 @@ Each pays $15,000, $10,500, $7,250, $5,250, $4,250, then down to $517 for 25th. 
 Still not known: whether golfers used in one segment stay used in the next. The rule seen so far is once all season.
 
 Jon's 2026 RickRunGood contest: `9cc72a54-6906-48b0-b5e9-5b4e6bcc917f`. `splash_pull.py` pulls its standings and picks; it has to run on Jon's computer.
+
+## RickRunGood 2026 final standings (pulled by Jon, 2027-01-02)
+5,556 entries from 3,726 people. 531 paid (9.6%). Scores needed: 1st $25.01M, 100th $17.74M, last paid place $14.57M; middle entry $9.17M. 1st paid $100,080. Segments paid the top 16, $7,500 for first.
+By number of entries held, the share that cashed was about the same: 9.5% for one, 9.3% for two to four, 11.1% for five to nine, 9.8% for 10 to 19, 10.0% for 20 or more.
+31 events; the Zurich and Tour Championship were not included.
+**Golfer picks did not come through:** the survivor picks address answers for golf but with no golfers in it. Right address still needed.

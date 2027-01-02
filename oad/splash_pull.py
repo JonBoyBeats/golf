@@ -5,8 +5,8 @@ Run on Jon's own computer (Splash blocks cloud computers). Nothing to install.
 Uses SPLASH_TOKEN if it is set, otherwise asks. The token is never saved.
 Writes one file, splash_<first 8 of id>.json.gz. Stopped halfway? Run it again and it carries on.
 
-The addresses are the ones the survivor tool uses. The golf picks address is not proven yet:
-if it does not answer, the file still holds the standings and what Splash said.
+The addresses are the ones the survivor tool uses. Standings work. The picks address does not:
+it answers for golf with no golfers in it, so the right one is still needed.
 """
 import getpass, gzip, json, os, re, sys, time, urllib.error, urllib.request
 
@@ -147,8 +147,9 @@ def main():
     out = 'splash_%s.json.gz' % c[:8]
     with gzip.open(out, 'wt', encoding='utf-8') as f:
         json.dump(dict(contest=info, standings_from=used, entries=list(entries.values()), picks=picks, notes=notes), f)
-    full = entries and len(picks) == len(entries) and not short
-    print('%s: %d entries, picks for %d.' % ('DONE' if full else 'PARTLY DONE', len(entries), len(picks)))
+    golfers = sum(1 for p in picks.values() if p.get('picks') or any(x.get('picks') for x in p.get('slates', {}).values()))
+    full = entries and golfers == len(entries) and not short
+    print('%s: %d entries, golfers found for %d.' % ('DONE' if full else 'PARTLY DONE', len(entries), golfers))
     for n in notes:
         print('  note:', n[:250])
     print('Send Claude this file either way:', os.path.abspath(out))
