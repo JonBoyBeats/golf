@@ -24,6 +24,8 @@ One page, from the PoolGenius reading and the full 2026 RickRunGood picks. Detai
 - Do big events outside the seven pay stars more? Not tested with our own numbers.
 - Whether 2026's patterns hold in 2025 (Jon is looking for that contest's ID).
 - The tool's layout: being agreed, see below.
+- Outside sources that keep projected fields: look into later (Jon, 2027-01-02).
+- Alternates: pick a real one every week in both contests; he plays only if the golfer withdraws before the start. The tool should have a spot for him and show the lock time.
 
 ## The tool, as Jon described it (2027-01-02, not built)
 One tab, one screen. Less is more.
