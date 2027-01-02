@@ -4,7 +4,7 @@ One page, from the PoolGenius reading and the full 2026 RickRunGood picks. Detai
 **Goal:** first place.
 
 ## Agreed with Jon (2027-01-02)
-1. **Save stars for seven events:** Genesis, Players, Arnold Palmer, Masters, Memorial, U.S. Open, BMW Championship.
+1. **Save stars for seven events:** Genesis, Players, Arnold Palmer, Masters, Memorial, FedEx St. Jude, BMW Championship. Second group, flagged but not saved for: Pebble Beach, Cadillac, RBC Heritage, Truist, Travelers, U.S. Open, PGA Championship.
 2. **Save list of about 10 golfers,** one or two for each of the seven. Chosen by how good he is, then course fit. Course history is not used.
 3. **Every other week is played as it comes:** the best golfer who is not being saved. No season-long planning.
 4. **Not too contrarian, but pick spots.**
@@ -21,7 +21,7 @@ One page, from the PoolGenius reading and the full 2026 RickRunGood picks. Detai
 - How many entries, and in which contests (RickRunGood deadline Jan 21, Mayo Jan 27; high stakes contests possible).
 - Names for the save list.
 - Mayo's event list, including whether the BMW counts.
-- U.S. Open as a save event. Our estimates (average for the 15 best golfers after Scheffler): BMW $472K, Genesis $460K, Palmer $456K, Memorial $453K, Players $441K, St. Jude $428K, Masters $418K, the other five signature events $405K to $415K, U.S. Open $344K, PGA $278K, The Open below the better regular events. Six of Jon's seven hold up. Uses 2026 major purses; an estimate, not results.
+- The Open Championship: sits in the second group for now, though our estimate puts it below the better regular events. Worth per big event is in `README.md`.
 - Whether 2026's patterns hold in 2025 (Jon is looking for that contest's ID).
 - The tool's layout: being agreed, see below.
 - Outside sources that keep projected fields: look into later (Jon, 2027-01-02).
