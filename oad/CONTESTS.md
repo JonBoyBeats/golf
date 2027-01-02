@@ -17,3 +17,5 @@
 Both: most prize money won by your golfers wins; each golfer once all season; the alternate plays only if your golfer withdraws before the start; $0 for a missed cut or a later withdrawal. Entry shares can be bought and sold mid-contest. Guaranteed prizes do not shrink if the contest does not fill.
 
 RickRunGood schedule seen so far (first ten): American Express 1/21, Sentry 1/27, Pebble Beach 2/4, WM Phoenix 2/11, Genesis 2/18, Cognizant 2/25, Cadillac 3/4, Players 3/11, Arnold Palmer 3/18, Houston 3/25. Full list and Mayo's list still needed.
+
+RickRunGood 2026, for reference (PoolGenius, Dec 28 2026): 5,555 entries, winning score $25.01M, last scored event the BMW Championship. Not confirmed for 2027.

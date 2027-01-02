@@ -5,7 +5,7 @@ Our own takeaways only; no article text. New = first time we have heard it. Test
 ## Running list
 | Idea | Heard from | Applies to | Status |
 |---|---|---|---|
-| Spend the best golfers where the most money is: majors and signature events | 1, 2, 5, 7, 8, 12, 14 | both | Test: needs purse by event |
+| Spend the best golfers where the most money is: majors and signature events | 1, 2, 5, 7, 8, 12, 14, 17 | both | Test: needs purse by event |
 | Two picks in one event: split the top names up, do not pair them | 1 | Mayo majors | Their maths checks out; the gain is small |
 | A good second pick at a major beats a top pick at a small event | 1 | Mayo majors | Test |
 | Hold back enough top golfers for the big events: 13 picks for RickRunGood, 17 for Mayo (two at each major), two more if the first two playoff events count | 1, 14 | both | Test |
@@ -21,11 +21,13 @@ Our own takeaways only; no article text. New = first time we have heard it. Test
 | Look for golfers whose odds this week beat their season rank | 7 | both | Test: the gap may just mean the rank is wrong |
 | Use the same star at different events across entries, not all in one week | 8, 11 | both | Test with entry count |
 | Spread only among golfers who are close; pile up when one is clearly best | 8 | both | Sensible; "close" needs a number |
-| Price each pick by the season dollars it gives up, after re-planning the rest of the season | 8, 10 | both | Best frame so far; build with purse data |
-| Trailing but with top golfers left is not really behind | 8, 10, 14 | both | Likely right; track what each entry has left |
-| Avoid forcing very unpopular picks (under 2%) in the first half | 10 | both | Their evidence: one large contest, 2025 and 2026. Fits our DraftKings finding |
+| Price each pick by the season dollars it gives up, after re-planning the rest of the season | 8, 10, 17 | both | Best frame so far; build with purse data |
+| Trailing but with top golfers left is not really behind | 8, 10, 14, 16, 17 | both | Likely right; track what each entry has left |
+| Avoid forcing very unpopular picks (under 2%) in the first half | 10, 16 | both | **Best evidence so far:** 9,200+ real entries, 2025 and 2026. Fits our DraftKings finding |
 | Rank events by what a golfer should earn there, not by first prize: small-field signature events can beat majors | 11, 12 | both | Shown in their table; test with our own numbers |
 | Use LIV golfers only at majors, since they have no other use | 11 | both, most for Mayo's two picks | Likely right; check who is eligible |
+| The season is decided by about five big weeks, so give every big event a real shot at a winner | 16, 17 | both | Strong evidence; build the plan around it |
+| Keep a strong golfer for the last scored event | 16 | both | One winner's story; test, and confirm the last event |
 
 ## 1. Multiple picks (PoolGenius, Jason Lisk, Dec 9 2026)
 - **For us:** matters for the Mayo Cup, and only at the four majors. RickRunGood is one golfer a week.
@@ -113,3 +115,22 @@ Our own takeaways only; no article text. New = first time we have heard it. Test
 ## 15. Rules and scoring for beginners (PoolGenius, Brock Bormann, Dec 28 2026)
 - Nothing new on strategy. Rule to pin down for both contests: when the alternate steps in if a golfer withdraws, and whether the first golfer then counts as used.
 - Small payout fact for our planner: second place at the 2026 WM Phoenix paid $1.046M of a $9.6M purse (10.9%), about 60% of a win.
+
+## 16. What actually wins (PoolGenius, Jason Lisk, Dec 28 2026)
+- **For us:** the most valuable article. Real results: 9,200+ entries over two seasons of one large contest, with a case study from RickRunGood itself.
+- **Big weeks decide it.** Top 1% against the middle: tournament winners 3.5 and 3.4 against 0.7; $1M+ weeks 5.4 and 6.0 against 1.8 and 2.1. Over two thirds of the top entries' money came from five events.
+- **Going unpopular early did badly.** Chance of finishing in the top 1%, by first-half picks: most unpopular fifth 0.1% and 0.3%; middle 1.0% and 1.2%; most popular fifth 1.5% and 1.8%. The week's most popular golfer earned over twice as much per pick as golfers outside the top 10 in popularity.
+- **RickRunGood 2026:** 5,555 entries; winner scored $25.01M; was 1,536th entering the Masters with no winners, then 18th three picks later. Winning picks were 3.0%, 10.0% and 17.6% popular. The BMW Championship was the last scored event, so that year had 15 big picks, not 13. Confirm for 2027.
+- **Caveats:**
+  - Top entries having more winners is partly just what the top means. At 0.7 winners on average, luck alone gives about 1 entry in 170 four or more and 1 in 30 three or more.
+  - The gap between the middle and most popular groups is only a handful of entries a year. The unpopular group's poor result is the solid part, and some of those may be careless entries.
+  - "None of 131 rare big winners finished in the top 1%" is weak: an average group that size would show none about a quarter of the time.
+  - Top entries also had fewer zero weeks (4.0 and 4.4 against 6.0 and 6.7), so avoiding blanks is not worthless.
+
+## 17. Six strategy tips (PoolGenius, Jason Lisk, Dec 28 2026)
+- Their main guide; mostly pulls articles 7 to 16 together.
+- **New:** in one pool about 10% of entries had missed a pick by halfway. Showing up every week is a small free edge.
+- **New:** in 2024 and 2025 picks, most weeks nobody topped 20%, and over 30% was rare. Over 30 events entries separate on their own.
+- **Changes article 6:** no set date to get aggressive. It depends on the gap to the money, big events left and golfers left.
+- **Payout shape:** 2025 Masters paid $4.2M, $2.27M, $1.43M, $1.01M for first to fourth. First to third is a bigger drop than second to nothing.
+- Subscribers finishing in the money: 33% over three years, by their own survey. Article 5 quoted only the better 2025 figure, 43%.
