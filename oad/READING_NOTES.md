@@ -109,3 +109,7 @@ Our own takeaways only; no article text. New = first time we have heard it. Test
 - **Cold streaks are normal:** in one large contest (9,200+ entries, 2025 and 2026), over three quarters of the top 1% had four or more straight events without a result above $200K.
 - **Caveat:** no figure for the other 99%. Simple odds say an entry clearing $200K one week in four would have such a streak in nearly every 30-event season, so this shows streaks do not rule you out, nothing more.
 - Rest repeats articles 8, 10 and 12.
+
+## 15. Rules and scoring for beginners (PoolGenius, Brock Bormann, Dec 28 2026)
+- Nothing new on strategy. Rule to pin down for both contests: when the alternate steps in if a golfer withdraws, and whether the first golfer then counts as used.
+- Small payout fact for our planner: second place at the 2026 WM Phoenix paid $1.046M of a $9.6M purse (10.9%), about 60% of a win.
