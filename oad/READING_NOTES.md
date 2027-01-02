@@ -8,7 +8,7 @@ Our own takeaways only; no article text. New = first time we have heard it. Test
 | Spend the best golfers where the most money is: majors and signature events | 1, 2, 5, 7, 8, 12, 14, 17 | both | Test: needs purse by event |
 | Two picks in one event: split the top names up, do not pair them | 1 | Mayo majors | Their maths checks out; the gain is small |
 | A good second pick at a major beats a top pick at a small event | 1 | Mayo majors | Test |
-| Hold back enough top golfers for the big events: 13 picks for RickRunGood, 17 for Mayo (two at each major), two more if the first two playoff events count | 1, 14 | both | Test |
+| Hold back enough top golfers for the big events: 15 picks for RickRunGood (playoffs count), 17 for Mayo (two at each major), or 19 if its first two playoff events count | 1, 14 | both | Test |
 | Big contest or trailing: chase several winners. Small contest or leading: play it tighter | 1, 4, 6 | both, late season | Test |
 | Course history adds nothing once you have a good golfer number; it mostly shows who will be popular | 2, 7 | both | Checked: first half holds. Popularity half needs pick data |
 | No experience at a harder course is a small negative | 2 | both | Partly seen in our data, not steady; tiebreaker only |
@@ -95,7 +95,7 @@ Our own takeaways only; no article text. New = first time we have heard it. Test
 ## 12. 2027 purses (PoolGenius, Brock Bormann, Dec 28 2026)
 - **For us:** the purse list we needed, saved in `oad/purses_2027.csv`. Their total of $477.2M across 38 events adds up. First prizes are their estimates. Majors are not announced; 2026 first prizes were Masters and U.S. Open $4.5M, PGA $3.69M, Open $3.2M.
 - **Shape of the season:** 13 big events before the playoffs (Players, 8 signature, 4 majors). Regular events pay about half or less: $1.6M to $1.93M to win. Nine of them are now at least $10M, so ordinary weeks are close to equal.
-- **Front-loaded:** five of the 13 fall by March 18 (Pebble, Genesis, Cadillac, Players, Arnold Palmer). RickRunGood's first segment ended after the Players in 2026 (see 18); the same cut in 2027 would hold four of the five, or all five if it runs nine events again.
+- **Front-loaded:** five of the 13 fall by March 18 (Pebble, Genesis, Cadillac, Players, Arnold Palmer). RickRunGood's first segment ended after the Players in 2026 (see 18); 2027 is the same: eight events, holding four of the five (see CONTESTS.md).
 - **Differs from our article 11 finding:** they rank by first prize, so the U.S. Open is in the top tier. Their own planner table has nearly every golfer worth more at the signature events shown. Example: Fitzpatrick $770K at RBC Heritage, $470K at the U.S. Open.
 - **Warning on their projections:** between the article 11 and 12 screenshots Fitzpatrick at Genesis went from $530K to $670K while first prize rose only 5%. The screenshots also use $4.2M and $3.78M signature first prizes, above the $4.0M and $3.6M in this article. Use our own numbers.
 
