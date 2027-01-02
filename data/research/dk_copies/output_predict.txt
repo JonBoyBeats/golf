@@ -1,0 +1,56 @@
+
+== plain [0.994 0.328] | left-out score (lower is better) 0.5522
+college, each slate left out
+   group      lowest 5th       2nd       3rd       4th    80-95%    top 5%
+   predicted        0.03      0.11      0.25      0.52      1.07      2.40
+   real             0.03      0.10      0.23      0.75      0.99      2.24
+   any copy           1%        4%        6%       13%       26%       64%
+   most-copied fifth vs least: 1.30 vs 0.026
+NBA, fit on college only
+   group      lowest 5th       2nd       3rd       4th    80-95%    top 5%
+   predicted        0.05      0.27      0.70      1.58      3.30      6.22
+   real             0.03      0.02      0.15      1.54     10.03     42.33
+   any copy           1%        1%        9%       45%       91%      100%
+   most-copied fifth vs least: 18.11 vs 0.025
+
+== bend [ 1.342  0.383 -0.111] | left-out score (lower is better) 0.5636
+college, each slate left out
+   group      lowest 5th       2nd       3rd       4th    80-95%    top 5%
+   predicted        0.02      0.09      0.24      0.56      1.14      2.13
+   real             0.01      0.11      0.22      0.75      0.99      2.23
+   any copy           1%        4%        6%       14%       26%       64%
+   most-copied fifth vs least: 1.30 vs 0.013
+NBA, fit on college only
+   group      lowest 5th       2nd       3rd       4th    80-95%    top 5%
+   predicted        0.04      0.26      0.77      1.57      2.88      4.87
+   real             0.03      0.02      0.15      1.54     10.03     42.33
+   any copy           1%        1%        9%       45%       91%      100%
+   most-copied fifth vs least: 18.11 vs 0.025
+
+== proj [ 1.063  0.336 -0.079] | left-out score (lower is better) 0.5569
+college, each slate left out
+   group      lowest 5th       2nd       3rd       4th    80-95%    top 5%
+   predicted        0.03      0.11      0.25      0.52      1.07      2.41
+   real             0.03      0.09      0.24      0.75      0.97      2.25
+   any copy           1%        4%        7%       14%       26%       64%
+   most-copied fifth vs least: 1.29 vs 0.026
+NBA, fit on college only
+   group      lowest 5th       2nd       3rd       4th    80-95%    top 5%
+   predicted        0.05      0.28      0.72      1.62      3.35      6.22
+   real             0.03      0.02      0.16      1.72     10.29     40.82
+   any copy           1%        1%        9%       46%       90%      100%
+   most-copied fifth vs least: 17.92 vs 0.025
+
+== bend proj [ 1.43   0.394 -0.115 -0.088] | left-out score (lower is better) 0.5683
+college, each slate left out
+   group      lowest 5th       2nd       3rd       4th    80-95%    top 5%
+   predicted        0.02      0.09      0.24      0.56      1.14      2.13
+   real             0.01      0.10      0.24      0.80      0.91      2.24
+   any copy           1%        4%        7%       14%       26%       63%
+   most-copied fifth vs least: 1.25 vs 0.014
+NBA, fit on college only
+   group      lowest 5th       2nd       3rd       4th    80-95%    top 5%
+   predicted        0.04      0.27      0.80      1.61      2.92      4.83
+   real             0.03      0.02      0.17      1.79     10.41     40.31
+   any copy           1%        1%        9%       46%       89%      100%
+   most-copied fifth vs least: 17.86 vs 0.025

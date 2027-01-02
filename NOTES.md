@@ -66,3 +66,5 @@
 - 2027-01-02 Correction: the 14.3% rehearsal figure was a lucky draw of the bank. Over fresh draws 2020 to 2024 is about 12.8%; the 2025-26 exam holds at 14.4% [11.8, 17.2]. Details: `data/research/dk_exam/RESULT.md`.
 - 2027-01-02 Jon: put the PGA DK board on the GitHub.io site. Address will be jonboybeats.github.io/golf/dk/, served from this repo's `main`. Needs Jon to turn on Pages once in the repo's settings.
 - 2027-01-02 The golf site is live: jonboybeats.github.io/golf/dk/ (Jon turned on Pages). Checked on the live page: bank, cut and fill all run. Anything pushed to `main` goes live, so lineups and picks stay out until lock.
+- 2027-01-02 Result: copied lineups. In golf the ten average about one other person each in a 20,000-entry flagship; splitting costs 1 to 2% of payout, and dodging copies costs more. Nothing added to the board. Details: `data/research/dk_copies`. Reopen with real golf standings.
+- 2027-01-02 Jon: home page (jonboybeats.github.io) shows a PGA card in place of Health. The health site itself is unchanged. The top menu has no PGA tab yet; it comes from `br_rankings/sitenav.js`.
