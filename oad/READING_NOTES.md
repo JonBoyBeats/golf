@@ -19,11 +19,13 @@ Our own takeaways only; no article text. New = first time we have heard it. Test
 | Give several entries different paths through the season | 5, 8 | both | Test when we pick an entry count |
 | Match golfer rank to event rank: if 26 bigger events are left, use about your 27th best golfer | 7 | both | Good starting rule. Test against a plan built on expected dollars |
 | Look for golfers whose odds this week beat their season rank | 7 | both | Test: the gap may just mean the rank is wrong |
-| Use the same star at different events across entries, not all in one week | 8 | both | Test with entry count |
+| Use the same star at different events across entries, not all in one week | 8, 11 | both | Test with entry count |
 | Spread only among golfers who are close; pile up when one is clearly best | 8 | both | Sensible; "close" needs a number |
 | Price each pick by the season dollars it gives up, after re-planning the rest of the season | 8, 10 | both | Best frame so far; build with purse data |
 | Trailing but with top golfers left is not really behind | 8, 10 | both | Likely right; track what each entry has left |
 | Avoid forcing very unpopular picks (under 2%) in the first half | 10 | both | Their evidence: one large contest, 2025 and 2026. Fits our DraftKings finding |
+| Rank events by what a golfer should earn there, not by first prize: small-field signature events can beat majors | 11 | both | Shown in their table; test with our own numbers |
+| Use LIV golfers only at majors, since they have no other use | 11 | both, most for Mayo's two picks | Likely right; check who is eligible |
 
 ## 1. Multiple picks (PoolGenius, Jason Lisk, Dec 9 2026)
 - **For us:** matters for the Mayo Cup, and only at the four majors. RickRunGood is one golfer a week.
@@ -78,3 +80,10 @@ Our own takeaways only; no article text. New = first time we have heard it. Test
 - **Reading their grid:** cost drives the grade most. At about the same $50K cost, 2.2% popular grades 90 and 10.2% grades 81, so popularity still counts some in an even pool.
 - **Push back:** many golfers sit within $10K to $30K of each other. Projections for events months away are not that exact, so treat those as ties.
 - **Not shown:** any record of how the grades have done. The grades are new for 2027.
+
+## 11. Season planner (PoolGenius, Jason Lisk, Dec 28 2026)
+- Mostly a how-to for their product, but the sample table is useful: projected dollars for 10 golfers at 7 big events.
+- **What we found in the table** (`data/research/oad/planner_table_check.py`): average for the nine golfers other than Rahm is Memorial $696K, Arnold Palmer $694K, Masters $686K, Genesis $642K, Players $632K, U.S. Open $573K, PGA Championship $486K. All nine are worth more at Genesis, Arnold Palmer and Memorial than at the U.S. Open, despite its bigger first prize. Likely reason: smaller fields.
+- **Where a star goes matters less than using him at a big event.** Re-planning these seven events, moving McIlroy to any of them costs $40K or less. Scheffler costs $30K to $210K against the Masters. So spreading stars across entries is cheap.
+- **Rahm:** only eligible at majors here, so use him at one. Best spot in this table is the U.S. Open, with Scheffler at the Masters.
+- **Caveats:** their estimates, not ours; assumes everyone plays; first prizes marked as estimates; only 10 golfers and 7 events.
