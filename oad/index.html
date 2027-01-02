@@ -10,14 +10,15 @@
 <style>
   :root { color-scheme: dark; --bg: #080b11; --surface: #12151c; --input: #0d1017; --ink: #fff; --muted: #8b94a4; --line: #1c212c; --line-strong: #2a3140; --live: #4dc48d; --bad: #f08a7e; --warn: #f0c541; --cold: #7fb2f0; --sans: "Archivo", system-ui, sans-serif; --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace; }
   * { box-sizing: border-box; } [hidden] { display: none !important; } body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.45 var(--sans); -webkit-font-smoothing: antialiased; }
-  .sitebar { border-bottom: 1px solid var(--line-strong); padding: 10px 20px; display: flex; gap: 8px; } .sitebar a { font-size: 12px; font-weight: 600; padding: 6px 10px; border-radius: 6px; border: 1px solid var(--line-strong); color: var(--muted); text-decoration: none; } .sitebar a[aria-current] { border-color: #fff; color: #fff; }
-  .shell { max-width: 1240px; margin: 0 auto; padding: 14px 16px 64px; } h1 { font-size: 19px; letter-spacing: -.015em; margin: 0; } .mock { font: 600 11px var(--mono); color: var(--warn); border: 1px solid var(--warn); border-radius: 4px; padding: 1px 6px; margin-left: 8px; vertical-align: 2px; }
+  .sitebar { border-bottom: 1px solid var(--line-strong); padding: 10px 20px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; } .sitebar a { text-decoration: none; font-weight: 600; } .tabs { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--line-strong); border-radius: 8px; overflow: hidden; margin-right: 6px; } .tabs a { font-size: 12.5px; line-height: 1; padding: 7px 12px; color: var(--muted); } .tabs a:hover { color: #fff; } .tabs a[aria-current] { background: #fff; color: var(--bg); } .tabs a.live { background: #b9443b; color: #fff; } .pg { font-size: 12px; padding: 5px 10px; border-radius: 6px; border: 1px solid var(--line-strong); color: var(--muted); } .pg[aria-current] { border-color: #fff; color: #fff; }
+  .shell { max-width: 1240px; margin: 0 auto; padding: 14px 16px 64px; } h1 { font-size: 19px; letter-spacing: -.015em; margin: 0; }
   .controls { display: flex; gap: 10px; flex-wrap: wrap; align-items: flex-end; padding: 12px 0 8px; } .field { display: flex; flex-direction: column; gap: 4px; } .lab { font: 10px var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
   select, input { font: 14px var(--sans); color: var(--ink); background: var(--input); border: 1px solid var(--line-strong); border-radius: 7px; padding: 6px 9px; height: 34px; } button { font: 500 13px var(--sans); border-radius: 7px; border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink); padding: 0 12px; height: 34px; cursor: pointer; } button:hover { border-color: #fff; } button[aria-pressed=true] { background: #fff; color: var(--bg); border-color: #fff; } :focus-visible { outline: 2px solid #fff; outline-offset: 1px; }
+  #set { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end; border: 1px solid var(--line-strong); border-radius: 8px; padding: 10px 12px; margin-bottom: 10px; } #set p { flex: 1 1 100%; margin: 0; font-size: 12.5px; color: var(--muted); } #set b { color: var(--ink); }
   #status { font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 2px 16px; padding: 0 0 10px; } #status b { color: var(--ink); } #status .w { color: var(--warn); }
   #strip { display: flex; gap: 6px; overflow-x: auto; padding: 2px 2px 10px; scrollbar-color: var(--line-strong) transparent; }
   .ev { flex: 0 0 104px; height: 92px; padding: 7px 8px; text-align: left; display: flex; flex-direction: column; gap: 1px; border-top: 3px solid var(--line-strong); line-height: 1.25; } .ev.big { border-top-color: var(--cold); } .ev.key { border-top-color: var(--warn); background: #1b1810; } .ev[aria-pressed=true] { background: #fff; color: var(--bg); }
-  .ev .d { font: 10.5px var(--mono); color: var(--muted); white-space: nowrap; letter-spacing: -.02em; } .ev .t { font-weight: 700; font-size: 13.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .ev .who { font-size: 11.5px; margin-top: auto; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--live); } .ev .who + .who { margin-top: 0; } .ev .who.pick { font-weight: 700; } .ev[aria-pressed=true] .who { color: #0b6b43; } .ev[aria-pressed=true] .d { color: #4a5160; } .ev .who.x { color: var(--bad); }
+  .ev .d { font: 10.5px var(--mono); color: var(--muted); white-space: nowrap; letter-spacing: -.02em; } .ev .t { font-weight: 700; font-size: 13.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .ev .who { font-size: 11.5px; margin-top: auto; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--live); } .ev .who + .who { margin-top: 0; } .ev .who.pick { font-weight: 700; } .ev[aria-pressed=true] .who { color: #0b6b43; } .ev[aria-pressed=true] .d { color: #4a5160; } .ev .who.x { color: var(--bad); } .ev.past { opacity: .55; }
   .legend { font-size: 12px; color: var(--muted); display: flex; gap: 14px; flex-wrap: wrap; padding-bottom: 10px; } .legend i { display: inline-block; width: 14px; height: 3px; vertical-align: 3px; margin-right: 5px; }
   #evhead { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; border-top: 1px solid var(--line-strong); padding: 12px 0 2px; } #evhead h2 { font-size: 17px; margin: 0; } #evhead span { font-size: 13px; color: var(--muted); } #evnote { font-size: 12.5px; color: var(--muted); padding-bottom: 8px; }
   .filters { display: flex; gap: 6px; flex-wrap: wrap; padding-bottom: 8px; } .filters button, .filters input { height: 30px; font-size: 12.5px; } .filters input { flex: 1 1 140px; max-width: 260px; }
@@ -31,13 +32,18 @@
 </style>
 </head>
 <body>
-<nav class="sitebar" aria-label="PGA"><a href="../dk/">DK</a><a href="./" aria-current="page">One and Done</a></nav>
+<header class="sitebar"><nav class="tabs" id="siteTabs" aria-label="Site"></nav><a class="pg" href="../dk/">DK</a><a class="pg" href="./" aria-current="page">One and Done</a></header>
 <div class="shell">
-  <h1>One and Done<span class="mock">MOCKUP</span></h1>
+  <h1>One and Done</h1>
   <div class="controls">
     <label class="field"><span class="lab">Contest</span><select id="contest"><option value="rrg">RickRunGood</option><option value="mayo">Mayo Cup</option></select></label>
     <label class="field"><span class="lab">Entry</span><select id="entry"></select></label>
-    <button type="button" id="split"></button><button type="button" id="reset">Clear mockup</button>
+    <button type="button" id="split"></button><button type="button" id="setBtn" aria-expanded="false">Settings</button>
+  </div>
+  <div id="set" hidden>
+    <label class="field"><span class="lab">Entries in this contest</span><input id="count" type="number" min="1" max="25" style="width:84px"></label>
+    <label class="field" style="flex:1 1 260px"><span class="lab">GitHub token, this device only</span><input id="token" type="password" autocomplete="off" placeholder="github_pat_…"></label><button type="button" id="tokenSave">Save token</button>
+    <p>To sync a device, it needs a GitHub token that can write to the golf repo: on GitHub, Settings, Developer settings, Fine-grained tokens, pick only <b>golf</b>, and set Contents to Read and write. It stays in this browser and is only sent to GitHub. If your DFS sync token already covers golf, it is used without asking.</p>
   </div>
   <div id="status" aria-live="polite"></div>
   <div id="strip"></div>
@@ -50,76 +56,124 @@
 <script src="board_data.js"></script>
 <script>
 "use strict";
-var D = window.OAD, EV = D.ev, PL = D.pl, $ = function (i) { return document.getElementById(i); }, KEY = "oadmock:1", LAB = { L: "Likely", M: "Maybe", U: "Unlikely" };
+var D = window.OAD, EV = D.ev, PL = D.pl, $ = function (i) { return document.getElementById(i); }, LAB = { L: "Likely", M: "Maybe", U: "Unlikely" };
 var byId = {}; PL.forEach(function (p) { byId[p.id] = p; });
-var C = { rrg: { first: 0, n: 2 }, mayo: { first: 1, n: 2 } };
-function fresh() { return { c: "rrg", e: 1, cur: null, tag: {}, k: { rrg: { saves: {}, ent: {} }, mayo: { saves: {}, ent: {} } } }; }
-var st = fresh(); try { st = JSON.parse(localStorage.getItem(KEY)) || st; } catch (x) {}
-var F = { field: true, free: false, q: "", sort: "ev", dir: -1 };
-function keep() { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (x) {} }
-function k() { return st.k[st.c]; }
-function ent(i) { var e = k().ent; i = i || st.e; return e[i] || (e[i] = { saves: null, pick: {}, alt: {} }); }
-function saves() { return ent().saves || k().saves; }
-function week() { return C[st.c].first; }                       // the mockup sits at the first event of each contest
-function slots(ev) { return st.c === "mayo" && ev.type === "major" ? 2 : 1; }
-function tagOf(p, j) { var t = st.tag[p.id + ":" + j]; if (t) return t; var x = p.e[j]; return !x ? "U" : x[0] >= .6 ? "L" : x[0] >= .25 ? "M" : "U"; }
-function usedAt(id) { var o = ent().pick; for (var e in o) if (o[e].indexOf(id) >= 0) return e; return null; }
-function savedAt(id) { var o = saves(); for (var e in o) if (o[e].indexOf(id) >= 0) return e; return null; }
+function who(id) { return byId[id] || { id: id, n: "Golfer " + id, e: [] }; }
+$("siteTabs").innerHTML = [["Home", "/"], ["NFL", "/br_rankings/?league=nfl"], ["NBA", "/br_rankings/nba.html"], ["CBB", "/br_rankings/dk.html"], ["CFB", "/br_rankings/cfp.html"], ["PGA", ""], ["Live", "/br_rankings/nba_live.html"]].map(function (t) { return '<a href="' + (t[1] ? "https://jonboybeats.github.io" + t[1] : "#") + '"' + (t[1] ? "" : ' aria-current="page"') + (t[0] === "Live" ? ' class="live"' : "") + ">" + t[0] + "</a>"; }).join("");
+
+/* ---- what is saved: a flat list of key -> {v: value, t: when}. Two devices merge key by key, newest wins ---- */
+var LOCAL = "oad:state", S = {}, view = { c: "rrg", e: 1, cur: null }; try { S = JSON.parse(localStorage.getItem(LOCAL)) || {}; } catch (x) {} try { view = JSON.parse(localStorage.getItem("oad:view")) || view; view.cur = null; } catch (x) {}
+function get(key, d) { return S[key] && S[key].v != null ? S[key].v : d; }
+function put(key, v) { S[key] = { v: v, t: Math.max(Date.now(), S[key] ? S[key].t + 1 : 0) }; try { localStorage.setItem(LOCAL, JSON.stringify(S)); } catch (x) {} dirty(); }
+function merge(R) { var mine = false, theirs = false; Object.keys(R).concat(Object.keys(S)).forEach(function (key) { var a = S[key], b = R[key]; if (b && (!a || b.t > a.t)) { S[key] = b; theirs = true; } else if (a && (!b || a.t > b.t)) mine = true; }); if (theirs) { try { localStorage.setItem(LOCAL, JSON.stringify(S)); } catch (x) {} } return { mine: mine, theirs: theirs }; }
+
+/* ---- sync: one file in the golf repo ---- */
+var URL_ = "https://api.github.com/repos/JonBoyBeats/golf/contents/oad/state.json", sync = { sha: null, busy: false, again: false, msg: "Checking…", bad: false, timer: 0, good: null };
+function tokens() { var o = []; try { o.push(localStorage.getItem("oad:token")); ["dkcbb:sync", "dkcbb:srcbank"].forEach(function (q) { var c = JSON.parse(localStorage.getItem(q) || "null"); if (c) o.push(c.token); }); } catch (x) {} return o.filter(function (x, i) { return x && o.indexOf(x) === i; }); }
+function say(m, bad) { sync.msg = m; sync.bad = !!bad; paintStatus(); }
+function b64(s) { var u = new TextEncoder().encode(s), o = ""; u.forEach(function (c) { o += String.fromCharCode(c); }); return btoa(o); }
+function unb64(s) { return new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\s/g, "")), function (c) { return c.charCodeAt(0); })); }
+async function read() {
+  var ts = sync.good ? [sync.good] : tokens(), r = null;
+  for (var i = 0; i <= ts.length; i++) { var h = { Accept: "application/vnd.github+json" }; if (ts[i]) h.Authorization = "Bearer " + ts[i]; r = await fetch(URL_ + "?t=" + Date.now(), { cache: "no-store", headers: h }); if (r.ok || (r.status === 404 && !ts[i])) break; }
+  if (r.status === 404) { sync.sha = null; return {}; } if (!r.ok) throw new Error("GitHub answered " + r.status);
+  var j = await r.json(); sync.sha = j.sha; return JSON.parse(unb64(j.content));
+}
+async function write() {                                         // true: saved. false: someone else saved first. throws: no token can write
+  var ts = sync.good ? [sync.good] : tokens(), last = 0;
+  for (var i = 0; i < ts.length; i++) {
+    var who_ = { name: "One and Done page", email: "noreply@github.com" }, body = { message: "One and Done: saves and picks", content: b64(JSON.stringify(S, null, 1) + "\n"), branch: "main", committer: who_, author: who_ }; if (sync.sha) body.sha = sync.sha;
+    var r = await fetch(URL_, { method: "PUT", headers: { Accept: "application/vnd.github+json", Authorization: "Bearer " + ts[i] }, body: JSON.stringify(body) });
+    if (r.ok) { sync.sha = (await r.json()).content.sha; sync.good = ts[i]; return true; } if (r.status === 409 || r.status === 422) return false; last = r.status; sync.good = null;
+  }
+  var e = new Error(ts.length ? "token" : "none"); e.status = last; throw e;
+}
+async function doSync() {
+  if (sync.busy) { sync.again = true; return; } sync.busy = true; clearTimeout(sync.timer);
+  try {
+    for (var n = 0; n < 4; n++) { var m = merge(await read()); if (m.theirs) draw(); if (!m.mine) { say("Synced " + new Date().toLocaleTimeString([], { hour: "numeric", minute: "2-digit" })); break; } say("Saving…"); if (await write()) { say("Synced " + new Date().toLocaleTimeString([], { hour: "numeric", minute: "2-digit" })); break; } if (n === 3) say("Not synced yet, will try again", true); }
+  } catch (x) { say(x.message === "none" ? "Saved on this device only: add a token in Settings" : x.message === "token" ? (x.status >= 500 || x.status === 429 ? "GitHub is busy, will try again. Saved on this device" : "Saved on this device only: the token can't write to the golf repo") : "Offline or GitHub busy. Saved on this device", true); }
+  sync.busy = false; if (sync.again) { sync.again = false; dirty(); }
+}
+function dirty() { clearTimeout(sync.timer); sync.timer = setTimeout(doSync, 2500); }
+document.addEventListener("visibilitychange", function () { doSync(); }); setInterval(function () { if (!document.hidden && tokens().length) doSync(); }, 120000);
+
+/* ---- contests, weeks, entries ---- */
+var FIRST = { rrg: 0, mayo: 1 }, F = { field: true, free: false, q: "", sort: "ev", dir: -1 }, NOW = function () { var t = /[?&]today=([\d-]+)/.exec(location.search); return t ? new Date(t[1] + "T18:00:00Z") : new Date(); };
+function lockAt(ev) { return new Date(ev.date + "T12:00:00Z"); }   // 4:00 AM Pacific in winter, 5:00 AM in summer, as Splash lists them
+function week() { var n = NOW(); for (var j = FIRST[view.c]; j < EV.length; j++) if (lockAt(EV[j]) > n) return j; return EV.length - 1; }
+function count() { return get(view.c + "|n", 2); }
+function own(i) { return !!get(view.c + "|own|" + (i || view.e), false); }
+function sk(ev) { return view.c + "|save|" + (own() ? view.e : "*") + "|" + ev; }
+function saveList(ev) { return get(sk(ev), []); }
+function picks(ev, i) { return get(view.c + "|pick|" + (i || view.e) + "|" + ev, []); }
+function alts(ev, i) { return get(view.c + "|alt|" + (i || view.e) + "|" + ev, []); }
+function slots(ev) { return view.c === "mayo" && ev.type === "major" ? 2 : 1; }
+function tagOf(p, j) { var x = p.e[j]; if (EV[j].live) return x ? "L" : "U"; var t = get("tag|" + p.id + "|" + EV[j].id); if (t) return t; return !x ? "U" : x[0] >= .6 ? "L" : x[0] >= .3 ? "M" : "U"; }
+function usedAt(id) { for (var j = FIRST[view.c]; j < EV.length; j++) if (picks(EV[j].id).indexOf(id) >= 0) return EV[j].id; return null; }
+function savedAt(id) { for (var j = week(); j < EV.length; j++) if (saveList(EV[j].id).indexOf(id) >= 0) return EV[j].id; return null; }
 function later(p, j) { var b = null; for (var i = week(); i < EV.length; i++) if (i !== j && p.e[i] && tagOf(p, i) !== "U" && (!b || p.e[i][5] > b[0])) b = [p.e[i][5], i]; return b; }
 function money(v) { return v >= 1000 ? "$" + (v / 1000).toFixed(2) + "M" : "$" + v + "K"; }
 function day(s) { var d = new Date(s + "T12:00"); return d.toLocaleDateString("en-US", { month: "short", day: "numeric" }); }
 function last(n) { var a = n.split(" "); return /^(Jr\.?|Sr\.?|II|III|IV)$/.test(a[a.length - 1]) ? a.slice(-2).join(" ") : a[a.length - 1]; }
 function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
 var tt; function toast(s) { $("toast").textContent = s; $("toast").hidden = false; clearTimeout(tt); tt = setTimeout(function () { $("toast").hidden = true; }, 3200); }
-function drop(o, id) { for (var e in o) { o[e] = o[e].filter(function (x) { return x !== id; }); if (!o[e].length) delete o[e]; } }
-
+function without(l, id) { return l.filter(function (x) { return x !== id; }); }
 function act(what, id) {
-  var ev = EV[st.cur], e = ent(), p = byId[id], s = saves(), list;
+  var ev = EV[view.cur], p = who(id);
   if (what === "save") {
-    list = s[ev.id] || []; if (list.indexOf(id) >= 0) { drop(s, id); toast(p.n + " is off your " + ev.id + " list"); }
-    else { var was = savedAt(id); drop(s, id); (s[ev.id] = s[ev.id] || []).push(id); toast(p.n + (was ? " moved from " + was + " to " + ev.id : " saved for " + ev.id)); }
+    var was = savedAt(id); if (was) put(sk(was), without(saveList(was), id));
+    if (was === ev.id) toast(p.n + " is off your " + ev.id + " list"); else { put(sk(ev.id), saveList(ev.id).concat([id])); toast(p.n + (was ? " moved from " + was + " to " + ev.id : " saved for " + ev.id)); }
   } else {
-    var o = what === "pick" ? e.pick : e.alt, other = what === "pick" ? e.alt : e.pick, max = what === "pick" ? slots(ev) : 1; list = o[ev.id] || [];
-    if (list.indexOf(id) >= 0) drop(o, id);
-    else { if (what === "pick") { var sv = savedAt(id); if (sv && sv !== ev.id) toast(p.n + " was saved for " + sv + ". He stays on that list until you take him off"); } if (other[ev.id]) { other[ev.id] = other[ev.id].filter(function (x) { return x !== id; }); if (!other[ev.id].length) delete other[ev.id]; } o[ev.id] = list.concat([id]).slice(-max); }
+    var pk = view.c + "|pick|" + view.e + "|" + ev.id, ak = view.c + "|alt|" + view.e + "|" + ev.id, mine = what === "pick" ? pk : ak, list = get(mine, []);
+    if (list.indexOf(id) >= 0) put(mine, without(list, id));
+    else { var sv = savedAt(id); if (what === "pick" && sv && sv !== ev.id) toast(p.n + " was saved for " + sv + ". He's now used for entry " + view.e); var o = what === "pick" ? ak : pk; if (get(o, []).indexOf(id) >= 0) put(o, without(get(o, []), id)); put(mine, list.concat([id]).slice(what === "pick" ? -slots(ev) : -1)); }
   }
-  keep(); draw();
+  draw();
+}
+function paintStatus() {
+  var w = week(), ev = EV[w], n = count(), warn = [], i, d = lockAt(ev);
+  for (i = 1; i <= n; i++) { if (picks(ev.id, i).length < slots(ev)) warn.push("Entry " + i + (slots(ev) === 2 ? " needs two golfers" : " has no pick")); else if (!alts(ev.id, i).length) warn.push("Entry " + i + " has no alternate"); picks(ev.id, i).forEach(function (id) { if (ev.live && !who(id).e[w]) warn.push("Entry " + i + ": " + who(id).n + " is not in the field"); }); }
+  for (i = w; i < EV.length; i++) saveList(EV[i].id).forEach(function (id) { if (!usedAt(id) && tagOf(who(id), i) === "U") warn.push(who(id).n + (EV[i].live ? " is not in the field at " : " is unlikely to play ") + EV[i].id); });
+  $("status").innerHTML = "<span>Next lock: <b>" + esc(ev.id) + ", " + d.toLocaleString([], { weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) + "</b> (check Splash)</span><span>Save list: <b>" + (own() ? "this entry only" : "shared by every entry") + "</b></span><span class='" + (sync.bad ? "w" : "") + "'>" + esc(sync.msg) + "</span>" + warn.map(function (m) { return "<span class=w>" + esc(m) + "</span>"; }).join("");
 }
 function heat(v, a, b) { var t = Math.max(0, Math.min(1, (v - a) / (b - a || 1))); return "background:rgba(77,196,141," + (t * .55).toFixed(2) + ")"; }
 function draw() {
-  if (st.cur == null || st.cur < week()) st.cur = week();
-  var w = week(), ev = EV[st.cur], now = st.cur === w, e = ent(), s = saves(), n = C[st.c].n;
-  $("contest").value = st.c; $("entry").innerHTML = ""; for (var i = 1; i <= n; i++) $("entry").add(new Option("Entry " + i, i)); $("entry").value = st.e;
-  $("split").textContent = e.saves ? "Use shared save list" : "Give this entry its own list";
-  var miss = []; for (i = 1; i <= n; i++) { var h = (ent(i).pick[EV[w].id] || []).length, al = (ent(i).alt[EV[w].id] || []).length; if (!h) miss.push("Entry " + i + " has no pick"); else if (!al) miss.push("Entry " + i + " has no alternate"); }
-  var gone = []; for (var q in s) { var qi = EV.findIndex(function (x) { return x.id === q; }); s[q].forEach(function (id) { if (tagOf(byId[id], qi) === "U") gone.push(byId[id].n + " is unlikely to play " + q); }); }
-  $("status").innerHTML = "<span>Next lock: <b>" + esc(EV[w].id) + ", " + (w ? "Jan 27" : "Jan 21") + ", 4:00 AM</b></span><span>Save list: <b>" + (e.saves ? "this entry only" : "shared by every entry") + "</b></span>" + miss.concat(gone).map(function (m) { return "<span class=w>" + esc(m) + "</span>"; }).join("");
-  $("strip").innerHTML = EV.map(function (x, j) { if (j < w) return ""; var pk = (e.pick[x.id] || []).map(function (id) { return "<span class='who pick'>✓ " + esc(last(byId[id].n)) + "</span>"; }), sv = pk.length ? [] : (s[x.id] || []).map(function (id) { return "<span class='who" + (tagOf(byId[id], j) === "U" ? " x" : "") + "'>" + esc(last(byId[id].n)) + "</span>"; }), all = pk.concat(sv), sh = all.length > 2 ? [all[0], "<span class=who>+" + (all.length - 1) + " more</span>"] : all;
-    return "<button type=button class='ev" + (x.key ? " key" : x.type !== "regular" ? " big" : "") + "' data-ev=" + j + " aria-pressed=" + (j === st.cur) + "><span class=d>" + day(x.date) + (j === w ? " · NOW" : "") + "</span><span class=t>" + esc(x.id) + "</span><span class=d>$" + x.first.toFixed(1) + "M</span>" + sh.join("") + "</button>"; }).join("");
+  var w = week(), n = count(); if (view.cur == null || view.cur < FIRST[view.c]) view.cur = w; if (view.e > n) view.e = 1;
+  var ev = EV[view.cur], now = view.cur === w, past = view.cur < w, canPick = now || past; try { localStorage.setItem("oad:view", JSON.stringify(view)); } catch (x) {}
+  $("contest").value = view.c; $("entry").innerHTML = ""; for (var i = 1; i <= n; i++) $("entry").add(new Option("Entry " + i + (own(i) ? " (own list)" : ""), i)); $("entry").value = view.e; if (document.activeElement !== $("count")) $("count").value = n;
+  $("split").textContent = own() ? "Use shared save list" : "Give this entry its own list"; paintStatus();
+  $("strip").innerHTML = EV.map(function (x, j) { if (j < FIRST[view.c]) return ""; var pk = picks(x.id).map(function (id) { return "<span class='who pick'>✓ " + esc(last(who(id).n)) + "</span>"; }), sv = pk.length || j < w ? [] : saveList(x.id).filter(function (id) { return !usedAt(id); }).map(function (id) { return "<span class='who" + (tagOf(who(id), j) === "U" ? " x" : "") + "'>" + esc(last(who(id).n)) + "</span>"; }), all = pk.concat(sv), sh = all.length > 2 ? [all[0], "<span class=who>+" + (all.length - 1) + " more</span>"] : all; if (j < w && !pk.length) sh = ["<span class='who x'>no pick</span>"];
+    return "<button type=button class='ev" + (x.key ? " key" : x.type !== "regular" ? " big" : "") + (j < w ? " past" : "") + "' data-ev=" + j + " aria-pressed=" + (j === view.cur) + "><span class=d>" + day(x.date) + (j === w ? " · NOW" : "") + "</span><span class=t>" + esc(x.id) + "</span><span class=d>$" + x.first.toFixed(1) + "M</span>" + sh.join("") + "</button>"; }).join("");
   $("evhead").innerHTML = "<h2>" + esc(ev.name) + "</h2><span>" + day(ev.date) + "</span><span>" + esc(ev.course) + "</span><span>Winner gets " + (ev.est ? "about " : "") + "$" + ev.first.toFixed(2) + "M" + (ev.est ? " (2026)" : "") + "</span><span>" + (slots(ev) === 2 ? "Two golfers" : "") + "</span>";
-  $("evnote").textContent = (now ? "This week. Data Golf's own odds and the real field go here once they post; until then these are our estimates from their ratings." : "Our estimate from Data Golf ratings and last year's field. Good for deciding who to save, not for close calls.");
-  var cols = [["act", "", "l"], ["n", "Golfer", "nm"], ["in", "Field", "l"], ["sg", "DG"], ["win", "Win"], ["t5", "Top 5"], ["t10", "Top 10"], ["cut", "Cut"], ["ev", "Exp $"], ["later", "Later"]].concat(now ? [["jbb", "JBB"], ["flr", "Flr"], ["ceil", "Ceil"]] : []); cols = [cols[1], cols[0]].concat(cols.slice(2));
-  var tip = { sg: "Data Golf strokes a round better than an average tour field", ev: "What he should earn here on average", later: "The most he should earn at any other event left that he's not unlikely to play", jbb: "Mockup: from his last 2026 event", flr: "Mockup: from his last 2026 event", ceil: "Mockup: from his last 2026 event", in: "Will he play? Tap to change it" };
+  $("evnote").textContent = past ? "Already played. You can still fix what this entry used. The numbers are from before the latest update." : ev.live ? "Data Golf's odds and the real field, updated " + D.made + ". Exp $ is ours, from their ratings." : now ? "Data Golf has not posted odds yet, so these are our estimates from their ratings and last year's field. Updated " + D.made + "." : "Our estimate from Data Golf ratings and last year's field. Good for deciding who to save, not for close calls.";
+  var cols = [["act", "", "l"], ["n", "Golfer", "nm"], ["in", "Field", "l"], ["sg", "DG"], ["win", "Win"], ["t5", "Top 5"], ["t10", "Top 10"], ["cut", "Cut"], ["ev", "Exp $"], ["later", "Later"]].concat(ev.live ? [["jbb", "JBB"], ["flr", "Flr"], ["ceil", "Ceil"]] : []); cols = [cols[1], cols[0]].concat(cols.slice(2));
+  var tip = { sg: "Data Golf strokes a round better than an average tour field", ev: "What he should earn here on average", later: "The most he should earn at any other event left that he's not unlikely to play", jbb: "JBB Score, 0 to 100 against this field. Blank means no opinion", flr: "Floor", ceil: "Ceiling", in: "Will he play? Tap to change it" };
   $("th").innerHTML = "<tr>" + cols.map(function (c) { return "<th class='" + (c[2] || "") + (F.sort === c[0] ? " on" : "") + "' data-s=" + c[0] + " title=\"" + (tip[c[0]] || "") + "\">" + c[1] + (F.sort === c[0] && c[1] ? (F.dir < 0 ? " ↓" : " ↑") : "") + "</th>"; }).join("") + "</tr>";
-  var j = st.cur, R = PL.filter(function (p) { return p.e[j]; }).map(function (p) { var x = p.e[j], l = later(p, j), sc = p.s || []; return { p: p, n: p.n, in: -x[0], sg: p.sg, win: x[1], t5: x[2], t10: x[3], cut: x[4], ev: x[5], later: l ? l[0] : 0, li: l ? l[1] : null, jbb: sc[0], flr: sc[1], ceil: sc[2], t: tagOf(p, j), u: usedAt(p.id), s: savedAt(p.id) }; });
-  R = R.filter(function (r) { return (r.u === ev.id || r.s === ev.id) || ((!F.field || r.t !== "U") && (!F.free || (!r.u && !r.s))) && true; }).filter(function (r) { return !F.q || r.n.toLowerCase().indexOf(F.q) >= 0; });
+  var j = view.cur, R = PL.filter(function (p) { return p.e[j] || (past && F.q) || picks(ev.id).indexOf(p.id) >= 0 || savedAt(p.id) === ev.id; }).map(function (p) { var x = p.e[j] || [0, 0, 0, 0, 0, 0], l = later(p, j), sc = p.s || []; return { p: p, n: p.n, in: -x[0], sg: p.sg, win: x[1], t5: x[2], t10: x[3], cut: x[4], ev: x[5], later: l ? l[0] : 0, li: l ? l[1] : null, jbb: sc[0], flr: sc[1], ceil: sc[2], t: tagOf(p, j), u: usedAt(p.id), s: savedAt(p.id) }; });
+  R = R.filter(function (r) { return (r.u === ev.id || r.s === ev.id || alts(ev.id).indexOf(r.p.id) >= 0) || ((!F.field || r.t !== "U" || (past && F.q)) && (!F.free || (!r.u && !r.s))) && true; }).filter(function (r) { return !F.q || r.n.toLowerCase().indexOf(F.q) >= 0; });
   R.sort(function (a, b) { var x = a[F.sort], y = b[F.sort]; if (x == null) return 1; if (y == null) return -1; return (x < y ? -1 : x > y ? 1 : 0) * F.dir; });
   var mx = Math.max.apply(null, R.map(function (r) { return r.ev; }).sort(function (a, b) { return b - a; }).slice(1, 2).concat([1])), pc = function (v) { return (v * 100).toFixed(v < .1 ? 1 : 0) + "%"; }, hv = function (v) { return v == null ? "" : "<span class=hv style=\"background:" + (v <= 20 ? "rgba(240,138,126,.35)" : "rgba(77,196,141," + Math.max(0, (v - 50) / 100).toFixed(2) + ")") + "\">" + v + "</span>"; };
-  $("tb").innerHTML = R.map(function (r) { var id = r.p.id, here = (e.pick[ev.id] || []).indexOf(id) >= 0, alt = (e.alt[ev.id] || []).indexOf(id) >= 0, used = r.u && r.u !== ev.id, sh = r.s === ev.id, cls = used ? "used" : here || sh || alt ? "here" : r.s ? "saved" : "";
+  $("tb").innerHTML = R.map(function (r) { var id = r.p.id, here = picks(ev.id).indexOf(id) >= 0, alt = alts(ev.id).indexOf(id) >= 0, used = r.u && r.u !== ev.id, sh = r.s === ev.id, cls = used ? "used" : here || sh || alt ? "here" : r.s ? "saved" : "";
     var tg = used ? "<span class='tag u'>USED " + esc(r.u) + "</span>" : here ? "<span class='tag p'>PICK</span>" : alt ? "<span class='tag a'>ALT</span>" : sh ? "<span class='tag p'>SAVED</span>" : r.s ? "<span class='tag s'>" + esc(r.s) + "</span>" : "";
-    var b = used ? "" : now ? "<button type=button data-a=pick data-id=" + id + " aria-pressed=" + here + ">Pick</button><button type=button data-a=alt data-id=" + id + " aria-pressed=" + alt + ">Alt</button>" : "<button type=button data-a=save data-id=" + id + " aria-pressed=" + sh + ">" + (sh ? "Saved" : "Save") + "</button>";
-    return "<tr class=" + cls + "><td class=nm>" + esc(r.n) + tg + "</td><td class=l><div class=act>" + b + "</div></td><td class=l><button type=button class='in " + r.t + "' data-t=" + id + ">" + LAB[r.t] + "</button></td><td>" + (r.sg > 0 ? "+" : "") + r.sg.toFixed(2) + "</td><td>" + pc(r.win) + "</td><td>" + pc(r.t5) + "</td><td>" + pc(r.t10) + "</td><td>" + pc(r.cut) + "</td><td><span class=hv style=\"" + (used || cls === "saved" ? "" : heat(r.ev, mx * .3, mx)) + "\">" + money(r.ev) + "</span></td><td>" + (r.li == null ? "" : money(r.later) + "<span class=sub>" + esc(EV[r.li].id) + "</span>") + "</td>" + (now ? "<td>" + hv(r.jbb) + "</td><td>" + hv(r.flr) + "</td><td>" + hv(r.ceil) + "</td>" : "") + "</tr>"; }).join("") || "<tr><td class=nm colspan=13>No golfers match</td></tr>";
+    var b = used ? "" : canPick ? "<button type=button data-a=pick data-id=" + id + " aria-pressed=" + here + ">Pick</button><button type=button data-a=alt data-id=" + id + " aria-pressed=" + alt + ">Alt</button>" : "<button type=button data-a=save data-id=" + id + " aria-pressed=" + sh + ">" + (sh ? "Saved" : "Save") + "</button>";
+    return "<tr class=" + cls + "><td class=nm>" + esc(r.n) + tg + "</td><td class=l><div class=act>" + b + "</div></td><td class=l><button type=button class='in " + r.t + "' data-t=" + id + (ev.live ? " disabled" : "") + ">" + (ev.live ? (r.t === "U" ? "Out" : "In") : LAB[r.t]) + "</button></td><td>" + (r.sg > 0 ? "+" : "") + r.sg.toFixed(2) + "</td><td>" + pc(r.win) + "</td><td>" + pc(r.t5) + "</td><td>" + pc(r.t10) + "</td><td>" + pc(r.cut) + "</td><td><span class=hv style=\"" + (used || cls === "saved" ? "" : heat(r.ev, mx * .3, mx)) + "\">" + money(r.ev) + "</span></td><td>" + (r.li == null ? "" : money(r.later) + "<span class=sub>" + esc(EV[r.li].id) + "</span>") + "</td>" + (ev.live ? "<td>" + hv(r.jbb) + "</td><td>" + hv(r.flr) + "</td><td>" + hv(r.ceil) + "</td>" : "") + "</tr>"; }).join("") || "<tr><td class=nm colspan=13>No golfers match</td></tr>";
 }
-$("contest").onchange = function () { st.c = this.value; st.e = 1; st.cur = null; keep(); draw(); };
-$("entry").onchange = function () { st.e = +this.value; keep(); draw(); };
-$("split").onclick = function () { var e = ent(); if (e.saves) { if (!confirm("Drop this entry's own list and go back to the shared one?")) return; e.saves = null; } else { e.saves = JSON.parse(JSON.stringify(k().saves)); toast("Entry " + st.e + " now has its own save list, copied from the shared one"); } keep(); draw(); };
-$("reset").onclick = function () { if (confirm("Clear every save and pick in this mockup?")) { st = fresh(); keep(); draw(); } };
-$("strip").onclick = function (x) { var b = x.target.closest("[data-ev]"); if (b) { var l = $("strip").scrollLeft; st.cur = +b.dataset.ev; keep(); draw(); $("strip").scrollLeft = l; } };
+$("contest").onchange = function () { view.c = this.value; view.e = 1; view.cur = null; draw(); center(); };
+$("entry").onchange = function () { view.e = +this.value; draw(); };
+$("split").onclick = function () {
+  var me = view.c + "|own|" + view.e; if (own()) { if (!confirm("Go back to the shared list? This entry's own list is dropped.")) return; put(me, false); }
+  else { EV.forEach(function (x) { var l = get(view.c + "|save|*|" + x.id, []), q = view.c + "|save|" + view.e + "|" + x.id; if (l.length || get(q, []).length) put(q, l.slice()); }); put(me, true); toast("Entry " + view.e + " now has its own list, copied from the shared one"); } draw(); };
+$("setBtn").onclick = function () { $("set").hidden = !$("set").hidden; this.setAttribute("aria-expanded", !$("set").hidden); };
+$("count").onchange = function () { var v = Math.max(1, Math.min(25, Math.round(+this.value) || 1)); this.value = v; put(view.c + "|n", v); draw(); };
+$("tokenSave").onclick = function () { var v = $("token").value.trim(); if (!v) return; try { localStorage.setItem("oad:token", v); } catch (x) {} $("token").value = ""; sync.good = null; say("Checking…"); doSync(); };
+function center() { var b = $("strip").querySelector("[data-ev='" + view.cur + "']"); if (b) $("strip").scrollLeft = Math.max(0, b.offsetLeft - $("strip").offsetLeft - 110); }
+$("strip").onclick = function (x) { var b = x.target.closest("[data-ev]"); if (b) { var l = $("strip").scrollLeft; view.cur = +b.dataset.ev; draw(); $("strip").scrollLeft = l; } };
 $("th").onclick = function (x) { var c = x.target.closest("[data-s]"); if (!c || c.dataset.s === "act") return; c = c.dataset.s; if (F.sort === c) F.dir = -F.dir; else { F.sort = c; F.dir = c === "n" || c === "in" ? 1 : -1; } draw(); };
-$("tb").onclick = function (x) { var b = x.target.closest("button"); if (!b) return; var l = $("strip").scrollLeft; if (b.dataset.a) act(b.dataset.a, +b.dataset.id); else { var p = byId[b.dataset.t]; st.tag[p.id + ":" + st.cur] = { L: "M", M: "U", U: "L" }[tagOf(p, st.cur)]; keep(); draw(); } $("strip").scrollLeft = l; };
+$("tb").onclick = function (x) { var b = x.target.closest("button"); if (!b) return; var l = $("strip").scrollLeft; if (b.dataset.a) act(b.dataset.a, +b.dataset.id); else { var p = byId[b.dataset.t]; put("tag|" + p.id + "|" + EV[view.cur].id, { L: "M", M: "U", U: "L" }[tagOf(p, view.cur)]); draw(); } $("strip").scrollLeft = l; };
 document.querySelectorAll("[data-f]").forEach(function (b) { b.onclick = function () { F[b.dataset.f] = !F[b.dataset.f]; b.setAttribute("aria-pressed", F[b.dataset.f]); draw(); }; });
 $("q").oninput = function () { F.q = this.value.trim().toLowerCase(); draw(); };
-draw();
+draw(); center(); doSync();
 </script>
 </body>
 </html>

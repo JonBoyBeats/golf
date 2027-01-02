@@ -23,11 +23,10 @@ One page, from the PoolGenius reading and the full 2026 RickRunGood picks. Detai
 - Mayo's event list, including whether the BMW counts.
 - The Open Championship: sits in the second group for now, though our estimate puts it below the better regular events. Worth per big event is in `README.md`.
 - Whether 2026's patterns hold in 2025 (Jon is looking for that contest's ID).
-- The tool's layout: being agreed, see below.
 - Outside sources that keep projected fields: look into later (Jon, 2027-01-02).
 - Alternates: pick a real one every week in both contests; he plays only if the golfer withdraws before the start. The tool should have a spot for him and show the lock time.
 
-## The tool, as Jon described it (2027-01-02, not built)
+## The tool, as Jon described it (built 2027-01-02, see `README.md`)
 One tab, one screen. Less is more.
 - Contest and entry dropdown. All entries in a contest share one save list until he splits one off.
 - A row of every tournament. Key events, other big events and regular events look different. Clicking one shows the player grid for it, and a golfer can be saved there.
