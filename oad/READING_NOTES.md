@@ -10,7 +10,7 @@ Our own takeaways only; no article text. New = first time we have heard it. Test
 | A good second pick at a major beats a top pick at a small event | 1 | Mayo majors | Test |
 | Hold back enough top golfers for the big events: 15 picks for RickRunGood (playoffs count), 17 for Mayo (two at each major), or 19 if its first two playoff events count | 1, 14 | both | Test |
 | Big contest or trailing: chase several winners. Small contest or leading: play it tighter | 1, 4, 6 | both, late season | Test |
-| Course history adds nothing once you have a good golfer number; it mostly shows who will be popular | 2, 7 | both | Checked: first half holds. Popularity half needs pick data |
+| Course history adds nothing once you have a good golfer number; it mostly shows who will be popular | 2, 7 | both | Checked, both halves hold: no extra money, and about 18% more popular for a clear step better history (2026 picks) |
 | No experience at a harder course is a small negative | 2 | both | Partly seen in our data, not steady; tiebreaker only |
 | Popularity: near ignore Jan to Mar, tiebreaker Apr to early Jun, a main factor from the U.S. Open | 6, 7, 10 | both | Test, mainly whether early is really "ignore" when first place pays most |
 | In a segment, lean to the less picked golfer when two are close | 4 | RickRunGood | Test: needs segment dates and payouts |
@@ -40,7 +40,8 @@ Our own takeaways only; no article text. New = first time we have heard it. Test
 - **Says:** past results at an event barely predict the next one, but they drive who gets picked. Small exceptions: harder courses and the U.S. Open.
 - **Checked** (`data/research/oad/course_history_check.py`, 164 events, 2020-24): against the Data Golf number, the best third for history came in at 0.00 strokes a round [-0.05, +0.04]; the worst third +0.02 [-0.02, +0.07]. That number already holds a little history, so this says "nothing to add", not "history is worthless".
 - **Differs:** golfers with no history did slightly worse for us (-0.04 [-0.07, -0.01]), -0.07 at the harder half of courses but only -0.01 at the hardest fifth. They had newcomers doing best, from one season.
-- **Not checked:** the U.S. Open exception (one event a year, could be luck) and whether history picks are over-picked.
+- **Not checked:** the U.S. Open exception (one event a year, could be luck).
+- **Checked later** (`data/research/oad/history_popularity.py`, 20 events of the 2026 RickRunGood): between golfers with the same Data Golf number, a clear step better history (one standard deviation) made a golfer 18% more popular [12%, 25%], in 16 of 20 events. It did not make him play better.
 
 ## 3. Five best ways to play fantasy golf (PoolGenius, Dec 10 2026)
 - Nothing to use. Claims these pools have softer opponents than DraftKings; no evidence given.
