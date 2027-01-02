@@ -19,8 +19,19 @@ One page, from the PoolGenius reading and the full 2026 RickRunGood picks. Detai
 
 ## Open
 - How many entries, and in which contests (RickRunGood deadline Jan 21, Mayo Jan 27; high stakes contests possible).
-- Names for the save list. They stay out of this repo until lock.
+- Names for the save list.
 - Mayo's event list, including whether the BMW counts.
 - Do big events outside the seven pay stars more? Not tested with our own numbers.
 - Whether 2026's patterns hold in 2025 (Jon is looking for that contest's ID).
-- What the weekly tool should show.
+- The tool's layout: being agreed, see below.
+
+## The tool, as Jon described it (2027-01-02, not built)
+One tab, one screen. Less is more.
+- Contest and entry dropdown. All entries in a contest share one save list until he splits one off.
+- A row of every tournament. Key events, other big events and regular events look different. Clicking one shows the player grid for it, and a golfer can be saved there.
+- Player grid: Data Golf win, top 5, top 10 and cut chances (their model, not betting odds), expected money, JBB Score, Floor, Ceiling, worth later.
+- Worth later looks at every event left, not only the seven.
+- Saved golfers greyed out, used golfers blacked out.
+- Syncs through this repo, so it works on every device.
+
+**What Data Golf gives:** odds for the current event only. For later events we have the 2027 schedule with courses, and ratings for 450 golfers, so those grids are our own estimate from Data Golf ratings. How far ratings move (`data/research/oad/rating_drift.py`, 2022 to 2024): correlation 0.94 after a week, 0.89 a month, 0.82 three months, 0.73 six months; of an event's top 10, about 6 are still top 10 three months later.

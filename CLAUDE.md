@@ -34,7 +34,8 @@ Underdog ADP comes later as its own leg.
 - Save every source before lock, from week 1, so sources can be graded by tournament.
 - Commit straight to `main`; pull first, since several chats share this repo.
 - Public is fine (Jon): commit and publish data, standings, account names and entry IDs
-  without asking. His lineups and One and Done picks stay out until lock. Only tokens, API
+  without asking. His DK lineups stay out until lock;
+  One and Done picks and save lists may be public any time (Jon, 2027-01-02). Only tokens, API
   keys, passwords, cookies and Jon's email never go in a repo.
 
 ## Status
