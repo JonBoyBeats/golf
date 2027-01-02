@@ -38,3 +38,20 @@ The blend, the split by type and the tee time nudge did not clearly beat the pla
 Scoring came from a search summary of DraftKings' help page; check it in a contest before building.
 
 Run: `build.py`, `carry.py`, `tee.py`.
+
+## Prices, and what not chasing is worth (2027-01-02)
+Past showdown prices come from DraftKings' public lists (`scan.py`, still downloading; 2020 and 2021 so far).
+
+**Prices** (`prices.py`, 53 to 56 events). Dollars a golfer's price moves per stroke a round better than expected: round 2 **$0** [-2, +1], round 3 $75 [63, 87], round 4 $179 [157, 197]. Round 2 prices are set before the event.
+
+**The process on real prices and real round points** (`worth.js`, 44 to 46 slates a round, three bank draws each). Share of our money finishing top 10%; average is 10%, about 11.8% covers a 15% fee.
+
+| The public | Us | Round 2 | Round 3 | Round 4 |
+|---|---|---|---|---|
+| sticks to priors | priors | 12.8% [10.4, 15.2] | 11.7% | 11.8% |
+| chases a little (0.10) | priors | 14.6% [11.9, 17.4] | 12.9% | 13.9% |
+| chases (0.20) | priors | 15.0% [11.8, 18.5] | 14.5% | 16.2% |
+| chases (0.20) | chase too | 9.0% [6.9, 11.2] | 7.6% | 9.5% |
+| chases hard (0.35) | priors | 16.9% [12.8, 21.1] | 17.9% | 20.3% |
+
+**The public here is made up**: ownership is a guess built from prices and projections, and how much real people chase is unknown. This sizes the prize; it does not show it is there.

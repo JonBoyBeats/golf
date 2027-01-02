@@ -8,7 +8,14 @@ The DraftKings golf board: the college board's look and steps (`br_rankings/dk.h
 3. Tag golfers C, P, F or X, press COST if wanted, then BANK, CUT, FILL, Export DK entries.
 4. Save build before lock. It holds the calls and their reasons, for grading. Do not put it in this repo until lock.
 
-**Files:** `engine.js` the maths (in a worker), `board.js` the page, `make_slate.py` the weekly data, `slates/slates.js` the slates, `test.js` the end-to-end test (`node dk/test.js`).
+**Showdown** is its own slate in the same dropdown, same steps. `python3 dk/make_showdown.py --live 2` adds a round from what `data/showdown/save.py` stored (not run on a live event yet); `--past` makes an example.
+- One round, no cut: lineups rank by projection alone, the sim plays one round, and the bank's settings are scaled to one-round points. Field, fill, tags, COST and export are unchanged.
+- Chase: each loaded source is measured against how much of this week's play really lasts. If it clearly chases, the extra is taken out of our projection; the field's guessed ownership keeps it. Settings can turn this off.
+- Columns Tee, Pos, Wk and Drv replace Cut, JBB, Flr and Ceil. HOT and cold mark the extremes.
+- A DraftKings file opens the slate whose prices it matches.
+- The market pull for one round was fit on 2020 and 2021 prices. Guessed ownership is rough; real ownership in a source replaces it.
+
+**Files:** `engine.js` the maths (in a worker), `board.js` the page, `make_slate.py` the weekly data, `slates/slates.js` the slates, `test.js` and `test_showdown.js` the end-to-end tests (`node dk/test.js`).
 
 **Same as college:** theme, top bar, Bank / Cut / Fill / Swap, Settings, COST with Nat and Worth, tags, Fill settings, entries file in and out, Save and Load build.
 

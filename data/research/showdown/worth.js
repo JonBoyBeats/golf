@@ -1,0 +1,11 @@
+// What the showdown process earns against a made-up public that sticks to priors or chases this week's hot golfers. Real prices, real round points.  node worth.js FILE PART OF
+const fs=require("fs"),E=require("../../../dk/engine.js")(()=>{}),X=JSON.parse(fs.readFileSync(process.argv[2])),part=+process.argv[3],of=+process.argv[4],out=[];
+const S={ten:10,diff:3,max:.5,spread:30,spreadTop:200,bigTop:500,coreMin:.4,coreSpread:.3,pieceMin:.1,pieceMax:.2,underMax:.2,midMax:60},fee=[15,3,3,3,.5],mean=a=>a.reduce((p,q)=>p+q)/a.length;
+function own(proj,sal){let lo=-2,hi=8,o;for(let k=0;k<30;k++){const m=(lo+hi)/2,e=proj.map((p,i)=>Math.exp((p-m*sal[i]/1000)/1.9)),t=e.reduce((a,b)=>a+b);o=e.map(v=>Math.min(.45,6*v/t));const z=o.reduce((a,b)=>a+b);o=o.map(v=>Math.min(.6,v*6/z));const c=o.reduce((a,v,i)=>a+v*sal[i],0)/o.reduce((a,b)=>a+b);if(c*6>49750)lo=m;else hi=m;}return o;}      // the price of salary is set so the average entry spends about $49,750
+X.forEach((s,i)=>{if(i%of!==part)return;const n=s.x.length,mx=mean(s.x),ms=mean(s.sal),noise=s.x.map((_,j)=>Math.sin(j*78.2+i*3.1)*1.2),prior=s.x.map((x,j)=>33+.92*3.6*(x-mx)+.3*(s.sal[j]-ms)/1000),res=[];
+ for(const w of[0,.1,.2,.35])for(const us of["prior","chase"]){const pub=prior.map((p,j)=>p+3.6*w*s.s[j]+noise[j]),o=own(pub,s.sal),rule={one:true,early:s.early};if(us==="chase"&&w!==.2){res.push(null);continue;}
+  const G=s.sal.map((v,j)=>({sal:v,proj:us==="prior"?prior[j]:pub[j],own:o[j],cut:.5,call:"",out:false,lock:false})),F=E.field(G,10000,i+1).F,fs1=new Float64Array(10000);for(let q=0;q<10000;q++)for(let j=0;j<6;j++)fs1[q]+=s.pts[F[q*6+j]];fs1.sort();
+  const a=[0,0,0,0];for(let sd=1;sd<=3;sd++){const B=E.bank(G,15000,48300,rule,sd*100+i),C=E.cut(G,B.L,B.tag,2000,10,rule,sd*100+i),R=E.fill(G,C.L,[10,20,20,20,150],S,sd*100+i);const top=b=>{let z=0;for(let j=0;j<6;j++)z+=s.pts[C.L[b*6+j]];let lo=0,hi=1e4;while(lo<hi){const m=lo+hi>>1;if(fs1[m]<z)lo=m+1;else hi=m;}return 1-lo/1e4;};let m=0,h=0,h1=0;R.into.forEach((l,k)=>l.forEach(b=>{const f=top(b);m+=fee[k];if(f<=.1)h+=fee[k];if(f<=.01)h1+=fee[k];}));a[0]+=h/m/3;a[1]+=h1/m/3;}
+  let sumo=0;o.forEach((v,j)=>sumo+=v*s.s[j]);res.push([a[0],a[1],Math.max(...o),sumo/6]);}
+ out.push({r:s.round,y:s.year,e:s.event,res});});
+fs.writeFileSync(process.argv[2]+"."+part,JSON.stringify(out));

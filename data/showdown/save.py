@@ -26,8 +26,11 @@ def before():
     d=H2.get('preds/fantasy-projection-defaults',tour='pga',site='draftkings',slate='showdown')
     if slug(d.get('event_name',''))==slug(e['event_name']): put(base/f"r{d['round_num']}/{t}_dg.json",d)
     else: print("Data Golf's showdown projections are still for",d.get('event_name'),'- not saved')
+    if not list(base.glob('pre_*_odds.json')) and gap>-.4:      # the pre-tournament number everything is measured against; only saved before round 1
+        o=H2.get('preds/pre-tournament',tour='pga',dead_heat='yes',odds_format='percent',add_position='10,20')
+        if slug(o.get('event_name',''))==slug(e['event_name']): put(base/f'pre_{t}_odds.json',o)
     m=H2.get('preds/fantasy-projection-defaults',tour='pga',site='draftkings',slate='main')
-    if slug(m.get('event_name',''))==slug(e['event_name']) and not list(base.glob('pre_*')): put(base/f'pre_{t}_dg_main.json',m)
+    if slug(m.get('event_name',''))==slug(e['event_name']) and not list(base.glob('pre_*_dg_main.json')): put(base/f'pre_{t}_dg_main.json',m)
 def add(f,src,r):
     if src not in('bp','etr','dg','standings') or r not in '1234': sys.exit(__doc__)
     e,_=event(); d=H/f"{e['start_date']}_{slug(e['event_name'])}/r{r}"; d.mkdir(parents=True,exist_ok=True); o=d/f"{now()}_{src}{Path(f).suffix.lower()}"; shutil.copyfile(f,o); print('saved',o.relative_to(R))

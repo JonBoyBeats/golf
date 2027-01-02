@@ -51,6 +51,8 @@
   .expo { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 2px 16px; font-size: 12.5px; } .expo div { display: flex; justify-content: space-between; border-bottom: 1px solid var(--line); padding: 2px 0; }
   .cfgchip { display: inline-block; padding: 2px 10px; border-radius: 6px; background: rgba(46,170,96,.9); color: #fff; font-size: 12.5px; font-weight: 600; } .cfgchip.off { background: #a86b12; } summary { cursor: pointer; font-family: var(--mono); font-size: 12px; color: var(--muted); padding: 4px 0; }
   .infobtn { height: 26px; width: 26px; padding: 0; border-radius: 50%; font-style: italic; font-weight: 700; font-size: 12px; } progress { width: 220px; vertical-align: middle; accent-color: #4dc48d; }
+  body.sd .head, body.sd .row { grid-template-columns: 138px minmax(160px, 1fr) 46px 58px 40px 44px 56px 50px 42px 42px 42px 44px 56px 42px 46px 44px 46px; min-width: 1040px; }
+  body:not(.sd) .onlysd, body.sd .onlyfull { display: none; }
   @media (max-width: 620px) { .shell { padding: 0 10px 64px; } .sitebar { padding: 8px 12px; } .sitenav a { padding: 6px 8px; font-size: 12px; } .controls { gap: 6px; } .head, .row { grid-template-columns: 140px 118px 46px 58px 40px 44px 42px 46px 38px 38px 38px 44px 52px 42px 44px 44px 46px; min-width: 990px; } .lx button { width: 24px; height: 28px; } .stepbar button { padding: 7px 4px; } .stepbar .u { display: none; } .row > .who, .head > .whoh { position: sticky; left: 0; background: var(--bg); z-index: 2; } .row > .who { box-shadow: 6px 0 6px -6px #000; } .name { font-size: 13px; } }
 </style>
 </head>
@@ -71,8 +73,9 @@
   <div id="topSet" hidden>
     <div class="tsg"><b>Process</b>
       <label class="field" title="Pulls each projection toward what his salary and ownership say. In testing only about half of a disagreement with the market held up."><span class="field-label">Pull to market</span><select id="pull"><option value="on">On (default)</option><option value="off">Off: sources as loaded</option></select></label>
-      <label class="field" title="When the field is cut. The American Express normally cuts after three rounds."><span class="field-label">Cut after</span><select id="cutAfter"><option value="2">2 rounds (default)</option><option value="3">3 rounds</option><option value="0">No cut</option></select></label>
-      <label class="field" title="Golfers who play on, ties included. Top 65 and ties is about 70."><span class="field-label">Golfers through</span><input class="num" id="cutLine" type="number" min="10" max="156" value="70"></label></div>
+      <label class="field onlysd" title="If a source raises hot golfers more than history supports, take the extra back out. The field keeps it, because the public sees those numbers"><span class="field-label">Chasing</span><select id="unchase"><option value="on">Take it out (default)</option><option value="off">Leave sources as loaded</option></select></label>
+      <label class="field onlyfull" title="When the field is cut. The American Express normally cuts after three rounds."><span class="field-label">Cut after</span><select id="cutAfter"><option value="2">2 rounds (default)</option><option value="3">3 rounds</option><option value="0">No cut</option></select></label>
+      <label class="field onlyfull" title="Golfers who play on, ties included. Top 65 and ties is about 70."><span class="field-label">Golfers through</span><input class="num" id="cutLine" type="number" min="10" max="156" value="70"></label></div>
     <div class="tsg"><b>Files</b><label class="field"><span class="field-label">Paste rows from</span><select id="pasteSrc" style="width:auto"><option value="">work it out</option><option value="bp">Betsperts</option><option value="dg">Data Golf</option><option value="etr">ETR</option></select></label><button type="button" id="pasteGo">Load pasted</button><button type="button" id="srcClear">Clear sources</button><textarea id="pasteText" rows="4" placeholder="Paste a file's rows here, header line included"></textarea></div>
     <div class="tsg"><b>Player list</b><label class="field" style="flex-direction:row;align-items:center"><span class="field-label">Show</span><select id="poolShow" style="width:auto;height:28px"><option value="all">all</option><option value="in">in pool</option><option value="out">left out</option></select></label><button type="button" id="resetProj">Reset Proj</button><button type="button" id="clearCalls">Clear C / P / F / X</button></div>
     <div class="tsg"><b>Details</b><div class="note" id="srcLine" style="flex:1 1 300px;margin:0"></div></div>
@@ -83,7 +86,8 @@
   <div class="note" id="costHelp" hidden><b>C</b> core: up to half your entries, at least 4 of the ten. <b>P</b> piece: 10 to 20%. <b>F</b> light: 20% at most. <b>X</b> out: none. Tap again to clear.<br>
     <b>DG</b> Data Golf strokes a round against this field. <b>JBB, Flr, Ceil</b> 0 to 100 against this field; 20 or lower is a warning. Blank JBB: no opinion.<br>
     <b>Read</b> what the rules we agreed would say: core (every source likes him more than golfers at his price, JBB and Ceiling not low), piece (the same, under 8% owned), fade (popular, every source lower on him). Pale: only one source loaded, so treat it as a hint. It changes nothing by itself.<br>
-    <b>Nat Δ</b> how often he comes up with no calls, less his ownership. <b>Worth</b> points the best lineup loses without him (+), or loses by using him (−). Press COST for both.</div>
+    <b>Nat Δ</b> how often he comes up with no calls, less his ownership. <b>Worth</b> points the best lineup loses without him (+), or loses by using him (−). Press COST for both.<span class="onlysd"><br>
+    <b>Showdown</b> is one round: no cut, so lineups rank by projection alone. <b>Tee, Pos, Wk, Drv</b> replace Cut, JBB, Flr and Ceil. <b>Wk</b> is how much better than his number he has played this week; almost none of it lasts. <b>HOT</b> and <b>cold</b> mark the extremes the public may overreact to.</span></div>
   <div id="busy" class="note" hidden><progress id="busyBar" max="1" value="0"></progress> <span id="busyText"></span></div>
   <div class="note bad" id="errLine" hidden></div>
 
@@ -93,7 +97,7 @@
 
   <section class="step" data-step="cut" hidden><h2>2. Cut the bank down</h2>
     <div class="opts"><label class="field"><span class="field-label">DraftKings entries file</span><input type="file" id="entriesFile" accept=".csv"></label><label class="field"><span class="field-label">Keep</span><input class="num" id="keepN" type="number" min="200" max="5000" step="100" value="2000"></label><label class="field"><span class="field-label">Tournaments</span><input class="num" id="nights" type="number" min="500" max="10000" step="500" value="3000"></label><button type="button" class="primary" id="cutRun">CUT</button><button type="button" id="cutHow" class="infobtn" aria-expanded="false" title="How the cut works">i</button></div>
-    <div class="note" id="cutHowText" hidden>Every lineup is ranked by projection and by the chance all six make the cut, and the two ranks are averaged. In testing that sorted lineups better than the sim did. The sim's <b>Top 10%</b> and <b>Top 1%</b> are shown beside it: use them to compare lineups, not as promises, because the top 1% number runs too high.</div>
+    <div class="note" id="cutHowText" hidden><span class="onlysd">Showdown: no cut in one round, so lineups are ranked by projection alone.<br></span>Every lineup is ranked by projection and by the chance all six make the cut, and the two ranks are averaged. In testing that sorted lineups better than the sim did. The sim's <b>Top 10%</b> and <b>Top 1%</b> are shown beside it: use them to compare lineups, not as promises, because the top 1% number runs too high.</div>
     <div id="cutBox"></div></section>
 
   <section class="step" data-step="fill" hidden><h2>3. Fill the contests</h2>

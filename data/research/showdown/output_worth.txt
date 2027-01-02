@@ -1,0 +1,22 @@
+136 slates
+
+ROUND 2, 44 slates. Our money finishing top 10% (10% = average) | top 1%
+  public sticks to priors, so do we          12.8% [10.4, 15.2] | 1.51%   most popular golfer 45%
+  public chases a little (0.10), we do not   14.6% [11.9, 17.4] | 1.74%   most popular golfer 46%
+  public chases (0.20), we do not            15.0% [11.8, 18.5] | 2.47%   most popular golfer 51%
+  public chases (0.20), and so do we          9.0% [6.9, 11.2] | 0.61%   most popular golfer 51%
+  public chases hard (0.35), we do not       16.9% [12.8, 21.1] | 4.19%   most popular golfer 57%
+
+ROUND 3, 46 slates. Our money finishing top 10% (10% = average) | top 1%
+  public sticks to priors, so do we          11.7% [9.5, 14.1] | 1.09%   most popular golfer 47%
+  public chases a little (0.10), we do not   12.9% [10.7, 15.3] | 1.61%   most popular golfer 46%
+  public chases (0.20), we do not            14.5% [12.1, 17.2] | 1.40%   most popular golfer 48%
+  public chases (0.20), and so do we          7.6% [5.9, 9.5] | 0.31%   most popular golfer 48%
+  public chases hard (0.35), we do not       17.9% [14.6, 21.4] | 2.15%   most popular golfer 51%
+
+ROUND 4, 46 slates. Our money finishing top 10% (10% = average) | top 1%
+  public sticks to priors, so do we          11.8% [9.7, 14.0] | 1.23%   most popular golfer 44%
+  public chases a little (0.10), we do not   13.9% [11.5, 16.4] | 1.24%   most popular golfer 43%
+  public chases (0.20), we do not            16.2% [13.1, 19.5] | 2.43%   most popular golfer 44%
+  public chases (0.20), and so do we          9.5% [7.5, 11.5] | 0.73%   most popular golfer 44%
+  public chases hard (0.35), we do not       20.3% [16.3, 24.5] | 3.91%   most popular golfer 46%

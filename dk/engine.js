@@ -5,6 +5,10 @@ function GolfEngine(post) {
   var K = 6, CAP = 50000, SD = 2.72, WEEK = 0.55, WAVE = 0.18, SLOPE = 2.55, NOISE = 4.6, CALL_PTS = 6;
   var FIN = [[1, 30], [2, 20], [3, 18], [4, 16], [5, 14], [6, 12], [7, 10], [8, 9], [9, 8], [10, 7], [15, 6], [20, 5], [25, 4], [30, 3], [40, 2], [50, 1]];
   var finPts = new Float64Array(400); (function () { var p = 0; FIN.forEach(function (f) { for (var r = p + 1; r <= f[0]; r++) finPts[r] = f[1]; p = f[0]; }); })();
+  /* One round (showdown): rule {one: true, early: [golfer tees off in the early half: true / false / null]}. Points fit on 80,000 rounds, 2020 to 2024
+     (data/research/showdown): 3.7 points a stroke of skill, one golfer's spread 10.9, no cut. U scales the bank's settings, which were tuned on four-round points. */
+  var ONE = { base: 33, slope: 3.7, sd: 10.8, wave: 0.39 }, U = 1;
+  function setRule(rule) { U = rule && rule.one ? 0.4 : 1; }
   var seed = 1;
   function rnd() { seed = seed + 0x6D2B79F5 | 0; var t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }
   var spare = null;
@@ -20,6 +24,7 @@ function GolfEngine(post) {
   }
   /* N simulated tournaments. rule: {after: 2 | 3 | 0 (no cut), line: golfers through}. Returns points (N x n). */
   function points(x, N, rule) {
+    if (rule.one) { var m1 = x.length, Q = new Float32Array(N * m1), E = rule.early || []; for (var s0 = 0; s0 < N; s0++) { var d1 = norm() * ONE.wave; for (var j0 = 0; j0 < m1; j0++) Q[s0 * m1 + j0] = ONE.base + ONE.slope * (x[j0] + (E[j0] == null ? 0 : E[j0] ? d1 : -d1)) + norm() * ONE.sd; } return Q; }
     var n = x.length, P = new Float32Array(N * n), a = new Float64Array(n), b = new Float64Array(n), sk = new Float64Array(n), R1 = rule.after || 2, R2 = 4 - R1, cutOn = !!rule.after && rule.line < n, sorted = new Float64Array(n), s1 = SD * Math.sqrt(R1), s2 = SD * Math.sqrt(R2), ord = [];
     for (var s = 0; s < N; s++) {
       var d = norm() * WAVE, j, m = -1e9;
@@ -38,12 +43,12 @@ function GolfEngine(post) {
   function wmean(v, w) { var t = 0, k = 0; for (var i = 0; i < v.length; i++) { t += v[i] * w[i]; k += w[i]; } return t / k; }
   /* Each golfer's strength in strokes, from the cut odds, moved so his simulated average matches his projection. */
   function strength(G, rule) {
-    var n = G.length, x = G.map(function (g) { return rule.after ? 2.10 * probit(g.cut) : g.proj / 11; }), mx = x.reduce(function (t, v) { return t + v; }, 0) / n, i, pass;
+    var n = G.length, x = G.map(function (g) { return rule.one ? g.proj / ONE.slope : rule.after ? 2.10 * probit(g.cut) : g.proj / 11; }), mx = x.reduce(function (t, v) { return t + v; }, 0) / n, i, pass;
     x = x.map(function (v) { return v - mx; }); var w = G.map(function (g) { return Math.sqrt(Math.max(g.own, 0.0005)); });
     for (pass = 0; pass < 2; pass++) {
       var P = points(x, 1200, rule), m = new Float64Array(n); for (i = 0; i < P.length; i++) m[i % n] += P[i] / 1200;
       var sx = 0, sy = 0, sxy = 0, sxx = 0; for (i = 0; i < n; i++) { sx += x[i]; sy += m[i]; } sx /= n; sy /= n; for (i = 0; i < n; i++) { sxy += (x[i] - sx) * (m[i] - sy); sxx += (x[i] - sx) * (x[i] - sx); }
-      var sl = Math.max(4, sxy / Math.max(sxx, 1e-9)), pm = wmean(G.map(function (g) { return g.proj; }), w), mm = wmean(m, w);
+      var sl = Math.max(rule.one ? 2 : 4, sxy / Math.max(sxx, 1e-9)), pm = wmean(G.map(function (g) { return g.proj; }), w), mm = wmean(m, w);
       x = x.map(function (v, k) { return v + ((G[k].proj - pm) - (m[k] - mm)) / sl; });
     }
     return Float64Array.from(x);
@@ -82,18 +87,18 @@ function GolfEngine(post) {
     return got;
   }
   function prep(G) { var ok = G.map(function (g) { return !g.out && g.proj > 0 && g.sal > 0; }); return { G: G, ok: ok, sal: G.map(function (g) { return g.sal; }), locks: G.reduce(function (a, g, i) { if (g.lock && ok[i]) a.push(i); return a; }, []) }; }
-  function bonus(g) { return g.call === "core" ? CALL_PTS : 0; }
+  function bonus(g) { return g.call === "core" ? CALL_PTS * U : 0; }
   /* The layered bank: half tournaments played out from projected ownership leaning to golfers we like more than their price, a third from
      our own numbers, a twelfth each with a popular golfer missing and with two or three studs missing. */
   function bank(G, N, minSal, rule, sd) {
-    setSeed(sd); var st = prep(G), n = G.length, i, x = strength(G, rule); st.L = []; st.tag = []; st.seen = new Set(); st.N = N;
+    setSeed(sd); setRule(rule); var st = prep(G), n = G.length, i, x = strength(G, rule); st.L = []; st.tag = []; st.seen = new Set(); st.N = N;
     var own = G.map(function (g) { return Math.min(0.9, Math.max(0.0003, g.own)); }), pj = G.map(function (g) { return g.proj + bonus(g); });
     var w = own.map(Math.sqrt), sw = 0, ms = 0, mp = 0, sxy = 0, sxx = 0; for (i = 0; i < n; i++) { sw += own[i]; ms += own[i] * st.sal[i]; mp += own[i] * pj[i]; } ms /= sw; mp /= sw; for (i = 0; i < n; i++) { sxy += own[i] * (st.sal[i] - ms) * (pj[i] - mp); sxx += own[i] * (st.sal[i] - ms) * (st.sal[i] - ms); }
-    var b = sxx ? sxy / sxx : 0, lean = own.map(function (o, k) { return Math.log(o / (1 - o)) + (pj[k] - mp - b * (st.sal[k] - ms)) / 10; }), V = new Float64Array(n);
+    var b = sxx ? sxy / sxx : 0, lean = own.map(function (o, k) { return Math.log(o / (1 - o)) + (pj[k] - mp - b * (st.sal[k] - ms)) / (10 * U); }), V = new Float64Array(n);
     var NS = 2600, W = points(x, NS, rule), mu = new Float64Array(n); for (i = 0; i < W.length; i++) mu[i % n] += W[i] / NS;
     var n1 = Math.round(N / 2), n2 = Math.round(N / 3), n3 = Math.round(N / 12), n4 = N - n1 - n2 - n3, lo = Math.max(minSal, 0);
-    layer(st, n1, 0, function (s) { var o = (s % NS) * n; for (var k = 0; k < n; k++) V[k] = lean[k] + (W[o + k] - mu[k]) / 60; return V; }, 10, 80, lo, 49700, false);
-    layer(st, n2, 1, function (s) { var o = ((s * 7 + 3) % NS) * n; for (var k = 0; k < n; k++) V[k] = (pj[k] + 0.25 * (W[o + k] - mu[k])) / 4; return V; }, 5, 60, Math.max(lo, Math.min(48500, lo + 200)), 49600, true);
+    layer(st, n1, 0, function (s) { var o = (s % NS) * n; for (var k = 0; k < n; k++) V[k] = lean[k] + (W[o + k] - mu[k]) / (60 * U); return V; }, 10, 80, lo, 49700, false);
+    layer(st, n2, 1, function (s) { var o = ((s * 7 + 3) % NS) * n; for (var k = 0; k < n; k++) V[k] = (pj[k] + 0.25 * (W[o + k] - mu[k])) / (4 * U); return V; }, 5, 60, Math.max(lo, Math.min(48500, lo + 200)), 49600, true);
     var idx = G.map(function (_, k) { return k; }).filter(function (k) { return st.ok[k] && !G[k].lock; }), pop = idx.slice().sort(function (a, c) { return own[c] - own[a]; }).slice(0, 8), studs = idx.slice().sort(function (a, c) { return x[c] - x[a]; }).slice(0, 6);
     function missing(list, k) { var left = list.slice(), out = []; while (k-- && left.length) { var t = left.reduce(function (q, j) { return q + 1 - G[j].cut + 0.02; }, 0), u = rnd() * t, j = 0; while (j < left.length - 1 && (u -= 1 - G[left[j]].cut + 0.02) > 0) j++; out.push(left.splice(j, 1)[0]); } return out; }
     function gone(list, k) { V.set(lean); missing(list, k).forEach(function (j) { V[j] -= 40; }); return V; }
@@ -103,10 +108,10 @@ function GolfEngine(post) {
   }
   function flat(L) { var o = new Int16Array(L.length * K); L.forEach(function (l, i) { o.set(l, i * K); }); return o; }
   function ranks(v) { var n = v.length, o = new Uint32Array(n), r = new Float64Array(n), i; for (i = 0; i < n; i++) o[i] = i; o.sort(function (a, b) { return v[a] - v[b]; }); for (i = 0; i < n; i++) r[o[i]] = i / n; return r; }
-  function order(G, L) {      // projection rank and six-of-six rank, averaged; best first
+  function order(G, L) {      // projection rank and six-of-six rank, averaged; best first. One round has no cut: projection alone
     var m = L.length / K, p = new Float64Array(m), c = new Float64Array(m), lc = G.map(function (g) { return Math.log(Math.max(0.02, g.cut)); }), pj = G.map(function (g) { return g.proj + bonus(g); }), i, j, g;
     for (i = 0; i < m; i++) for (j = 0; j < K; j++) { g = L[i * K + j]; p[i] += pj[g]; c[i] += lc[g]; }
-    var a = ranks(p), b = ranks(c), o = []; for (i = 0; i < m; i++) o.push(i); o.sort(function (q, r) { return a[r] + b[r] - a[q] - b[q] || p[r] - p[q]; }); return o;
+    var a = ranks(p), b = U < 1 ? a : ranks(c), o = []; for (i = 0; i < m; i++) o.push(i); o.sort(function (q, r) { return a[r] + b[r] - a[q] - b[q] || p[r] - p[q]; }); return o;
   }
   /* The simulated field: legal lineups weighted until every golfer's ownership and the average salary spent both match. */
   function field(G, M) {
@@ -130,7 +135,7 @@ function GolfEngine(post) {
   }
   /* Cut: order the bank, keep the best `keep` plus enough of every tagged golfer, and sim the kept against the field for the two odds columns. */
   function cut(G, L, tag, keep, nights, rule, sd) {
-    setSeed(sd + 17); var o = order(G, L), ok = prep(G), m = [], i, j, seen = new Set(), deep = Math.max(keep, 5000);      // the ten walks deeper than the kept set, as tested
+    setSeed(sd + 17); setRule(rule); var o = order(G, L), ok = prep(G), m = [], i, j, seen = new Set(), deep = Math.max(keep, 5000);      // the ten walks deeper than the kept set, as tested
     o = o.filter(function (b) { for (var k = 0; k < K; k++) if (!ok.ok[L[b * K + k]]) return false; return ok.locks.every(function (x) { for (var q = 0; q < K; q++) if (L[b * K + q] === x) return true; return false; }); });
     o.slice(0, deep).forEach(function (b) { m.push(b); seen.add(b); });
     G.forEach(function (g, x) { if (g.call !== "core" && g.call !== "piece") return; var c = 0; for (i = 0; i < o.length && c < 120; i++) { var b = o[i], has = false; for (j = 0; j < K; j++) if (L[b * K + j] === x) has = true; if (!has) continue; c++; if (!seen.has(b)) { m.push(b); seen.add(b); } } });
