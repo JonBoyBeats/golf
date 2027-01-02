@@ -25,9 +25,11 @@ Our own takeaways only; no article text. New = first time we have heard it. Test
 | Trailing but with top golfers left is not really behind | 8, 10, 14, 16, 17 | both | Likely right; track what each entry has left |
 | Avoid forcing very unpopular picks (under 2%) in the first half | 10, 16 | both | **Best evidence so far:** 9,200+ real entries, 2025 and 2026. Fits our DraftKings finding |
 | Rank events by what a golfer should earn there, not by first prize: small-field signature events can beat majors | 11, 12 | both | Shown in their table; test with our own numbers |
-| Use LIV golfers only at majors, since they have no other use | 11 | both, most for Mayo's two picks | Likely right; check who is eligible |
+| Use LIV golfers only at majors, since they have no other use | 11, 18 | both, most for Mayo's two picks | Likely right, but no secret: DeChambeau was 34.2% at the 2025 PGA |
 | The season is decided by about five big weeks, so give every big event a real shot at a winner | 16, 17 | both | Strong evidence; build the plan around it |
 | Keep a strong golfer for the last scored event | 16 | both | One winner's story; test, and confirm the last event |
+| Late on, aim for popularity of about 1 divided by the entries you must pass (10 to pass = 10%) | 18 | both, late season | Sensible rough rule; ignores how much worse the unpopular golfer is |
+| Recent form is mostly a warning sign: golfers falling over three events keep falling short | 18 | both | Test against the Data Golf number, which already holds some form |
 
 ## 1. Multiple picks (PoolGenius, Jason Lisk, Dec 9 2026)
 - **For us:** matters for the Mayo Cup, and only at the four majors. RickRunGood is one golfer a week.
@@ -93,7 +95,7 @@ Our own takeaways only; no article text. New = first time we have heard it. Test
 ## 12. 2027 purses (PoolGenius, Brock Bormann, Dec 28 2026)
 - **For us:** the purse list we needed, saved in `oad/purses_2027.csv`. Their total of $477.2M across 38 events adds up. First prizes are their estimates. Majors are not announced; 2026 first prizes were Masters and U.S. Open $4.5M, PGA $3.69M, Open $3.2M.
 - **Shape of the season:** 13 big events before the playoffs (Players, 8 signature, 4 majors). Regular events pay about half or less: $1.6M to $1.93M to win. Nine of them are now at least $10M, so ordinary weeks are close to equal.
-- **Front-loaded:** five of the 13 fall by March 18 (Pebble, Genesis, Cadillac, Players, Arnold Palmer). If RickRunGood's first segment is nine events again, it would end there and hold all five.
+- **Front-loaded:** five of the 13 fall by March 18 (Pebble, Genesis, Cadillac, Players, Arnold Palmer). RickRunGood's first segment ended after the Players in 2026 (see 18); the same cut in 2027 would hold four of the five, or all five if it runs nine events again.
 - **Differs from our article 11 finding:** they rank by first prize, so the U.S. Open is in the top tier. Their own planner table has nearly every golfer worth more at the signature events shown. Example: Fitzpatrick $770K at RBC Heritage, $470K at the U.S. Open.
 - **Warning on their projections:** between the article 11 and 12 screenshots Fitzpatrick at Genesis went from $530K to $670K while first prize rose only 5%. The screenshots also use $4.2M and $3.78M signature first prizes, above the $4.0M and $3.6M in this article. Use our own numbers.
 
@@ -134,3 +136,10 @@ Our own takeaways only; no article text. New = first time we have heard it. Test
 - **Changes article 6:** no set date to get aggressive. It depends on the gap to the money, big events left and golfers left.
 - **Payout shape:** 2025 Masters paid $4.2M, $2.27M, $1.43M, $1.01M for first to fourth. First to third is a bigger drop than second to nothing.
 - Subscribers finishing in the money: 33% over three years, by their own survey. Article 5 quoted only the better 2025 figure, 43%.
+
+## 18. Full strategy guide, 2026 edition (PoolGenius, 38 pages)
+- Mostly the same material as the articles. Out of date: the 2026 schedule, top 10 golfers and LIV list.
+- **RickRunGood segments in 2026:** six, over 31 events: 9, 4, 4, 5, 4, 5. Starts Jan 15, Mar 19, Apr 16, May 21, Jun 25, Jul 23. Payouts not shown.
+- **2025 RickRunGood winner** (3,700 entries): ten best picks made $22.9M, $19.0M of it from five wins. All ten were at big events. Nine of the ten were among that week's five most popular golfers; the exception was Straka at 1.2%.
+- **Money gap guide, late season:** about $1M back is very live; $3M needs a win or so; $5M a win plus another strong finish; $7M or more needs several winners.
+- **Numbers that do not match article 16:** for 2025 it says typical entries averaged 0.3 winners and 4.6 missed cuts; the article says 0.7 and 6.0 zero weeks. Different groups or a later recount. The direction agrees; do not lean on the exact size.

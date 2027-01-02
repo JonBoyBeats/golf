@@ -18,4 +18,4 @@ Both: most prize money won by your golfers wins; each golfer once all season; th
 
 RickRunGood schedule seen so far (first ten): American Express 1/21, Sentry 1/27, Pebble Beach 2/4, WM Phoenix 2/11, Genesis 2/18, Cognizant 2/25, Cadillac 3/4, Players 3/11, Arnold Palmer 3/18, Houston 3/25. Full list and Mayo's list still needed.
 
-RickRunGood 2026, for reference (PoolGenius, Dec 28 2026): 5,555 entries, winning score $25.01M, last scored event the BMW Championship. Not confirmed for 2027.
+RickRunGood 2026, for reference (PoolGenius, Dec 28 2026): 5,555 entries, winning score $25.01M, last scored event the BMW Championship. Not confirmed for 2027. Six segments over 31 events: 9, 4, 4, 5, 4, 5, starting Jan 15, Mar 19, Apr 16, May 21, Jun 25 and Jul 23. The first ended after the Players. 2025 had 3,700 entries.
