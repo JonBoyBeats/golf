@@ -1,0 +1,22 @@
+ROUND 2, 174 events
+  strokes: pre-tournament | this week so far | early tee time: +0.996 [+0.965, +1.036]  +0.064 [+0.052, +0.074]  +0.342 [+0.234, +0.440]
+  points:  pre-tournament | this week so far | early tee time: +3.661 [+3.533, +3.786]  +0.184 [+0.143, +0.216]  +1.285 [+0.903, +1.678]
+  leaders once tee time is counted: top 5 -0.14 [-0.35, +0.04], 6 to 15 -0.07 [-0.18, +0.07]
+  by type, tee time counted: off the tee +0.181 [+0.151, +0.210], approach +0.051 [+0.028, +0.072], around green +0.060 [+0.030, +0.096], putting +0.030 [+0.010, +0.051]
+ROUND 3, 174 events
+  strokes: pre-tournament | this week so far | early tee time: +0.840 [+0.778, +0.896]  +0.024 [-0.018, +0.058]  +0.140 [+0.033, +0.235]
+  points:  pre-tournament | this week so far | early tee time: +3.225 [+3.019, +3.448]  +0.027 [-0.116, +0.153]  +0.521 [+0.134, +0.862]
+  leaders once tee time is counted: top 5 -0.15 [-0.40, +0.09], 6 to 15 -0.09 [-0.25, +0.08]
+  by type, tee time counted: off the tee +0.107 [+0.034, +0.199], approach -0.053 [-0.105, +0.015], around green -0.053 [-0.117, +0.029], putting -0.020 [-0.073, +0.047]
+ROUND 4, 174 events
+  strokes: pre-tournament | this week so far | early tee time: +0.824 [+0.763, +0.888]  +0.027 [-0.015, +0.069]  +0.160 [+0.062, +0.261]
+  points:  pre-tournament | this week so far | early tee time: +3.225 [+2.990, +3.456]  +0.028 [-0.131, +0.178]  +0.681 [+0.306, +1.091]
+  leaders once tee time is counted: top 5 -0.14 [-0.38, +0.09], 6 to 15 -0.20 [-0.34, -0.03]
+  by type, tee time counted: off the tee +0.090 [-0.000, +0.189], approach +0.019 [-0.043, +0.070], around green -0.009 [-0.078, +0.058], putting -0.027 [-0.086, +0.032]
+ROUND 1 early minus late by year: {2020: 0.05, 2021: 0.16, 2022: 0.32, 2023: 0.23, 2024: 0.08} | weeks early was better 60%
+ROUND 2 early minus late by year: {2020: 0.43, 2021: 0.29, 2022: 0.35, 2023: 0.34, 2024: 0.37} | weeks early was better 71%
+
+TOP 12 by pre-tournament number, then with a tee time nudge (fit on other years), points above that day's field
+  R2 +5.80 -> +6.04   gain +0.24 [-0.04, +0.50]
+  R3 +3.72 -> +3.84   gain +0.12 [-0.03, +0.27]
+  R4 +4.03 -> +3.82   gain -0.22 [-0.38, -0.05]

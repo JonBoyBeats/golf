@@ -1,0 +1,52 @@
+
+ROUND 2: 174 events, 24299 rounds. One extra stroke a round...
+  pre-tournament number | playing better than it so far (avg a round): +0.996 [+0.964, +1.035]  +0.061 [+0.049, +0.073]
+  same, showdown points:                                             +3.661 [+3.531, +3.787]  +0.175 [+0.133, +0.207]
+  by type (137 events), weight on strokes gained so far:
+     off the tee   +0.184 [+0.153, +0.213]
+     approach      +0.047 [+0.024, +0.070]
+     around green  +0.059 [+0.027, +0.092]
+     putting       +0.025 [+0.003, +0.046]
+  leaders, beyond what their play says: top 5 -0.13 [-0.32, +0.05], 6 to 15 -0.07 [-0.19, +0.07] strokes
+  early half minus late half: average +0.33 [+0.23, +0.43] strokes; a typical week it is 0.72 either way
+
+ROUND 3: 174 events, 12947 rounds. One extra stroke a round...
+  pre-tournament number | playing better than it so far (avg a round): +0.816 [+0.753, +0.874]  -0.001 [-0.042, +0.033]
+  same, showdown points:                                             +3.136 [+2.930, +3.340]  -0.066 [-0.209, +0.063]
+  extra weight on the latest round: +0.816 [+0.755, +0.870]  -0.001 [-0.040, +0.031]  -0.004 [-0.026, +0.017]
+  by type (131 events), weight on strokes gained so far:
+     off the tee   +0.069 [-0.012, +0.148]
+     approach      -0.090 [-0.145, -0.026]
+     around green  -0.090 [-0.154, -0.022]
+     putting       -0.056 [-0.108, -0.004]
+  leaders, beyond what their play says: top 5 -0.19 [-0.41, +0.04], 6 to 15 -0.14 [-0.29, +0.00] strokes
+  early half minus late half: average +0.15 [+0.06, +0.25] strokes; a typical week it is 0.62 either way
+
+ROUND 4: 174 events, 12358 rounds. One extra stroke a round...
+  pre-tournament number | playing better than it so far (avg a round): +0.791 [+0.732, +0.849]  -0.007 [-0.053, +0.030]
+  same, showdown points:                                             +3.085 [+2.864, +3.322]  -0.117 [-0.255, +0.030]
+  extra weight on the latest round: +0.814 [+0.753, +0.874]  +0.017 [-0.028, +0.060]  -0.036 [-0.058, -0.014]
+  by type (131 events), weight on strokes gained so far:
+     off the tee   +0.061 [-0.034, +0.150]
+     approach      -0.010 [-0.074, +0.049]
+     around green  -0.037 [-0.105, +0.036]
+     putting       -0.056 [-0.106, -0.012]
+  leaders, beyond what their play says: top 5 -0.18 [-0.42, +0.03], 6 to 15 -0.25 [-0.40, -0.11] strokes
+  early half minus late half: average +0.18 [+0.08, +0.26] strokes; a typical week it is 0.62 either way
+
+TOP 12 GOLFERS BY EACH METHOD, showdown points above the field that day (blend fit on other years)
+  R2 pre-tournament number             +5.80   vs pre-tournament +0.00 [+0.00, +0.00]
+  R2 blend with this week              +5.90   vs pre-tournament +0.10 [-0.14, +0.35]
+  R2 blend by type of play             +5.94   vs pre-tournament +0.14 [-0.10, +0.40]
+  R2 chase: half weight on this week   +3.70   vs pre-tournament -2.10 [-2.62, -1.61]
+  R2 chase: best so far only           +2.59   vs pre-tournament -3.21 [-3.78, -2.61]
+  R3 pre-tournament number             +3.72   vs pre-tournament +0.00 [+0.00, +0.00]
+  R3 blend with this week              +3.71   vs pre-tournament -0.01 [-0.04, +0.03]
+  R3 blend by type of play             +3.85   vs pre-tournament +0.13 [-0.05, +0.32]
+  R3 chase: half weight on this week   +2.00   vs pre-tournament -1.72 [-2.11, -1.34]
+  R3 chase: best so far only           +0.71   vs pre-tournament -3.01 [-3.51, -2.52]
+  R4 pre-tournament number             +4.03   vs pre-tournament +0.00 [+0.00, +0.00]
+  R4 blend with this week              +4.04   vs pre-tournament +0.01 [-0.09, +0.09]
+  R4 blend by type of play             +4.05   vs pre-tournament +0.01 [-0.12, +0.16]
+  R4 chase: half weight on this week   +2.29   vs pre-tournament -1.75 [-2.13, -1.37]
+  R4 chase: best so far only           +0.64   vs pre-tournament -3.39 [-3.86, -2.92]
