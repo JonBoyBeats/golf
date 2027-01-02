@@ -40,11 +40,11 @@ Scoring came from a search summary of DraftKings' help page; check it in a conte
 Run: `build.py`, `carry.py`, `tee.py`.
 
 ## Prices, and what not chasing is worth (2027-01-02)
-Past showdown prices come from DraftKings' public lists (`scan.py`, still downloading; 2020 and 2021 so far).
+Past showdown prices come from DraftKings' public lists (`scan.py`, finished: 1,770 slates, 2020 to 2024).
 
-**Prices** (`prices.py`, 53 to 56 events). Dollars a golfer's price moves per stroke a round better than expected: round 2 **$0** [-2, +1], round 3 $75 [63, 87], round 4 $179 [157, 197]. Round 2 prices are set before the event.
+**Prices** (`prices.py`, 165 to 171 events, 2020 to 2024). Dollars a golfer's price moves per stroke a round better than expected: round 2 **$0** [0, +1], round 3 $58 [53, 64], round 4 $135 [126, 145]. The first read on 53 to 56 events gave $0, $75 and $179. Round 2 prices are set before the event.
 
-**The process on real prices and real round points** (`worth.js`, 44 to 46 slates a round, three bank draws each). Share of our money finishing top 10%; average is 10%, about 11.8% covers a 15% fee.
+**The process on real prices and real round points** (`worth.js`, 2020 and 2021 only, not rerun on the full history; 44 to 46 slates a round, three bank draws each). Share of our money finishing top 10%; average is 10%, about 11.8% covers a 15% fee.
 
 | The public | Us | Round 2 | Round 3 | Round 4 |
 |---|---|---|---|---|
