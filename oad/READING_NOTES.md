@@ -5,7 +5,7 @@ Our own takeaways only; no article text. New = first time we have heard it. Test
 ## Running list
 | Idea | Heard from | Applies to | Status |
 |---|---|---|---|
-| Spend the best golfers where the most money is: majors and signature events | 1, 2, 5, 7 | both | Test: needs purse by event |
+| Spend the best golfers where the most money is: majors and signature events | 1, 2, 5, 7, 8 | both | Test: needs purse by event |
 | Two picks in one event: split the top names up, do not pair them | 1 | Mayo majors | Their maths checks out; the gain is small |
 | A good second pick at a major beats a top pick at a small event | 1 | Mayo majors | Test |
 | Hold back about 20 top golfers for the majors' and signature picks | 1 | both | Test |
@@ -16,9 +16,13 @@ Our own takeaways only; no article text. New = first time we have heard it. Test
 | In a segment, lean to the less picked golfer when two are close | 4 | RickRunGood | Test: needs segment dates and payouts |
 | An entry out of the season race can stack its top golfers into one segment | 4 | RickRunGood | Test: same |
 | Late on, count who the entries just ahead of you still have left, not overall popularity | 6 | both | Likely right; needs standings with used golfers |
-| Give several entries different paths through the season | 5 | both | Test when we pick an entry count |
+| Give several entries different paths through the season | 5, 8 | both | Test when we pick an entry count |
 | Match golfer rank to event rank: if 26 bigger events are left, use about your 27th best golfer | 7 | both | Good starting rule. Test against a plan built on expected dollars |
 | Look for golfers whose odds this week beat their season rank | 7 | both | Test: the gap may just mean the rank is wrong |
+| Use the same star at different events across entries, not all in one week | 8 | both | Test with entry count |
+| Spread only among golfers who are close; pile up when one is clearly best | 8 | both | Sensible; "close" needs a number |
+| Price each pick by the season dollars it gives up | 8 | both | Best frame so far; build with purse data |
+| Trailing but with top golfers left is not really behind | 8 | both | Likely right; track what each entry has left |
 
 ## 1. Multiple picks (PoolGenius, Jason Lisk, Dec 9 2026)
 - **For us:** matters for the Mayo Cup, and only at the four majors. RickRunGood is one golfer a week.
@@ -54,3 +58,14 @@ Our own takeaways only; no article text. New = first time we have heard it. Test
 - **Push back:** they call a 1 to 2 point odds gap tiny. 5.6% against 3.3% is about 70% more chance to win. The reason to pass is what he is worth later, not that the gap is small.
 - **Push back:** a golfer ranked 29th but priced like a top-5 golfer may simply be better than 29th, so worth saving too.
 - **Check purses ourselves:** their Sony page pairs a $9.1M purse with a $1.566M first prize. The usual 18% would be $1.638M; $1.566M fits $8.7M, so one number looks out of date.
+
+## 8. Multiple entries (PoolGenius, Jason Lisk, Dec 13 2026)
+- **For us:** both contests allow 25 entries, so this is one of the most useful so far.
+- **Says:** spread golfers within a week and spread each star across different events. Let entries drift apart, then choose for each by its place and who it has left.
+- **New:** judge a pick by the season earnings it costs, not just this week's odds.
+- **Caveat:** more entries do not make a bad pick good (they say so too). Spreading gives more ways to win; it does not raise an entry's average score.
+- **Weak spot:** the low-popularity case rests on one winner (Hovland, 2025 Valspar), picked after the fact.
+
+## 9. Pool formats (PoolGenius, Brock Bormann, Dec 28 2026)
+- Mostly a rules explainer. Two picks at a major needs more golfers; it is not the same as double points.
+- **Still to confirm for our two contests:** full event list including team event and playoffs, whether a new segment gives golfers back (often not), and tiebreakers.
