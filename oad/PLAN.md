@@ -21,7 +21,7 @@ One page, from the PoolGenius reading and the full 2026 RickRunGood picks. Detai
 - How many entries, and in which contests (RickRunGood deadline Jan 21, Mayo Jan 27; high stakes contests possible).
 - Names for the save list.
 - Mayo's event list, including whether the BMW counts.
-- Do big events outside the seven pay stars more? Not tested with our own numbers.
+- U.S. Open as a save event. Our estimates (average for the 15 best golfers after Scheffler): BMW $472K, Genesis $460K, Palmer $456K, Memorial $453K, Players $441K, St. Jude $428K, Masters $418K, the other five signature events $405K to $415K, U.S. Open $344K, PGA $278K, The Open below the better regular events. Six of Jon's seven hold up. Uses 2026 major purses; an estimate, not results.
 - Whether 2026's patterns hold in 2025 (Jon is looking for that contest's ID).
 - The tool's layout: being agreed, see below.
 - Outside sources that keep projected fields: look into later (Jon, 2027-01-02).
