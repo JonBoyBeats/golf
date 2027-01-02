@@ -12,7 +12,7 @@ Our own takeaways only; no article text. New = first time we have heard it. Test
 | Big contest or trailing: chase several winners. Small contest or leading: play it tighter | 1, 4, 6 | both, late season | Test |
 | Course history adds nothing once you have a good golfer number; it mostly shows who will be popular | 2, 7 | both | Checked: first half holds. Popularity half needs pick data |
 | No experience at a harder course is a small negative | 2 | both | Partly seen in our data, not steady; tiebreaker only |
-| Popularity: near ignore Jan to Mar, tiebreaker Apr to early Jun, a main factor from the U.S. Open | 6, 7 | both | Test, mainly whether early is really "ignore" when first place pays most |
+| Popularity: near ignore Jan to Mar, tiebreaker Apr to early Jun, a main factor from the U.S. Open | 6, 7, 10 | both | Test, mainly whether early is really "ignore" when first place pays most |
 | In a segment, lean to the less picked golfer when two are close | 4 | RickRunGood | Test: needs segment dates and payouts |
 | An entry out of the season race can stack its top golfers into one segment | 4 | RickRunGood | Test: same |
 | Late on, count who the entries just ahead of you still have left, not overall popularity | 6 | both | Likely right; needs standings with used golfers |
@@ -21,8 +21,9 @@ Our own takeaways only; no article text. New = first time we have heard it. Test
 | Look for golfers whose odds this week beat their season rank | 7 | both | Test: the gap may just mean the rank is wrong |
 | Use the same star at different events across entries, not all in one week | 8 | both | Test with entry count |
 | Spread only among golfers who are close; pile up when one is clearly best | 8 | both | Sensible; "close" needs a number |
-| Price each pick by the season dollars it gives up | 8 | both | Best frame so far; build with purse data |
-| Trailing but with top golfers left is not really behind | 8 | both | Likely right; track what each entry has left |
+| Price each pick by the season dollars it gives up, after re-planning the rest of the season | 8, 10 | both | Best frame so far; build with purse data |
+| Trailing but with top golfers left is not really behind | 8, 10 | both | Likely right; track what each entry has left |
+| Avoid forcing very unpopular picks (under 2%) in the first half | 10 | both | Their evidence: one large contest, 2025 and 2026. Fits our DraftKings finding |
 
 ## 1. Multiple picks (PoolGenius, Jason Lisk, Dec 9 2026)
 - **For us:** matters for the Mayo Cup, and only at the four majors. RickRunGood is one golfer a week.
@@ -69,3 +70,11 @@ Our own takeaways only; no article text. New = first time we have heard it. Test
 ## 9. Pool formats (PoolGenius, Brock Bormann, Dec 28 2026)
 - Mostly a rules explainer. Two picks at a major needs more golfers; it is not the same as double points.
 - **Still to confirm for our two contests:** full event list including team event and playoffs, whether a new segment gives golfers back (often not), and tiebreakers.
+
+## 10. How their pick grades work (PoolGenius, Jason Lisk, Dec 28 2026)
+- **For us:** the closest thing yet to a blueprint. Expected dollars per golfer per event; best season plan; cost of using him now; then popularity, standings and prizes.
+- **Key point:** the cost is not this week against his best week. You re-plan the whole season without him. Their Scheffler example: $630K now, $1.50M at the Masters, but the true cost is $540K because someone else fills the Masters spot.
+- **Evidence:** in a large contest, 2025 and 2026, top finishers picked more popular golfers than the field in the first half and had fewer picks under 2%. They did have some well-timed less popular hits. Caveat: looking back from who finished on top; two seasons; no numbers given.
+- **Reading their grid:** cost drives the grade most. At about the same $50K cost, 2.2% popular grades 90 and 10.2% grades 81, so popularity still counts some in an even pool.
+- **Push back:** many golfers sit within $10K to $30K of each other. Projections for events months away are not that exact, so treat those as ties.
+- **Not shown:** any record of how the grades have done. The grades are new for 2027.
