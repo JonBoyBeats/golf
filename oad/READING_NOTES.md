@@ -94,3 +94,11 @@ Our own takeaways only; no article text. New = first time we have heard it. Test
 - **Front-loaded:** five of the 13 fall by March 18 (Pebble, Genesis, Cadillac, Players, Arnold Palmer). If RickRunGood's first segment is nine events again, it would end there and hold all five.
 - **Differs from our article 11 finding:** they rank by first prize, so the U.S. Open is in the top tier. Their own planner table has nearly every golfer worth more at the signature events shown. Example: Fitzpatrick $770K at RBC Heritage, $470K at the U.S. Open.
 - **Warning on their projections:** between the article 11 and 12 screenshots Fitzpatrick at Genesis went from $530K to $670K while first prize rose only 5%. The screenshots also use $4.2M and $3.78M signature first prizes, above the $4.0M and $3.6M in this article. Use our own numbers.
+
+## 13. What's new for 2027 (PoolGenius, Jason Lisk, Dec 28 2026)
+- A product tour. Repeats articles 8, 10 and 11; no new strategy.
+- **American Express early look** (from their grid; before betting odds were in): Burns 10.2% popular, Cantlay 8.4%, Si Woo Kim 7.7%, Bridgeman 6.7%, Blades Brown 5.8%, Scheffler 1.0%. Nobody shown is above about 10%. Top grades go to golfers with little later value: Brown 100, Clark 99, Benjamin James 96.
+- **Scheffler in their sample entries:** used at RBC Heritage, Memorial (twice) and Cadillac; none shown at a major. Fits the article 11 finding, but these look like demo entries, so weak evidence.
+- **Sample standings after the Scottish Open:** 1st $22.0M, 20th and last paid $14.0M, 67th $9.6M. Pool size not shown and may be a demo. 67th to the money is about $4.4M, a bit more than one signature win.
+- **What we cannot easily make ourselves:** their popularity estimates. Everything else in the tool we can attempt with Data Golf and the purse list.
+- Three years in, still no results shown for the grades.
