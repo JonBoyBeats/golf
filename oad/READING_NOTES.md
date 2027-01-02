@@ -13,8 +13,8 @@ Our own takeaways only; no article text. New = first time we have heard it. Test
 | Course history adds nothing once you have a good golfer number; it mostly shows who will be popular | 2, 7 | both | Checked, both halves hold: no extra money, and about 18% more popular for a clear step better history (2026 picks) |
 | No experience at a harder course is a small negative | 2 | both | Partly seen in our data, not steady; tiebreaker only |
 | Popularity: near ignore Jan to Mar, tiebreaker Apr to early Jun, a main factor from the U.S. Open | 6, 7, 10 | both | Test, mainly whether early is really "ignore" when first place pays most |
-| In a segment, lean to the less picked golfer when two are close | 4 | RickRunGood | Test: needs segment dates and payouts |
-| An entry out of the season race can stack its top golfers into one segment | 4 | RickRunGood | Test: same |
+| In a segment, lean to the less picked golfer when two are close | 4 | RickRunGood | 2026 picks: winners' picks were a little less popular in four of six segments, much more in one. No clear rule |
+| An entry out of the season race can stack its top golfers into one segment | 4 | RickRunGood | Possible, but one big-event winner usually decides a segment; mid-pack entries win them all the time without planning |
 | Late on, count who the entries just ahead of you still have left, not overall popularity | 6 | both | Likely right; needs standings with used golfers |
 | Give several entries different paths through the season | 5, 8 | both | Test when we pick an entry count |
 | Match golfer rank to event rank: if 26 bigger events are left, use about your 27th best golfer | 7 | both | Good starting rule. Test against a plan built on expected dollars |
