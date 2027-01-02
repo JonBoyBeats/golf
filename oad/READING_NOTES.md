@@ -5,18 +5,20 @@ Our own takeaways only; no article text. New = first time we have heard it. Test
 ## Running list
 | Idea | Heard from | Applies to | Status |
 |---|---|---|---|
-| Spend the best golfers where the most money is: majors and signature events | 1, 2, 5 | both | Test: needs purse by event |
+| Spend the best golfers where the most money is: majors and signature events | 1, 2, 5, 7 | both | Test: needs purse by event |
 | Two picks in one event: split the top names up, do not pair them | 1 | Mayo majors | Their maths checks out; the gain is small |
 | A good second pick at a major beats a top pick at a small event | 1 | Mayo majors | Test |
 | Hold back about 20 top golfers for the majors' and signature picks | 1 | both | Test |
 | Big contest or trailing: chase several winners. Small contest or leading: play it tighter | 1, 4, 6 | both, late season | Test |
-| Course history adds nothing once you have a good golfer number; it mostly shows who will be popular | 2 | both | Checked: first half holds. Popularity half needs pick data |
+| Course history adds nothing once you have a good golfer number; it mostly shows who will be popular | 2, 7 | both | Checked: first half holds. Popularity half needs pick data |
 | No experience at a harder course is a small negative | 2 | both | Partly seen in our data, not steady; tiebreaker only |
-| Popularity: near ignore Jan to Mar, tiebreaker Apr to early Jun, a main factor from the U.S. Open | 6 | both | Test, mainly whether early is really "ignore" when first place pays most |
+| Popularity: near ignore Jan to Mar, tiebreaker Apr to early Jun, a main factor from the U.S. Open | 6, 7 | both | Test, mainly whether early is really "ignore" when first place pays most |
 | In a segment, lean to the less picked golfer when two are close | 4 | RickRunGood | Test: needs segment dates and payouts |
 | An entry out of the season race can stack its top golfers into one segment | 4 | RickRunGood | Test: same |
 | Late on, count who the entries just ahead of you still have left, not overall popularity | 6 | both | Likely right; needs standings with used golfers |
 | Give several entries different paths through the season | 5 | both | Test when we pick an entry count |
+| Match golfer rank to event rank: if 26 bigger events are left, use about your 27th best golfer | 7 | both | Good starting rule. Test against a plan built on expected dollars |
+| Look for golfers whose odds this week beat their season rank | 7 | both | Test: the gap may just mean the rank is wrong |
 
 ## 1. Multiple picks (PoolGenius, Jason Lisk, Dec 9 2026)
 - **For us:** matters for the Mayo Cup, and only at the four majors. RickRunGood is one golfer a week.
@@ -44,3 +46,11 @@ Our own takeaways only; no article text. New = first time we have heard it. Test
 ## 6. When pick popularity matters (PoolGenius, Jason Lisk, Dec 13 2026)
 - **Says:** popularity grows in importance through the season; play the standings from the U.S. Open on. Advice only, no numbers shown.
 - **Pulls against article 4:** early popularity does not matter for the season, but does inside a segment. For RickRunGood both apply at once from week 1.
+
+## 7. Six stats that matter (PoolGenius, Dec 13 2026)
+- **Says:** purse, golfer ranking, win odds and popularity first; course history and recent form only refine.
+- **New:** event rank sets golfer rank. 2026 Sony example: 15 bigger-tier picks plus 11 bigger first prizes left, so use about the 27th best golfer.
+- **What their grades show:** the top-10 golfers in that field get no grade (save them), even the favorite. The best grade is the 29th ranked golfer with the joint second best odds and low popularity. A very popular pick still grades 91, so popularity barely counts in January.
+- **Push back:** they call a 1 to 2 point odds gap tiny. 5.6% against 3.3% is about 70% more chance to win. The reason to pass is what he is worth later, not that the gap is small.
+- **Push back:** a golfer ranked 29th but priced like a top-5 golfer may simply be better than 29th, so worth saving too.
+- **Check purses ourselves:** their Sony page pairs a $9.1M purse with a $1.566M first prize. The usual 18% would be $1.638M; $1.566M fits $8.7M, so one number looks out of date.
