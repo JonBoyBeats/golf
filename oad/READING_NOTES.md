@@ -23,7 +23,7 @@ Our own takeaways only; no article text. New = first time we have heard it. Test
 | Spread only among golfers who are close; pile up when one is clearly best | 8 | both | Sensible; "close" needs a number |
 | Price each pick by the season dollars it gives up, after re-planning the rest of the season | 8, 10, 17 | both | Best frame so far; build with purse data |
 | Trailing but with top golfers left is not really behind | 8, 10, 14, 16, 17 | both | Likely right; track what each entry has left |
-| Avoid forcing very unpopular picks (under 2%) in the first half | 10, 16 | both | **Best evidence so far:** 9,200+ real entries, 2025 and 2026. Fits our DraftKings finding |
+| Avoid forcing very unpopular picks (under 2%) in the first half | 10, 16 | both | Checked on the full 2026 RickRunGood picks (`history/`): only picks under 1% clearly did worse. From 1% up popularity made no clear difference; the "popular wins" pattern was mostly Young at Miami and Fitzpatrick at RBC Heritage |
 | Rank events by what a golfer should earn there, not by first prize: small-field signature events can beat majors | 11, 12 | both | Shown in their table; test with our own numbers |
 | Use former LIV golfers still shut out of the PGA Tour (Rahm, DeChambeau, Hatton) only at majors, since they have no other use | 11, 18 | both, most for Mayo's two picks | Likely right, but no secret: DeChambeau was 34.2% at the 2025 PGA |
 | The season is decided by about five big weeks, so give every big event a real shot at a winner | 16, 17 | both | Strong evidence; build the plan around it |
