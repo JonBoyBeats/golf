@@ -8,3 +8,4 @@
 - **What holds up:** picks under 1% popular made $143K less than that week's average [85K, 204K less]. From 1% up, popularity made no clear difference.
 - **Not confirmed:** their "most popular golfer made more than twice as much as golfers outside the top 10". Here it is $368K against $273K per pick, and $249K against $272K without Miami. They may count it differently.
 - **Quitters:** 921 entries missed four or more picks; 17% made no pick at the last event.
+- **Two to four entries** (`multi.py`, 749 people who kept picking): most already differ nearly every week (9% the same golfer). How alike a person's entries were made no clear difference to cashing: at least one cashed 16%, 27%, 22%, 25% from most spread to most alike. 88% used Scheffler at different events.
