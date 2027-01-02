@@ -65,3 +65,4 @@
 - 2027-01-02 Jon: build the PGA DraftKings board now, as close to the college board as possible (look, buttons, steps). Built in `dk/` by the performance model chat, at Jon's request there. Example slate loaded; waiting on real source files.
 - 2027-01-02 Correction: the 14.3% rehearsal figure was a lucky draw of the bank. Over fresh draws 2020 to 2024 is about 12.8%; the 2025-26 exam holds at 14.4% [11.8, 17.2]. Details: `data/research/dk_exam/RESULT.md`.
 - 2027-01-02 Jon: put the PGA DK board on the GitHub.io site. Address will be jonboybeats.github.io/golf/dk/, served from this repo's `main`. Needs Jon to turn on Pages once in the repo's settings.
+- 2027-01-02 The golf site is live: jonboybeats.github.io/golf/dk/ (Jon turned on Pages). Checked on the live page: bank, cut and fill all run. Anything pushed to `main` goes live, so lineups and picks stay out until lock.
