@@ -25,7 +25,7 @@ Our own takeaways only; no article text. New = first time we have heard it. Test
 | Trailing but with top golfers left is not really behind | 8, 10, 14, 16, 17 | both | Likely right; track what each entry has left |
 | Avoid forcing very unpopular picks (under 2%) in the first half | 10, 16 | both | **Best evidence so far:** 9,200+ real entries, 2025 and 2026. Fits our DraftKings finding |
 | Rank events by what a golfer should earn there, not by first prize: small-field signature events can beat majors | 11, 12 | both | Shown in their table; test with our own numbers |
-| Use LIV golfers only at majors, since they have no other use | 11, 18 | both, most for Mayo's two picks | Likely right, but no secret: DeChambeau was 34.2% at the 2025 PGA |
+| Use former LIV golfers still shut out of the PGA Tour (Rahm, DeChambeau, Hatton) only at majors, since they have no other use | 11, 18 | both, most for Mayo's two picks | Likely right, but no secret: DeChambeau was 34.2% at the 2025 PGA |
 | The season is decided by about five big weeks, so give every big event a real shot at a winner | 16, 17 | both | Strong evidence; build the plan around it |
 | Keep a strong golfer for the last scored event | 16 | both | One winner's story; test, and confirm the last event |
 | Late on, aim for popularity of about 1 divided by the entries you must pass (10 to pass = 10%) | 18 | both, late season | Sensible rough rule; ignores how much worse the unpopular golfer is |
@@ -143,3 +143,6 @@ Our own takeaways only; no article text. New = first time we have heard it. Test
 - **2025 RickRunGood winner** (3,700 entries): ten best picks made $22.9M, $19.0M of it from five wins. All ten were at big events. Nine of the ten were among that week's five most popular golfers; the exception was Straka at 1.2%.
 - **Money gap guide, late season:** about $1M back is very live; $3M needs a win or so; $5M a win plus another strong finish; $7M or more needs several winners.
 - **Numbers that do not match article 16:** for 2025 it says typical entries averaged 0.3 winners and 4.6 missed cuts; the article says 0.7 and 6.0 zero weeks. Different groups or a later recount. The direction agrees; do not lean on the exact size.
+
+## LIV update (Jon raised it; checked from search summaries, 2027-01-02)
+LIV has collapsed. Rahm, DeChambeau, Hatton and Niemann are reported on the DP World Tour for 2027. Rahm, Hatton and DeChambeau are reported out of PGA Tour events until late August 2027, which is after the last scored event, so majors only if they qualify. Koepka (already back) and Reed (2027 card) can be used in any week they play. Reports conflict in places; check each name and whether the Scottish Open, run with the DP World Tour, is open to them.
