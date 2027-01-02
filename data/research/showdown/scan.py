@@ -1,6 +1,6 @@
-"""Find and save past DraftKings golf showdown salaries (one contest type per round: 84, 85, 86, 87). Slow on purpose; picks up where it stopped.  scan.py FIRST LAST"""
+"""Find and save past DraftKings golf showdown salaries (one contest type per round: 84, 85, 86, 87). Slow on purpose; picks up where it stopped.  scan.py FIRST LAST [working file]"""
 import sys,json; from pathlib import Path; from concurrent.futures import ThreadPoolExecutor; import dkget as K
-OUT=Path(__file__).resolve().parents[2]/'showdown/history'; OUT.mkdir(parents=True,exist_ok=True); F=OUT/'salaries.jsonl'; S=Path('/tmp/claude-0/s/081726653978/scratchpad/scan_state.json'); STEP=8; a,b=int(sys.argv[1]),int(sys.argv[2])
+OUT=Path(__file__).resolve().parents[2]/'showdown/history'; OUT.mkdir(parents=True,exist_ok=True); F=Path(sys.argv[3]) if len(sys.argv)>3 else OUT/'salaries.jsonl'; S=Path('/tmp/claude-0/s/081726653978/scratchpad/scan_state.json'); STEP=8; a,b=int(sys.argv[1]),int(sys.argv[2])
 done=set(json.loads(S.read_text())) if S.exists() else set(); have={json.loads(l)['id'] for l in F.open()} if F.exists() else set(); seen={}
 def look(i):
     if i not in seen: seen[i]=K.meta(i)
