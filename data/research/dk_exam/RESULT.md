@@ -15,3 +15,8 @@ Read with care (looked at after the exam, not graded)
 - Without the three best weeks: 11.9%. A few big weeks carry the edge; 47% of weeks are above an average opponent.
 - Opponents are simulated, copies are not counted, projected ownership is real ownership with error (may carry late news), and payouts are made up.
 - Both years are now used. The next test is live, 2027.
+
+## Later check: how much was the draw (2027-01-02)
+The bank is random, so the same process gives a different answer each time. `redraw.py` reran it, unchanged, with fresh draws.
+- **Exam years, 8 draws:** money finishing top 10% 14.4% [11.8, 17.2] (single draws 13.0 to 15.8); 11.9% in 2025, 17.2% in 2026. The pass stands.
+- **Rehearsal years:** the 14.3% quoted before the exam was a lucky draw. Five fresh draws gave 12.8% [11.4, 14.2] (single draws 12.6 to 13.1), and the browser engine 12.7 to 12.9%. So 2020 to 2024 is a thinner edge than first reported, a little above the 11.8% the fee needs.

@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DK PGA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>
+  /* The college DK board's dark theme (br_rankings/dk.html), same tokens and controls. */
+  :root { color-scheme: dark; --bg: #080b11; --surface: #12151c; --input: #0d1017; --ink: #ffffff; --muted: #8b94a4; --line: #1c212c; --line-strong: #2a3140; --accent: #ffffff; --accent-ink: #080b11;
+    --live: #4dc48d; --bad: #f08a7e; --warn: #f0c541; --cold: #7fb2f0; --sans: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif; --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+  * { box-sizing: border-box; } [hidden] { display: none !important; } html, body { margin: 0; }
+  body { background: var(--bg); color: var(--ink); font-family: var(--sans); font-size: 15px; line-height: 1.45; -webkit-font-smoothing: antialiased; }
+  .sitebar { background: #080b11; border-bottom: 1px solid #2a3140; padding: 10px 20px; }
+  .sitenav { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; } .sitenav .tabs { display: inline-flex; flex-wrap: wrap; border: 1px solid #2a3140; border-radius: 8px; overflow: hidden; }
+  .sitenav a { font: 600 12.5px/1 var(--sans); padding: 7px 12px; color: #8b94a4; text-decoration: none; } .sitenav .tabs a:hover { color: #fff; } .sitenav .tabs a[aria-current=page] { background: #fff; color: #080b11; } .sitenav .tabs a.live { background: #b9443b; color: #fff; }
+  .sitenav .sub a { font-size: 12px; padding: 6px 10px; border-radius: 6px; border: 1px solid #fff; color: #fff; }
+  .shell { max-width: 1240px; margin: 0 auto; padding: 0 16px 64px; }
+  .masthead { position: sticky; top: 0; z-index: 30; background: var(--bg); border-bottom: 1px solid var(--line); padding-top: 14px; }
+  h1 { font-size: 19px; font-weight: 700; letter-spacing: -.015em; margin: 0; } h2 { font-size: 14px; font-weight: 700; margin: 16px 0 6px; }
+  .controls { display: flex; gap: 10px; flex-wrap: wrap; align-items: flex-end; padding-block: 12px; } .field { display: flex; flex-direction: column; gap: 4px; } .grow { flex: 1 1 200px; min-width: 120px; }
+  .field-label { font-family: var(--mono); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+  select, input, textarea { font-family: var(--sans); font-size: 14px; color: var(--ink); background: var(--input); border: 1px solid var(--line-strong); border-radius: 7px; padding: 7px 9px; height: 34px; } select { width: 100%; } textarea { height: auto; width: 100%; font: 12px var(--mono); } input[type=file] { height: auto; max-width: 300px; } input[type=checkbox] { height: auto; }
+  .num { font-family: var(--mono); width: 84px; }
+  button, label.act { font-family: var(--sans); font-size: 13.5px; font-weight: 500; border-radius: 7px; border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink); padding: 7px 13px; height: 34px; cursor: pointer; }
+  button:hover:not(:disabled), label.act:hover { border-color: var(--accent); } button:disabled { opacity: .45; cursor: default; } button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px solid #fff; outline-offset: 1px; }
+  button.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 600; } button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+  .status { font-family: var(--mono); font-size: 11.5px; color: var(--muted); padding-bottom: 8px; } .bad { color: var(--bad); } .ok { color: var(--live); } .warn { color: var(--warn); } .mut { color: var(--muted); }
+  .note { font-family: var(--mono); font-size: 11.5px; color: var(--muted); margin: 4px 0 8px; line-height: 1.5; } .note b { color: var(--ink); } .note b.ok { color: var(--live); } .note b.bad { color: var(--bad); } .note b.warn { color: var(--warn); }
+  .stepbar { display: flex; gap: 6px; padding: 6px 0 2px; } .stepbar button { flex: 1; height: 36px; font-size: 14px; font-weight: 700; } .stepbar button .st { font-weight: 400; font-size: 12px; opacity: .85; margin-left: 6px; }
+  #topLine { display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: 13px; padding: 8px 0 6px; } #topActs { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; padding-bottom: 6px; } #topActs button, #topActs label.act { height: 30px; padding: 0 12px; font-size: 13px; display: inline-flex; align-items: center; }
+  #topSet { border: 1px solid var(--line-strong); border-radius: 8px; padding: 6px 12px; margin: 8px 0; } .tsg { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; padding: 6px 0; } .tsg + .tsg { border-top: 1px solid var(--line); } .tsg > b { flex: 0 0 84px; font-size: 12.5px; color: var(--muted); }
+  .opts { display: flex; gap: 12px; flex-wrap: wrap; align-items: flex-end; padding: 6px 0 10px; }
+  .teambar { display: flex; flex-wrap: wrap; gap: 5px; margin: 4px 0 8px; } .teambar button { height: 30px; padding: 0 9px; font-size: 12.5px; font-weight: 600; border-left-width: 4px; } .teambar button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
+  .filters { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; padding: 6px 0 8px; } .filters button { height: 28px; padding: 3px 10px; font-size: 12.5px; } .filters input { height: 28px; font-size: 13px; flex: 1 1 140px; min-width: 120px; }
+  #players { max-height: 68vh; overflow: auto; border-bottom: 1px solid var(--line-strong); }
+  .head, .row { display: grid; grid-template-columns: 138px minmax(170px, 1fr) 46px 58px 40px 44px 42px 46px 38px 38px 38px 44px 56px 42px 46px 44px 46px; gap: 3px; align-items: center; padding: 2px 4px; line-height: 1.25; min-width: 1020px; }
+  .head { font-family: var(--mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--line); padding-block: 8px; position: sticky; top: 0; background: var(--bg); z-index: 5; }
+  .head span[data-sort] { cursor: pointer; user-select: none; } .head span.on { color: var(--ink); } .row { border-bottom: 1px solid var(--line); } .row.core { background: rgba(91, 156, 240, .13); } .row.piece { background: rgba(77, 196, 141, .10); } .row.under { background: rgba(240, 138, 126, .07); } .row.excluded > :not(.lx), .row.isout > :not(.lx) { opacity: .42; }
+  .r { text-align: right; } .m { font-family: var(--mono); font-size: 13px; } .hv { border-radius: 2px; padding: 0 2px; font-weight: 600; }
+  .lx { display: flex; gap: 2px; } .lx button { height: 23px; width: 23px; padding: 0; font-size: 11px; font-weight: 700; font-family: var(--mono); } .lx button[data-c=out] { width: auto; padding: 0 5px; font-size: 10px; }
+  .lx button[data-c=core][aria-pressed=true] { background: #5b9cf0; border-color: #5b9cf0; color: #04101f; } .lx button[data-c=piece][aria-pressed=true] { background: var(--live); border-color: var(--live); color: #04140c; } .lx button[data-c=under][aria-pressed=true] { background: var(--warn); border-color: var(--warn); color: #1a1400; } .lx button[data-c=x][aria-pressed=true], .lx button[data-c=out][aria-pressed=true] { background: var(--bad); border-color: var(--bad); color: #1a0500; }
+  .name { font-size: 14px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: flex; align-items: center; gap: 4px; } .nm { cursor: pointer; }
+  .tag { font-family: var(--mono); font-size: 9.5px; font-weight: 700; border-radius: 3px; padding: 0 4px; flex: none; } .tag.o { background: var(--bad); color: #1a0500; } .tag.new { border: 1px solid var(--line-strong); color: var(--muted); } .tag.warnb { border: 1px solid var(--warn); color: var(--warn); } .tag.agree3 { background: #2f6fd6; color: #fff; } .tag.lk { background: var(--live); color: #04140c; }
+  .row input.proj { appearance: textfield; -moz-appearance: textfield; width: 54px; height: 24px; padding: 0 5px; text-align: right; font-family: var(--mono); font-size: 13px; } .row input.proj.edited { border-color: var(--warn); color: var(--warn); }
+  .row input.proj::-webkit-inner-spin-button, .row input.proj::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; } .rd { padding-left: 8px; } .read-core { color: #5b9cf0; font-weight: 600; } .read-lean-core { color: #a9c9f6; } .read-piece { color: #3fbf7f; font-weight: 600; } .read-lean-piece { color: #9fe0bf; } .read-fade { color: var(--bad); font-weight: 600; } .read-lean-fade { color: #f5bdb5; }
+  table.contests, table.bp { width: 100%; border-collapse: collapse; font-size: 12.5px; } table.contests th, table.bp th { font-family: var(--mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); text-align: left; font-weight: 500; border-bottom: 1px solid var(--line); padding: 6px 4px; } table.contests td, table.bp td { border-bottom: 1px solid var(--line); padding: 4px; } table th.r, table td.r { text-align: right !important; } table.bp td.r { font-family: var(--mono); white-space: nowrap; }
+  table.contests tr[data-open] { cursor: pointer; } table.contests tr.on td { background: rgba(77, 196, 141, .10); } .scroll { overflow-x: auto; } table.bp .pn { cursor: pointer; } .w { color: var(--live); } table.contests input { height: 26px; padding: 2px 6px; font-size: 12.5px; } table.contests button, table.bp button { height: 24px; padding: 0 8px; font-size: 12px; }
+  .expo { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 2px 16px; font-size: 12.5px; } .expo div { display: flex; justify-content: space-between; border-bottom: 1px solid var(--line); padding: 2px 0; }
+  .cfgchip { display: inline-block; padding: 2px 10px; border-radius: 6px; background: rgba(46,170,96,.9); color: #fff; font-size: 12.5px; font-weight: 600; } .cfgchip.off { background: #a86b12; } summary { cursor: pointer; font-family: var(--mono); font-size: 12px; color: var(--muted); padding: 4px 0; }
+  .infobtn { height: 26px; width: 26px; padding: 0; border-radius: 50%; font-style: italic; font-weight: 700; font-size: 12px; } progress { width: 220px; vertical-align: middle; accent-color: #4dc48d; }
+  @media (max-width: 620px) { .shell { padding: 0 10px 64px; } .sitebar { padding: 8px 12px; } .sitenav a { padding: 6px 8px; font-size: 12px; } .controls { gap: 6px; } .head, .row { grid-template-columns: 140px 118px 46px 58px 40px 44px 42px 46px 38px 38px 38px 44px 52px 42px 44px 44px 46px; min-width: 990px; } .lx button { width: 24px; height: 28px; } .stepbar button { padding: 7px 4px; } .stepbar .u { display: none; } .row > .who, .head > .whoh { position: sticky; left: 0; background: var(--bg); z-index: 2; } .row > .who { box-shadow: 6px 0 6px -6px #000; } .name { font-size: 13px; } }
+</style>
+</head>
+<body>
+<header class="sitebar"><nav class="sitenav" aria-label="Site"><div class="tabs" id="siteTabs"></div><div class="sub"><a href="#" aria-current="page">DK</a></div></nav></header>
+<div class="shell">
+  <div class="masthead" id="mast">
+    <h1>DK PGA</h1>
+    <div class="controls">
+      <label class="field"><span class="field-label">Sport</span><select id="sport"><option value="pga">PGA</option><option value="cbb">CBB</option><option value="nba">NBA</option></select></label>
+      <label class="field grow"><span class="field-label">Classic slate</span><select id="slate"></select></label>
+      <button type="button" id="topSetBtn" aria-expanded="false" title="Process, cut rule, paste files, player list, storage">Settings</button>
+    </div>
+    <div class="status" id="status" hidden></div>
+    <div class="stepbar" id="stepBar"><button type="button" data-step="bank" aria-pressed="false">Bank<span class="st"></span></button><button type="button" data-step="cut" aria-pressed="false">Cut<span class="st"></span></button><button type="button" data-step="fill" aria-pressed="false">Fill<span class="st"></span></button><button type="button" data-step="swap" aria-pressed="false">Swap<span class="st"></span></button></div>
+  </div>
+
+  <div id="topSet" hidden>
+    <div class="tsg"><b>Process</b>
+      <label class="field" title="Pulls each projection toward what his salary and ownership say. In testing only about half of a disagreement with the market held up."><span class="field-label">Pull to market</span><select id="pull"><option value="on">On (default)</option><option value="off">Off: sources as loaded</option></select></label>
+      <label class="field" title="When the field is cut. The American Express normally cuts after three rounds."><span class="field-label">Cut after</span><select id="cutAfter"><option value="2">2 rounds (default)</option><option value="3">3 rounds</option><option value="0">No cut</option></select></label>
+      <label class="field" title="Golfers who play on, ties included. Top 65 and ties is about 70."><span class="field-label">Golfers through</span><input class="num" id="cutLine" type="number" min="10" max="156" value="70"></label></div>
+    <div class="tsg"><b>Files</b><label class="field"><span class="field-label">Paste rows from</span><select id="pasteSrc" style="width:auto"><option value="">work it out</option><option value="bp">Betsperts</option><option value="dg">Data Golf</option><option value="etr">ETR</option></select></label><button type="button" id="pasteGo">Load pasted</button><button type="button" id="srcClear">Clear sources</button><textarea id="pasteText" rows="4" placeholder="Paste a file's rows here, header line included"></textarea></div>
+    <div class="tsg"><b>Player list</b><label class="field" style="flex-direction:row;align-items:center"><span class="field-label">Show</span><select id="poolShow" style="width:auto;height:28px"><option value="all">all</option><option value="in">in pool</option><option value="out">left out</option></select></label><button type="button" id="resetProj">Reset Proj</button><button type="button" id="clearCalls">Clear C / P / F / X</button></div>
+    <div class="tsg"><b>Details</b><div class="note" id="srcLine" style="flex:1 1 300px;margin:0"></div></div>
+    <div class="tsg"><b>Storage</b><div class="note" id="storeLine" style="flex:1 1 300px;margin:0"></div><button type="button" id="forget">Forget this slate</button></div>
+  </div>
+  <div id="topLine" aria-live="polite"></div>
+  <div id="topActs"><label class="act" title="DraftKings salaries or entries, Betsperts, Data Golf, ETR: one or many, any order">Load source files<input type="file" id="srcFiles" multiple accept=".csv,.tsv,.txt" style="display:none"></label><button type="button" id="costRun" title="Nat: how often he comes up with no calls. Worth: the best lineup with him less the best without him">COST</button><button type="button" id="costHow" class="infobtn" aria-expanded="false" title="What the columns mean">i</button></div>
+  <div class="note" id="costHelp" hidden><b>C</b> core: up to half your entries, at least 4 of the ten. <b>P</b> piece: 10 to 20%. <b>F</b> light: 20% at most. <b>X</b> out: none. Tap again to clear.<br>
+    <b>DG</b> Data Golf strokes a round against this field. <b>JBB, Flr, Ceil</b> 0 to 100 against this field; 20 or lower is a warning. Blank JBB: no opinion.<br>
+    <b>Read</b> what the rules we agreed would say: core (every source likes him more than golfers at his price, JBB and Ceiling not low), piece (the same, under 8% owned), fade (popular, every source lower on him). Pale: only one source loaded, so treat it as a hint. It changes nothing by itself.<br>
+    <b>Nat Δ</b> how often he comes up with no calls, less his ownership. <b>Worth</b> points the best lineup loses without him (+), or loses by using him (−). Press COST for both.</div>
+  <div id="busy" class="note" hidden><progress id="busyBar" max="1" value="0"></progress> <span id="busyText"></span></div>
+  <div class="note bad" id="errLine" hidden></div>
+
+  <section class="step" data-step="bank" hidden><h2>1. Draw lineups into the bank</h2>
+    <div class="opts"><label class="field"><span class="field-label">Lineups</span><select id="bankN" style="width:auto"><option value="10000">10,000</option><option value="30000" selected>30,000</option><option value="50000">50,000</option></select></label><label class="field"><span class="field-label">Min salary</span><input class="num" id="minSal" type="number" min="0" max="50000" step="100" value="48300"></label><button type="button" class="primary" id="bankRun">BANK</button><button type="button" id="bankClear">Clear bank</button></div>
+    <div id="bankBox"></div></section>
+
+  <section class="step" data-step="cut" hidden><h2>2. Cut the bank down</h2>
+    <div class="opts"><label class="field"><span class="field-label">DraftKings entries file</span><input type="file" id="entriesFile" accept=".csv"></label><label class="field"><span class="field-label">Keep</span><input class="num" id="keepN" type="number" min="200" max="5000" step="100" value="2000"></label><label class="field"><span class="field-label">Tournaments</span><input class="num" id="nights" type="number" min="500" max="10000" step="500" value="3000"></label><button type="button" class="primary" id="cutRun">CUT</button><button type="button" id="cutHow" class="infobtn" aria-expanded="false" title="How the cut works">i</button></div>
+    <div class="note" id="cutHowText" hidden>Every lineup is ranked by projection and by the chance all six make the cut, and the two ranks are averaged. In testing that sorted lineups better than the sim did. The sim's <b>Top 10%</b> and <b>Top 1%</b> are shown beside it: use them to compare lineups, not as promises, because the top 1% number runs too high.</div>
+    <div id="cutBox"></div></section>
+
+  <section class="step" data-step="fill" hidden><h2>3. Fill the contests</h2>
+    <details id="fillSet"><summary><span class="cfgchip" id="fillChip">Fill settings ✓</span> <span id="fillSum"></span></summary><div class="opts">
+      <label class="field"><span class="field-label">Everywhere lineups</span><input class="num fs" id="ten" type="number" min="1" max="20" value="10"></label>
+      <label class="field"><span class="field-label">Min different</span><input class="num fs" id="diff" type="number" min="1" max="5" value="3"></label>
+      <label class="field"><span class="field-label">Max exposure %</span><input class="num fs" id="maxExpo" type="number" min="10" max="100" value="50"></label>
+      <label class="field"><span class="field-label">Extra for 20-maxes</span><input class="num fs" id="spread" type="number" min="0" max="100" value="30"></label>
+      <label class="field"><span class="field-label">Extras from top</span><input class="num fs" id="spreadTop" type="number" min="20" max="5000" step="50" value="200"></label>
+      <label class="field"><span class="field-label">150-max from top</span><input class="num fs" id="bigTop" type="number" min="100" max="5000" step="100" value="500"></label>
+      <label class="field" title="A core golfer's least share of the everywhere lineups"><span class="field-label">Core min %</span><input class="num fs" id="coreMin" type="number" min="0" max="100" value="40"></label>
+      <label class="field"><span class="field-label">Piece min %</span><input class="num fs" id="pieceMin" type="number" min="0" max="50" value="10"></label>
+      <label class="field"><span class="field-label">Piece max %</span><input class="num fs" id="pieceMax" type="number" min="5" max="60" value="20"></label>
+      <label class="field"><span class="field-label">Light (F) max %</span><input class="num fs" id="underMax" type="number" min="0" max="50" value="20"></label></div></details>
+    <div class="opts"><button type="button" class="primary" id="fillRun">FILL</button><button type="button" id="exportDk" disabled>Export DK entries</button><button type="button" id="saveBuild">Save build</button><button type="button" id="loadBuild">Load build</button><input type="file" id="loadFile" accept=".json" hidden><button type="button" id="undoFill" disabled>Undo fill</button></div>
+    <div id="fillBox"></div><div id="contestBox"></div></section>
+
+  <section class="step" data-step="swap" hidden><h2>Swap <span class="mut" style="font-size:12px;font-weight:400">a golfer withdraws before lock</span></h2>
+    <div class="note">Mark him <b>out</b> in the list below, then press SWAP. Each lineup that has him gets the best golfer who fits its salary; everything else stays as it was. Then export again and re-upload.</div>
+    <div class="opts"><button type="button" class="primary" id="swapRun">SWAP</button></div><div id="swapBox"></div></section>
+
+  <div class="teambar" id="tierBar"></div>
+  <div class="filters" id="filters"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="core" aria-pressed="false">C</button><button type="button" data-f="piece" aria-pressed="false">P</button><button type="button" data-f="fade" aria-pressed="false">F / X</button><button type="button" data-f="low" aria-pressed="false">Under 8%</button><button type="button" data-f="read" aria-pressed="false">Read</button><input type="search" id="search" placeholder="Search golfers"></div>
+  <div class="note" id="tagLine" hidden></div>
+  <div class="note" id="whyBox" hidden></div>
+  <div id="players"></div>
+</div>
+<script src="slates/slates.js"></script>
+<script src="engine.js"></script>
+<script src="board.js"></script>
+</body>
+</html>
