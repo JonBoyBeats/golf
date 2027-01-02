@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One and Done PGA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>
+  :root { color-scheme: dark; --bg: #080b11; --surface: #12151c; --input: #0d1017; --ink: #fff; --muted: #8b94a4; --line: #1c212c; --line-strong: #2a3140; --live: #4dc48d; --bad: #f08a7e; --warn: #f0c541; --cold: #7fb2f0; --sans: "Archivo", system-ui, sans-serif; --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace; }
+  * { box-sizing: border-box; } [hidden] { display: none !important; } body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.45 var(--sans); -webkit-font-smoothing: antialiased; }
+  .sitebar { border-bottom: 1px solid var(--line-strong); padding: 10px 20px; display: flex; gap: 8px; } .sitebar a { font-size: 12px; font-weight: 600; padding: 6px 10px; border-radius: 6px; border: 1px solid var(--line-strong); color: var(--muted); text-decoration: none; } .sitebar a[aria-current] { border-color: #fff; color: #fff; }
+  .shell { max-width: 1240px; margin: 0 auto; padding: 14px 16px 64px; } h1 { font-size: 19px; letter-spacing: -.015em; margin: 0; } .mock { font: 600 11px var(--mono); color: var(--warn); border: 1px solid var(--warn); border-radius: 4px; padding: 1px 6px; margin-left: 8px; vertical-align: 2px; }
+  .controls { display: flex; gap: 10px; flex-wrap: wrap; align-items: flex-end; padding: 12px 0 8px; } .field { display: flex; flex-direction: column; gap: 4px; } .lab { font: 10px var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+  select, input { font: 14px var(--sans); color: var(--ink); background: var(--input); border: 1px solid var(--line-strong); border-radius: 7px; padding: 6px 9px; height: 34px; } button { font: 500 13px var(--sans); border-radius: 7px; border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink); padding: 0 12px; height: 34px; cursor: pointer; } button:hover { border-color: #fff; } button[aria-pressed=true] { background: #fff; color: var(--bg); border-color: #fff; } :focus-visible { outline: 2px solid #fff; outline-offset: 1px; }
+  #status { font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 2px 16px; padding: 0 0 10px; } #status b { color: var(--ink); } #status .w { color: var(--warn); }
+  #strip { display: flex; gap: 6px; overflow-x: auto; padding: 2px 2px 10px; scrollbar-color: var(--line-strong) transparent; }
+  .ev { flex: 0 0 104px; height: 92px; padding: 7px 8px; text-align: left; display: flex; flex-direction: column; gap: 1px; border-top: 3px solid var(--line-strong); line-height: 1.25; } .ev.big { border-top-color: var(--cold); } .ev.key { border-top-color: var(--warn); background: #1b1810; } .ev[aria-pressed=true] { background: #fff; color: var(--bg); }
+  .ev .d { font: 10.5px var(--mono); color: var(--muted); white-space: nowrap; letter-spacing: -.02em; } .ev .t { font-weight: 700; font-size: 13.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .ev .who { font-size: 11.5px; margin-top: auto; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--live); } .ev .who + .who { margin-top: 0; } .ev .who.pick { font-weight: 700; } .ev[aria-pressed=true] .who { color: #0b6b43; } .ev[aria-pressed=true] .d { color: #4a5160; } .ev .who.x { color: var(--bad); }
+  .legend { font-size: 12px; color: var(--muted); display: flex; gap: 14px; flex-wrap: wrap; padding-bottom: 10px; } .legend i { display: inline-block; width: 14px; height: 3px; vertical-align: 3px; margin-right: 5px; }
+  #evhead { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; border-top: 1px solid var(--line-strong); padding: 12px 0 2px; } #evhead h2 { font-size: 17px; margin: 0; } #evhead span { font-size: 13px; color: var(--muted); } #evnote { font-size: 12.5px; color: var(--muted); padding-bottom: 8px; }
+  .filters { display: flex; gap: 6px; flex-wrap: wrap; padding-bottom: 8px; } .filters button, .filters input { height: 30px; font-size: 12.5px; } .filters input { flex: 1 1 140px; max-width: 260px; }
+  .wrap { overflow: auto; max-height: 70vh; border-bottom: 1px solid var(--line-strong); } table { border-collapse: separate; border-spacing: 0; width: 100%; } th { font: 500 10px var(--mono); letter-spacing: .07em; text-transform: uppercase; color: var(--muted); text-align: right; padding: 8px 6px; position: sticky; top: 0; background: var(--bg); border-bottom: 1px solid var(--line-strong); cursor: pointer; white-space: nowrap; z-index: 2; } th.on { color: #fff; } td { font: 13px var(--mono); text-align: right; padding: 4px 6px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+  th.nm, td.nm { text-align: left; position: sticky; left: 0; background: var(--bg); z-index: 1; } th.nm { z-index: 3; } td.nm { font: 600 14px var(--sans); } .l { text-align: left !important; } td .sub { color: var(--muted); font-size: 11px; margin-left: 4px; }
+  tr.saved td { color: #6d7584; } tr.saved td.nm { background: #11141b; } tr.saved { background: #11141b; } tr.used td { color: #3a404c; background: #000; } tr.used td.nm { text-decoration: line-through; } tr.here td.nm { color: var(--live); }
+  .tag { font: 700 10px var(--mono); border-radius: 3px; padding: 1px 5px; margin-left: 6px; display: inline-block; text-decoration: none; } .tag.s { background: #2a3140; color: #c9d0dc; } .tag.u { background: #1c212c; color: #8b94a4; } .tag.p { background: var(--live); color: #04140c; } .tag.a { border: 1px solid var(--live); color: var(--live); }
+  .act { display: flex; gap: 4px; } .act button { height: 25px; padding: 0 9px; font-size: 12px; } .in { border: 0; background: none; height: 24px; padding: 0 4px; font: 12px var(--mono); } .in.L { color: var(--live); } .in.M { color: var(--warn); } .in.U { color: var(--bad); } .hv { border-radius: 2px; padding: 1px 4px; font-weight: 600; }
+  #toast { position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%); background: #fff; color: var(--bg); border-radius: 8px; padding: 9px 14px; font-size: 13.5px; font-weight: 500; max-width: 92vw; z-index: 9; }
+  @media (max-width: 620px) { .sitebar { padding: 8px 10px; } .shell { padding: 12px 10px 64px; } .field { flex: 1 1 40%; } .ev { flex-basis: 92px; } td.nm { font-size: 13px; max-width: 148px; overflow: hidden; text-overflow: ellipsis; } .wrap { max-height: none; } }
+</style>
+</head>
+<body>
+<nav class="sitebar" aria-label="PGA"><a href="../dk/">DK</a><a href="./" aria-current="page">One and Done</a></nav>
+<div class="shell">
+  <h1>One and Done<span class="mock">MOCKUP</span></h1>
+  <div class="controls">
+    <label class="field"><span class="lab">Contest</span><select id="contest"><option value="rrg">RickRunGood</option><option value="mayo">Mayo Cup</option></select></label>
+    <label class="field"><span class="lab">Entry</span><select id="entry"></select></label>
+    <button type="button" id="split"></button><button type="button" id="reset">Clear mockup</button>
+  </div>
+  <div id="status" aria-live="polite"></div>
+  <div id="strip"></div>
+  <div class="legend"><span><i style="background:var(--warn)"></i>Save event</span><span><i style="background:var(--cold)"></i>Other big event</span><span><i style="background:var(--line-strong)"></i>Regular</span></div>
+  <div id="evhead"></div><div id="evnote"></div>
+  <div class="filters"><button type="button" data-f="field" aria-pressed="true">Hide unlikely</button><button type="button" data-f="free" aria-pressed="false">Only available</button><input id="q" placeholder="Find a golfer" aria-label="Find a golfer"></div>
+  <div class="wrap"><table><thead id="th"></thead><tbody id="tb"></tbody></table></div>
+</div>
+<div id="toast" role="status" hidden></div>
+<script src="board_data.js"></script>
+<script>
+"use strict";
+var D = window.OAD, EV = D.ev, PL = D.pl, $ = function (i) { return document.getElementById(i); }, KEY = "oadmock:1", LAB = { L: "Likely", M: "Maybe", U: "Unlikely" };
+var byId = {}; PL.forEach(function (p) { byId[p.id] = p; });
+var C = { rrg: { first: 0, n: 2 }, mayo: { first: 1, n: 2 } };
+function fresh() { return { c: "rrg", e: 1, cur: null, tag: {}, k: { rrg: { saves: {}, ent: {} }, mayo: { saves: {}, ent: {} } } }; }
+var st = fresh(); try { st = JSON.parse(localStorage.getItem(KEY)) || st; } catch (x) {}
+var F = { field: true, free: false, q: "", sort: "ev", dir: -1 };
+function keep() { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (x) {} }
+function k() { return st.k[st.c]; }
+function ent(i) { var e = k().ent; i = i || st.e; return e[i] || (e[i] = { saves: null, pick: {}, alt: {} }); }
+function saves() { return ent().saves || k().saves; }
+function week() { return C[st.c].first; }                       // the mockup sits at the first event of each contest
+function slots(ev) { return st.c === "mayo" && ev.type === "major" ? 2 : 1; }
+function tagOf(p, j) { var t = st.tag[p.id + ":" + j]; if (t) return t; var x = p.e[j]; return !x ? "U" : x[0] >= .6 ? "L" : x[0] >= .25 ? "M" : "U"; }
+function usedAt(id) { var o = ent().pick; for (var e in o) if (o[e].indexOf(id) >= 0) return e; return null; }
+function savedAt(id) { var o = saves(); for (var e in o) if (o[e].indexOf(id) >= 0) return e; return null; }
+function later(p, j) { var b = null; for (var i = week(); i < EV.length; i++) if (i !== j && p.e[i] && tagOf(p, i) !== "U" && (!b || p.e[i][5] > b[0])) b = [p.e[i][5], i]; return b; }
+function money(v) { return v >= 1000 ? "$" + (v / 1000).toFixed(2) + "M" : "$" + v + "K"; }
+function day(s) { var d = new Date(s + "T12:00"); return d.toLocaleDateString("en-US", { month: "short", day: "numeric" }); }
+function last(n) { var a = n.split(" "); return /^(Jr\.?|Sr\.?|II|III|IV)$/.test(a[a.length - 1]) ? a.slice(-2).join(" ") : a[a.length - 1]; }
+function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+var tt; function toast(s) { $("toast").textContent = s; $("toast").hidden = false; clearTimeout(tt); tt = setTimeout(function () { $("toast").hidden = true; }, 3200); }
+function drop(o, id) { for (var e in o) { o[e] = o[e].filter(function (x) { return x !== id; }); if (!o[e].length) delete o[e]; } }
+
+function act(what, id) {
+  var ev = EV[st.cur], e = ent(), p = byId[id], s = saves(), list;
+  if (what === "save") {
+    list = s[ev.id] || []; if (list.indexOf(id) >= 0) { drop(s, id); toast(p.n + " is off your " + ev.id + " list"); }
+    else { var was = savedAt(id); drop(s, id); (s[ev.id] = s[ev.id] || []).push(id); toast(p.n + (was ? " moved from " + was + " to " + ev.id : " saved for " + ev.id)); }
+  } else {
+    var o = what === "pick" ? e.pick : e.alt, other = what === "pick" ? e.alt : e.pick, max = what === "pick" ? slots(ev) : 1; list = o[ev.id] || [];
+    if (list.indexOf(id) >= 0) drop(o, id);
+    else { if (what === "pick") { var sv = savedAt(id); if (sv && sv !== ev.id) toast(p.n + " was saved for " + sv + ". He stays on that list until you take him off"); } if (other[ev.id]) { other[ev.id] = other[ev.id].filter(function (x) { return x !== id; }); if (!other[ev.id].length) delete other[ev.id]; } o[ev.id] = list.concat([id]).slice(-max); }
+  }
+  keep(); draw();
+}
+function heat(v, a, b) { var t = Math.max(0, Math.min(1, (v - a) / (b - a || 1))); return "background:rgba(77,196,141," + (t * .55).toFixed(2) + ")"; }
+function draw() {
+  if (st.cur == null || st.cur < week()) st.cur = week();
+  var w = week(), ev = EV[st.cur], now = st.cur === w, e = ent(), s = saves(), n = C[st.c].n;
+  $("contest").value = st.c; $("entry").innerHTML = ""; for (var i = 1; i <= n; i++) $("entry").add(new Option("Entry " + i, i)); $("entry").value = st.e;
+  $("split").textContent = e.saves ? "Use shared save list" : "Give this entry its own list";
+  var miss = []; for (i = 1; i <= n; i++) { var h = (ent(i).pick[EV[w].id] || []).length, al = (ent(i).alt[EV[w].id] || []).length; if (!h) miss.push("Entry " + i + " has no pick"); else if (!al) miss.push("Entry " + i + " has no alternate"); }
+  var gone = []; for (var q in s) { var qi = EV.findIndex(function (x) { return x.id === q; }); s[q].forEach(function (id) { if (tagOf(byId[id], qi) === "U") gone.push(byId[id].n + " is unlikely to play " + q); }); }
+  $("status").innerHTML = "<span>Next lock: <b>" + esc(EV[w].id) + ", " + (w ? "Jan 27" : "Jan 21") + ", 4:00 AM</b></span><span>Save list: <b>" + (e.saves ? "this entry only" : "shared by every entry") + "</b></span>" + miss.concat(gone).map(function (m) { return "<span class=w>" + esc(m) + "</span>"; }).join("");
+  $("strip").innerHTML = EV.map(function (x, j) { if (j < w) return ""; var pk = (e.pick[x.id] || []).map(function (id) { return "<span class='who pick'>✓ " + esc(last(byId[id].n)) + "</span>"; }), sv = pk.length ? [] : (s[x.id] || []).map(function (id) { return "<span class='who" + (tagOf(byId[id], j) === "U" ? " x" : "") + "'>" + esc(last(byId[id].n)) + "</span>"; }), all = pk.concat(sv), sh = all.length > 2 ? [all[0], "<span class=who>+" + (all.length - 1) + " more</span>"] : all;
+    return "<button type=button class='ev" + (x.key ? " key" : x.type !== "regular" ? " big" : "") + "' data-ev=" + j + " aria-pressed=" + (j === st.cur) + "><span class=d>" + day(x.date) + (j === w ? " · NOW" : "") + "</span><span class=t>" + esc(x.id) + "</span><span class=d>$" + x.first.toFixed(1) + "M</span>" + sh.join("") + "</button>"; }).join("");
+  $("evhead").innerHTML = "<h2>" + esc(ev.name) + "</h2><span>" + day(ev.date) + "</span><span>" + esc(ev.course) + "</span><span>Winner gets " + (ev.est ? "about " : "") + "$" + ev.first.toFixed(2) + "M" + (ev.est ? " (2026)" : "") + "</span><span>" + (slots(ev) === 2 ? "Two golfers" : "") + "</span>";
+  $("evnote").textContent = (now ? "This week. Data Golf's own odds and the real field go here once they post; until then these are our estimates from their ratings." : "Our estimate from Data Golf ratings and last year's field. Good for deciding who to save, not for close calls.");
+  var cols = [["act", "", "l"], ["n", "Golfer", "nm"], ["in", "Field", "l"], ["sg", "DG"], ["win", "Win"], ["t5", "Top 5"], ["t10", "Top 10"], ["cut", "Cut"], ["ev", "Exp $"], ["later", "Later"]].concat(now ? [["jbb", "JBB"], ["flr", "Flr"], ["ceil", "Ceil"]] : []); cols = [cols[1], cols[0]].concat(cols.slice(2));
+  var tip = { sg: "Data Golf strokes a round better than an average tour field", ev: "What he should earn here on average", later: "The most he should earn at any other event left that he's not unlikely to play", jbb: "Mockup: from his last 2026 event", flr: "Mockup: from his last 2026 event", ceil: "Mockup: from his last 2026 event", in: "Will he play? Tap to change it" };
+  $("th").innerHTML = "<tr>" + cols.map(function (c) { return "<th class='" + (c[2] || "") + (F.sort === c[0] ? " on" : "") + "' data-s=" + c[0] + " title=\"" + (tip[c[0]] || "") + "\">" + c[1] + (F.sort === c[0] && c[1] ? (F.dir < 0 ? " ↓" : " ↑") : "") + "</th>"; }).join("") + "</tr>";
+  var j = st.cur, R = PL.filter(function (p) { return p.e[j]; }).map(function (p) { var x = p.e[j], l = later(p, j), sc = p.s || []; return { p: p, n: p.n, in: -x[0], sg: p.sg, win: x[1], t5: x[2], t10: x[3], cut: x[4], ev: x[5], later: l ? l[0] : 0, li: l ? l[1] : null, jbb: sc[0], flr: sc[1], ceil: sc[2], t: tagOf(p, j), u: usedAt(p.id), s: savedAt(p.id) }; });
+  R = R.filter(function (r) { return (r.u === ev.id || r.s === ev.id) || ((!F.field || r.t !== "U") && (!F.free || (!r.u && !r.s))) && true; }).filter(function (r) { return !F.q || r.n.toLowerCase().indexOf(F.q) >= 0; });
+  R.sort(function (a, b) { var x = a[F.sort], y = b[F.sort]; if (x == null) return 1; if (y == null) return -1; return (x < y ? -1 : x > y ? 1 : 0) * F.dir; });
+  var mx = Math.max.apply(null, R.map(function (r) { return r.ev; }).sort(function (a, b) { return b - a; }).slice(1, 2).concat([1])), pc = function (v) { return (v * 100).toFixed(v < .1 ? 1 : 0) + "%"; }, hv = function (v) { return v == null ? "" : "<span class=hv style=\"background:" + (v <= 20 ? "rgba(240,138,126,.35)" : "rgba(77,196,141," + Math.max(0, (v - 50) / 100).toFixed(2) + ")") + "\">" + v + "</span>"; };
+  $("tb").innerHTML = R.map(function (r) { var id = r.p.id, here = (e.pick[ev.id] || []).indexOf(id) >= 0, alt = (e.alt[ev.id] || []).indexOf(id) >= 0, used = r.u && r.u !== ev.id, sh = r.s === ev.id, cls = used ? "used" : here || sh || alt ? "here" : r.s ? "saved" : "";
+    var tg = used ? "<span class='tag u'>USED " + esc(r.u) + "</span>" : here ? "<span class='tag p'>PICK</span>" : alt ? "<span class='tag a'>ALT</span>" : sh ? "<span class='tag p'>SAVED</span>" : r.s ? "<span class='tag s'>" + esc(r.s) + "</span>" : "";
+    var b = used ? "" : now ? "<button type=button data-a=pick data-id=" + id + " aria-pressed=" + here + ">Pick</button><button type=button data-a=alt data-id=" + id + " aria-pressed=" + alt + ">Alt</button>" : "<button type=button data-a=save data-id=" + id + " aria-pressed=" + sh + ">" + (sh ? "Saved" : "Save") + "</button>";
+    return "<tr class=" + cls + "><td class=nm>" + esc(r.n) + tg + "</td><td class=l><div class=act>" + b + "</div></td><td class=l><button type=button class='in " + r.t + "' data-t=" + id + ">" + LAB[r.t] + "</button></td><td>" + (r.sg > 0 ? "+" : "") + r.sg.toFixed(2) + "</td><td>" + pc(r.win) + "</td><td>" + pc(r.t5) + "</td><td>" + pc(r.t10) + "</td><td>" + pc(r.cut) + "</td><td><span class=hv style=\"" + (used || cls === "saved" ? "" : heat(r.ev, mx * .3, mx)) + "\">" + money(r.ev) + "</span></td><td>" + (r.li == null ? "" : money(r.later) + "<span class=sub>" + esc(EV[r.li].id) + "</span>") + "</td>" + (now ? "<td>" + hv(r.jbb) + "</td><td>" + hv(r.flr) + "</td><td>" + hv(r.ceil) + "</td>" : "") + "</tr>"; }).join("") || "<tr><td class=nm colspan=13>No golfers match</td></tr>";
+}
+$("contest").onchange = function () { st.c = this.value; st.e = 1; st.cur = null; keep(); draw(); };
+$("entry").onchange = function () { st.e = +this.value; keep(); draw(); };
+$("split").onclick = function () { var e = ent(); if (e.saves) { if (!confirm("Drop this entry's own list and go back to the shared one?")) return; e.saves = null; } else { e.saves = JSON.parse(JSON.stringify(k().saves)); toast("Entry " + st.e + " now has its own save list, copied from the shared one"); } keep(); draw(); };
+$("reset").onclick = function () { if (confirm("Clear every save and pick in this mockup?")) { st = fresh(); keep(); draw(); } };
+$("strip").onclick = function (x) { var b = x.target.closest("[data-ev]"); if (b) { var l = $("strip").scrollLeft; st.cur = +b.dataset.ev; keep(); draw(); $("strip").scrollLeft = l; } };
+$("th").onclick = function (x) { var c = x.target.closest("[data-s]"); if (!c || c.dataset.s === "act") return; c = c.dataset.s; if (F.sort === c) F.dir = -F.dir; else { F.sort = c; F.dir = c === "n" || c === "in" ? 1 : -1; } draw(); };
+$("tb").onclick = function (x) { var b = x.target.closest("button"); if (!b) return; var l = $("strip").scrollLeft; if (b.dataset.a) act(b.dataset.a, +b.dataset.id); else { var p = byId[b.dataset.t]; st.tag[p.id + ":" + st.cur] = { L: "M", M: "U", U: "L" }[tagOf(p, st.cur)]; keep(); draw(); } $("strip").scrollLeft = l; };
+document.querySelectorAll("[data-f]").forEach(function (b) { b.onclick = function () { F[b.dataset.f] = !F[b.dataset.f]; b.setAttribute("aria-pressed", F[b.dataset.f]); draw(); }; });
+$("q").oninput = function () { F.q = this.value.trim().toLowerCase(); draw(); };
+draw();
+</script>
+</body>
+</html>
