@@ -5,10 +5,10 @@ Our own takeaways only; no article text. New = first time we have heard it. Test
 ## Running list
 | Idea | Heard from | Applies to | Status |
 |---|---|---|---|
-| Spend the best golfers where the most money is: majors and signature events | 1, 2, 5, 7, 8, 12 | both | Test: needs purse by event |
+| Spend the best golfers where the most money is: majors and signature events | 1, 2, 5, 7, 8, 12, 14 | both | Test: needs purse by event |
 | Two picks in one event: split the top names up, do not pair them | 1 | Mayo majors | Their maths checks out; the gain is small |
 | A good second pick at a major beats a top pick at a small event | 1 | Mayo majors | Test |
-| Hold back about 20 top golfers for the majors' and signature picks | 1 | both | Test |
+| Hold back enough top golfers for the big events: 13 picks for RickRunGood, 17 for Mayo (two at each major), two more if the first two playoff events count | 1, 14 | both | Test |
 | Big contest or trailing: chase several winners. Small contest or leading: play it tighter | 1, 4, 6 | both, late season | Test |
 | Course history adds nothing once you have a good golfer number; it mostly shows who will be popular | 2, 7 | both | Checked: first half holds. Popularity half needs pick data |
 | No experience at a harder course is a small negative | 2 | both | Partly seen in our data, not steady; tiebreaker only |
@@ -22,7 +22,7 @@ Our own takeaways only; no article text. New = first time we have heard it. Test
 | Use the same star at different events across entries, not all in one week | 8, 11 | both | Test with entry count |
 | Spread only among golfers who are close; pile up when one is clearly best | 8 | both | Sensible; "close" needs a number |
 | Price each pick by the season dollars it gives up, after re-planning the rest of the season | 8, 10 | both | Best frame so far; build with purse data |
-| Trailing but with top golfers left is not really behind | 8, 10 | both | Likely right; track what each entry has left |
+| Trailing but with top golfers left is not really behind | 8, 10, 14 | both | Likely right; track what each entry has left |
 | Avoid forcing very unpopular picks (under 2%) in the first half | 10 | both | Their evidence: one large contest, 2025 and 2026. Fits our DraftKings finding |
 | Rank events by what a golfer should earn there, not by first prize: small-field signature events can beat majors | 11, 12 | both | Shown in their table; test with our own numbers |
 | Use LIV golfers only at majors, since they have no other use | 11 | both, most for Mayo's two picks | Likely right; check who is eligible |
@@ -102,3 +102,10 @@ Our own takeaways only; no article text. New = first time we have heard it. Test
 - **Sample standings after the Scottish Open:** 1st $22.0M, 20th and last paid $14.0M, 67th $9.6M. Pool size not shown and may be a demo. 67th to the money is about $4.4M, a bit more than one signature win.
 - **What we cannot easily make ourselves:** their popularity estimates. Everything else in the tool we can attempt with Data Golf and the purse list.
 - Three years in, still no results shown for the grades.
+
+## 14. 2027 cheat sheet (PoolGenius, Brock Bormann, Dec 28 2026)
+- **Most useful part:** count pick slots, not events. Before the playoffs: 13 big picks in RickRunGood, 17 in Mayo. Whether playoffs count is still to confirm.
+- **Dates:** The Sentry runs Wednesday to Saturday, so picks are due earlier than usual. Affects both contests.
+- **Cold streaks are normal:** in one large contest (9,200+ entries, 2025 and 2026), over three quarters of the top 1% had four or more straight events without a result above $200K.
+- **Caveat:** no figure for the other 99%. Simple odds say an entry clearing $200K one week in four would have such a streak in nearly every 30-event season, so this shows streaks do not rule you out, nothing more.
+- Rest repeats articles 8, 10 and 12.
