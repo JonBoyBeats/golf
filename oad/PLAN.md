@@ -35,3 +35,14 @@ One tab, one screen. Less is more.
 - Syncs through this repo, so it works on every device.
 
 **What Data Golf gives:** odds for the current event only. For later events we have the 2027 schedule with courses, and ratings for 450 golfers, so those grids are our own estimate from Data Golf ratings. How far ratings move (`data/research/oad/rating_drift.py`, 2022 to 2024): correlation 0.94 after a week, 0.89 a month, 0.82 three months, 0.73 six months; of an event's top 10, about 6 are still top 10 three months later.
+
+**Who plays what, in advance:** the Data Golf feed gives the field for the current event only. Jon wants a starting field for every event, so until the real field is posted each golfer gets Likely, Maybe or Unlikely, which Jon can change. Check on 2026 (`data/research/oad/field_guess.py`), using only what was known 8 weeks before, top 60 golfers:
+
+| Event | Top 20 golfers played | Top 60, if he played it last year | Top 60, if he did not |
+|---|---|---|---|
+| Majors and Players | 100% | 89% | 74% |
+| Signature | 91% | 87% | 63% |
+| First two playoff events | 98% | 82% | 60% |
+| Regular | 22% | 64% | 17% |
+
+Golfers shut out of the PGA Tour (Rahm, DeChambeau and others) need their own marking. PGA Tour entries close Friday 5pm ET the week before.
