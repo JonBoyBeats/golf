@@ -12,7 +12,9 @@ def event():
     e=max(near,key=lambda e:e['start_date']) if near else None; days=(datetime.fromisoformat(t)-datetime.fromisoformat(e['start_date'])).days if e else 99
     return (e if days<=4 else min(nxt,key=lambda e:e['start_date'])),H2
 def before():
-    e,H2=event(); base=H/f"{e['start_date']}_{slug(e['event_name'])}"; t=now(); print('event:',e['event_name'],e['start_date'])
+    e,H2=event(); gap=(datetime.fromisoformat(e['start_date'])-datetime.now(timezone.utc).replace(tzinfo=None)).total_seconds()/86400
+    if gap>1.5: print('next event',e['event_name'],'starts',e['start_date'],'- nothing to save yet'); return
+    base=H/f"{e['start_date']}_{slug(e['event_name'])}"; t=now(); print('event:',e['event_name'],e['start_date'])
     L=K.get('https://www.draftkings.com/lobby/getcontests?sport=GOLF') or {}; G={g['DraftGroupId']:g for g in L.get('DraftGroups') or []}; n=0
     for g in G:
         m=K.meta(g)
