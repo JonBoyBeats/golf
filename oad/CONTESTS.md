@@ -35,3 +35,5 @@ Each pays $15,000, $10,500, $7,250, $5,250, $4,250, then down to $517 for 25th. 
 30 events in all, 15 of them big. Worked out, not read from the contest: the event counts fit the calendar only if the Zurich team event, the alternate-field events and the Tour Championship are left out and the first two playoff events count. Check against the contest's own tournament list.
 
 Still not known: whether golfers used in one segment stay used in the next. The rule seen so far is once all season.
+
+Jon's 2026 RickRunGood contest: `9cc72a54-6906-48b0-b5e9-5b4e6bcc917f`. `splash_pull.py` pulls its standings and picks; it has to run on Jon's computer.
