@@ -5,7 +5,7 @@ Our own takeaways only; no article text. New = first time we have heard it. Test
 ## Running list
 | Idea | Heard from | Applies to | Status |
 |---|---|---|---|
-| Spend the best golfers where the most money is: majors and signature events | 1, 2, 5, 7, 8 | both | Test: needs purse by event |
+| Spend the best golfers where the most money is: majors and signature events | 1, 2, 5, 7, 8, 12 | both | Test: needs purse by event |
 | Two picks in one event: split the top names up, do not pair them | 1 | Mayo majors | Their maths checks out; the gain is small |
 | A good second pick at a major beats a top pick at a small event | 1 | Mayo majors | Test |
 | Hold back about 20 top golfers for the majors' and signature picks | 1 | both | Test |
@@ -24,7 +24,7 @@ Our own takeaways only; no article text. New = first time we have heard it. Test
 | Price each pick by the season dollars it gives up, after re-planning the rest of the season | 8, 10 | both | Best frame so far; build with purse data |
 | Trailing but with top golfers left is not really behind | 8, 10 | both | Likely right; track what each entry has left |
 | Avoid forcing very unpopular picks (under 2%) in the first half | 10 | both | Their evidence: one large contest, 2025 and 2026. Fits our DraftKings finding |
-| Rank events by what a golfer should earn there, not by first prize: small-field signature events can beat majors | 11 | both | Shown in their table; test with our own numbers |
+| Rank events by what a golfer should earn there, not by first prize: small-field signature events can beat majors | 11, 12 | both | Shown in their table; test with our own numbers |
 | Use LIV golfers only at majors, since they have no other use | 11 | both, most for Mayo's two picks | Likely right; check who is eligible |
 
 ## 1. Multiple picks (PoolGenius, Jason Lisk, Dec 9 2026)
@@ -87,3 +87,10 @@ Our own takeaways only; no article text. New = first time we have heard it. Test
 - **Where a star goes matters less than using him at a big event.** Re-planning these seven events, moving McIlroy to any of them costs $40K or less. Scheffler costs $30K to $210K against the Masters. So spreading stars across entries is cheap.
 - **Rahm:** only eligible at majors here, so use him at one. Best spot in this table is the U.S. Open, with Scheffler at the Masters.
 - **Caveats:** their estimates, not ours; assumes everyone plays; first prizes marked as estimates; only 10 golfers and 7 events.
+
+## 12. 2027 purses (PoolGenius, Brock Bormann, Dec 28 2026)
+- **For us:** the purse list we needed, saved in `oad/purses_2027.csv`. Their total of $477.2M across 38 events adds up. First prizes are their estimates. Majors are not announced; 2026 first prizes were Masters and U.S. Open $4.5M, PGA $3.69M, Open $3.2M.
+- **Shape of the season:** 13 big events before the playoffs (Players, 8 signature, 4 majors). Regular events pay about half or less: $1.6M to $1.93M to win. Nine of them are now at least $10M, so ordinary weeks are close to equal.
+- **Front-loaded:** five of the 13 fall by March 18 (Pebble, Genesis, Cadillac, Players, Arnold Palmer). If RickRunGood's first segment is nine events again, it would end there and hold all five.
+- **Differs from our article 11 finding:** they rank by first prize, so the U.S. Open is in the top tier. Their own planner table has nearly every golfer worth more at the signature events shown. Example: Fitzpatrick $770K at RBC Heritage, $470K at the U.S. Open.
+- **Warning on their projections:** between the article 11 and 12 screenshots Fitzpatrick at Genesis went from $530K to $670K while first prize rose only 5%. The screenshots also use $4.2M and $3.78M signature first prizes, above the $4.0M and $3.6M in this article. Use our own numbers.
