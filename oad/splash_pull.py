@@ -1,18 +1,19 @@
-"""Pull a Splash One and Done contest: standings and every entry's picks.
+"""Pull a Splash One and Done contest: final standings and every entry's pick and score, week by week.
 
 Run on Jon's own computer (Splash blocks cloud computers). Nothing to install.
   python splash_pull.py [contest id or URL]
 Uses SPLASH_TOKEN if it is set, otherwise asks. The token is never saved.
 Writes one file, splash_<first 8 of id>.json.gz. Stopped halfway? Run it again and it carries on.
-
-The addresses are the ones the survivor tool uses. Standings work. The picks address does not:
-it answers for golf with no golfers in it, so the right one is still needed.
+Takes about 10 to 20 minutes for 5,500 entries and 31 events.
 """
 import getpass, gzip, json, os, re, sys, time, urllib.error, urllib.request
 
 CONTEST = '9cc72a54-6906-48b0-b5e9-5b4e6bcc917f'          # RickRunGood 2026
 API = os.environ.get('SPLASH_API', 'https://api.splashsports.com')
 PRIVATE = re.compile(r'e-?mail|phone|address|birth|token|password|first_?name|last_?name', re.I)
+
+
+DROP = {'id', 'contestId', 'createdAt', 'avatarUrl', 'handle', 'autoPayoutFailedAt', 'readyForPayout', 'paidOutAt', 'payoutFormat'}
 
 
 def clean(o):
@@ -69,6 +70,10 @@ def rows(o):
     return max(ok, key=len, default=[])
 
 
+def has_pick(r):
+    return any('pick' in k.lower() and v not in (None, [], {}) and not isinstance(v, (bool, int)) for k, v in r.items())
+
+
 def slates(o):
     ok = [x for x in lists(o) if all('id' in r and 'start_date' in r for r in x)]
     return sorted(max(ok, key=len, default=[]), key=lambda r: str(r['start_date']))
@@ -97,62 +102,57 @@ def main():
             os.replace(f + '.tmp', f)
         return got, err
 
-    notes = []
     info, err = step('contest', '/contests-service/api/contests/' + c)
     if err:
         sys.exit('Could not read the contest: ' + err)
-    sl = slates(info)
-    print('Contest found, %d events listed.' % len(sl))
+    sl = [x for x in slates(info) if x.get('status') in (None, 'SETTLED') or x.get('allGamesDecided')]
+    print('Contest found, %d finished events.' % len(sl))
 
-    base = '/leaderboards-service/api/contests/' + c
-    tries = [('overall', base)] + [('event_%s' % s['id'][:8], base + '/slates/' + s['id']) for s in sl[-2:][::-1]]
-    entries, used = {}, None
-    for name, path in tries:
-        off = 0
+    def board(name, sid, extra, label):
+        """Every row of one standings list, and what went wrong if it stopped early."""
+        got, off = {}, 0
         while True:
-            page, err = step('%s_%06d' % (name, off), '%s?limit=150&offset=%d&followingOnly=false' % (path, off))
+            page, err = step('%s_%06d' % (name, off), '/leaderboards-service/api/contests/%s/slates/%s?limit=150&offset=%d%s&followingOnly=false' % (c, sid, off, extra))
             if err:
-                notes.append('%s at %d: %s' % (name, off, err))
-                break
-            got, before = rows(page), len(entries)
-            if off == 0 and not got:
-                notes.append('%s: no entries in the answer, which had %s' % (name, str(page)[:300]))
-            for r in got:
-                entries[eid(r)] = r
-            print('\r  standings: %d entries' % len(entries), end='', flush=True)
-            if len(got) < 150 or len(entries) == before:
-                break
+                return got, err
+            r, before = rows(page), len(got)
+            got.update((eid(x), {k: v for k, v in x.items() if k not in DROP}) for x in r)
+            print('\r  %s: %d entries   ' % (label, len(got)), end='', flush=True)
+            if len(r) < 150 or len(got) == before:
+                return got, None
             off += 150
-        if entries:
-            used = name
-            break
-    print()
-    short = err
-    if short:
-        print('The standings stopped early: %s' % short)
 
-    ids, picks = list(entries), {}
-    for i in range(0, len(ids), 100):
-        want = ids[i:i + 100]
-        got, err = step('picks_%05d' % (i // 100), '/contests-service/api/team-picks', {'entryIds': want})
-        found = (got.get('teams') if isinstance(got, dict) and isinstance(got.get('teams'), dict) else got) if not err else None
-        hit = {k: v for k, v in found.items() if k in entries} if isinstance(found, dict) else {}
-        if not hit:
-            notes.append('picks batch %d: %s' % (i // 100, err or 'no entries in the answer, which had ' + str(got)[:300]))
-            break
-        picks.update(hit)
-        print('\r  picks: %d of %d entries' % (len(picks), len(ids)), end='', flush=True)
+    notes, weeks = [], {}
+    final, err = board('event_%s' % sl[-1]['id'][:8], sl[-1]['id'], '', 'final standings')
     print()
+    if err:
+        notes.append('final standings: ' + err)
+    for n, x in enumerate(sl, 1):
+        label = '%d of %d, %s' % (n, len(sl), x.get('name'))
+        got, err = board('week_%s' % x['id'][:8], x['id'], '&picksSlateId=%s&leaderboardType=SLATE' % x['id'], label)
+        print()
+        weeks[x['id']] = list(got.values())
+        if err:
+            notes.append('%s: %s' % (label, err))
+        if n == 1 and not any(has_pick(r) for r in got.values()):
+            notes.append('no golfers in the first event; its first row was %s' % str(next(iter(got.values()), None))[:600])
+            break
 
+    total, golfers = {}, 0
+    for w in weeks.values():
+        for r in w:
+            total[eid(r)] = total.get(eid(r), 0) + (r.get('score') or 0)
+            golfers += has_pick(r)
+    match = sum(abs(total.get(k, 0) - (r.get('score') or 0)) < 1 for k, r in final.items())
     out = 'splash_%s.json.gz' % c[:8]
     with gzip.open(out, 'wt', encoding='utf-8') as f:
-        json.dump(dict(contest=info, standings_from=used, entries=list(entries.values()), picks=picks, notes=notes), f)
-    golfers = sum(1 for p in picks.values() if p.get('picks') or any(x.get('picks') for x in p.get('slates', {}).values()))
-    full = entries and golfers == len(entries) and not short
-    print('%s: %d entries, golfers found for %d.' % ('DONE' if full else 'PARTLY DONE', len(entries), golfers))
+        json.dump(dict(contest=info, entries=list(final.values()), weeks=weeks, notes=notes), f)
+    full = final and len(weeks) == len(sl) and match == len(final) and not notes
+    print('%s: %d entries, %d golfer picks found.' % ('DONE' if full else 'PARTLY DONE', len(final), golfers))
+    print('Weekly scores add up to the final score for %d of %d entries.' % (match, len(final)))
     for n in notes:
-        print('  note:', n[:250])
-    print('Send Claude this file either way:', os.path.abspath(out))
+        print('  note:', n[:700])
+    print('Send Claude this file either way: %s (%.1f MB)' % (os.path.abspath(out), os.path.getsize(out) / 1e6))
 
 
 if __name__ == '__main__':
